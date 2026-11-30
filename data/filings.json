@@ -275,10 +275,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-04",
-      "form": "10-Q",
-      "accession": "0000820318-26-000023",
-      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/0000820318-26-000023-index.htm"
+      "filed": "2026-11-20",
+      "form": "8-K",
+      "accession": "0001193125-26-470356",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/0001193125-26-470356-index.htm"
     }
   },
   "CSCO": {
@@ -862,10 +862,10 @@
   },
   "QCOM": {
     "filing": {
-      "filed": "2026-11-13",
+      "filed": "2026-11-24",
       "form": "8-K",
-      "accession": "0001104659-26-127163",
-      "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926127163/0001104659-26-127163-index.htm"
+      "accession": "0000804328-26-000138",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/0000804328-26-000138-index.htm"
     },
     "quarter": {
       "source_kind": "provider",
@@ -951,10 +951,10 @@
       "net_income": 8101
     },
     "filing": {
-      "filed": "2026-10-30",
-      "form": "10-Q",
-      "accession": "0001628280-26-068601",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+      "filed": "2026-11-19",
+      "form": "8-K",
+      "accession": "0001628280-26-075127",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/0001628280-26-075127-index.htm"
     }
   },
   "SNOW": {
@@ -1072,10 +1072,10 @@
       "note": "Net income is attributable to shareholders of the parent."
     },
     "filing": {
-      "filed": "2026-11-13",
+      "filed": "2026-11-25",
       "form": "6-K",
-      "accession": "0001046179-26-000801",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/0001046179-26-000801-index.htm"
+      "accession": "0001046179-26-000807",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/0001046179-26-000807-index.htm"
     }
   },
   "TXN": {
