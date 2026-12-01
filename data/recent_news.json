@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:20:59+00:00",
+  "generated_at": "2026-12-01T04:12:53+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -72,19 +72,11 @@
     ],
     "GOOG": [
       {
-        "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-11-28",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
         "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
         "publisher": "Reuters",
         "date": "2026-11-28",
-        "image": "https://www.bing.com/th?id=ONUT.3AO4HaBjyiCLkJ2ePaHv9g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.FhWl1psJjZp3YPOYX9V18w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -94,6 +86,14 @@
         "date": "2026-11-26",
         "image": "https://www.bing.com/th?id=ONUT.zEJBgF_QmUY48b_Tx6Ke0w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-11-28",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Google Buys Worker Data From Spirit Airlines in a New Market to Feed A.I.",
@@ -150,35 +150,35 @@
     ],
     "NVDA": [
       {
-        "title": "White House downplays security risk of Jensen Huang’s affair as the Nvidia CEO heads to Capitol Hill",
-        "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b",
-        "publisher": "Associated Press",
+        "title": "Nvidia Expands Chip Export Control Compliance Ahead of Briefings",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/nvidia-expands-chip-export-control-compliance-ahead-of-briefings-pcT2CGBFZQWkSxmUUGA8",
+        "publisher": "The Wall Street Journal",
         "date": "2026-11-29",
-        "image": "https://www.bing.com/th?id=ONUT.4OQRX0e7AS9UBLi9btNZzA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.hHREdGkiGPYqzwsTZLt3dA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "AI Weekly: Huang's Nvidia return, Musk's mega donation",
-        "url": "https://www.reuters.com/video/watch/idRW196729112026RP1/",
+        "title": "Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing",
+        "publisher": "Bloomberg",
+        "date": "2026-11-30",
+        "image": "https://www.bing.com/th?id=ONUT.zLA5JdmADK75a7YrnwRT1g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "'Frenemies' could sneak up on Nvidia's AI business, investor says",
+        "url": "https://www.reuters.com/video/watch/idRW226030112026RP1/",
         "publisher": "Reuters",
         "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.ZE0_29U3hkwzCsR6K1BK1w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.k5-kcij2jh-C_rNJkgobXA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Nvidia and Failing U.S. Export Controls",
-        "url": "https://www.wsj.com/opinion/nvidia-chips-u-s-export-controls-china-jensen-huang-c457c915",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-27",
-        "image": "https://www.bing.com/th?id=ONUT.tlOrV1ob_wgHGMoHamZQFw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-        "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-        "publisher": "CNBC",
+        "title": "Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny",
+        "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+        "publisher": "The New York Times",
         "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.9g5gz2D4J6goGLCTGrxOEg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.umP1-EEJ0muMt6McbJKPiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -218,19 +218,11 @@
     ],
     "AAPL": [
       {
-        "title": "AirPods! iPads! Apple Watches! The Best Apple Cyber Monday Deals, All in One Place.",
-        "url": "https://www.nytimes.com/wirecutter/money/apple-cyber-monday-deals-2026/",
-        "publisher": "The New York Times",
-        "date": "2026-11-29",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Chile's antitrust authority seeks $80 million Apple fine over iOS",
-        "url": "https://www.reuters.com/legal/litigation/chiles-antitrust-authority-seeks-80-million-apple-fine-over-ios-2026-11-27/",
-        "publisher": "Reuters",
-        "date": "2026-11-27",
-        "image": "https://www.bing.com/th?id=ORMS.5b8432420a88b7229730f32eb2b250ef&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
+        "publisher": "Bloomberg",
+        "date": "2026-11-30",
+        "image": "https://www.bing.com/th?id=ONUT.bwrTVqYQQ2dXiEqb_b0Qqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -246,11 +238,27 @@
         "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
         "publisher": "Apple",
         "date": "2026-11-30",
-        "image": "https://www.apple.com/newsroom/images/2026/11/apple-unveils-all-new-red-collection-of-products/tile/Apple-RED-product-lineup-lp.jpg.og.jpg?202611301359",
+        "image": "https://www.bing.com/th?id=ONUT.ORa-5GZnGdFrSoScC2KQQw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+        "publisher": "Apple",
+        "date": "2026-11-30",
+        "image": "https://www.bing.com/th?id=ONUT.tZKgjcVDB3tWGIDdLwihqA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "AMZN": [
+      {
+        "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+        "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Amazon’s Cyber Monday Deals Are Live. These Are the Best We’ve Found.",
         "url": "https://www.nytimes.com/wirecutter/money/amazon-cyber-monday-deals-2026/",
@@ -260,38 +268,30 @@
         "image_kind": "article"
       },
       {
+        "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+        "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+        "publisher": "Reuters",
+        "date": "2026-11-30",
+        "image": "https://www.bing.com/th?id=ONUT.VM_TK9JMS0M0eQ4Z1rTgVw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
-        "url": "https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56",
+        "url": "https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56?mod=e2li",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-29",
         "image": "https://www.bing.com/th?id=ONUT.gDPfrXjfDUPxQyJNNZRdNA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Amazon to acquire AI startup Decart's chip software, hire founders",
-        "url": "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
-        "publisher": "CNBC",
-        "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.-k8mdVfAdvyzuF3yXqioVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-        "publisher": "CNBC",
-        "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.KGUbNxRrQTJh8xVLAV2HXg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "META": [
       {
-        "title": "UK financial watchdog delivers AI warning as Meta launches adapted Muse",
-        "url": "https://www.reuters.com/business/finance/ai-agents-could-trigger-financial-regulation-tech-firms-uk-watchdog-says-2026-11-24/",
+        "title": "Meta expands AI age checks for Instagram teens as lawsuits mount",
+        "url": "https://www.reuters.com/legal/litigation/meta-expands-ai-age-checks-instagram-teens-lawsuits-mount-2026-11-09/",
         "publisher": "Reuters",
-        "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.2srik4ln1qSjdQiukUorwg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-11-09",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Meta President Says Midterm Results Will Make Building Data Centers Harder",
@@ -323,6 +323,22 @@
         "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
         "url": "https://www.wsj.com/business/deals/marvell-to-buy-lumentum-for-80-billion-in-all-stock-ai-deal-c9fd43a6",
         "publisher": "The Wall Street Journal",
+        "date": "2026-11-03",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Marvell doubles down on AI boom with costly $115 billion Lumentum deal",
+        "url": "https://www.reuters.com/legal/transactional/marvell-buy-lumentum-115-billion-deal-ai-data-center-bet-2026-11-02/",
+        "publisher": "Reuters",
+        "date": "2026-11-02",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
         "date": "2026-11-02",
         "image": "",
         "image_kind": ""
@@ -334,22 +350,6 @@
         "date": "2026-11-02",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Marvell Technology in advanced talks to buy optics maker Lumentum, source says",
-        "url": "https://www.reuters.com/business/marvell-advanced-talks-buy-lumentum-bloomberg-news-reports-2026-10-28/",
-        "publisher": "Reuters",
-        "date": "2026-10-28",
-        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Lumentum CEO defends Marvell deal after stock plunge: 'We've got work to do' with shareholders",
-        "url": "https://www.cnbc.com/2026/11/19/lumentum-marvell-deal-ceo-shareholders-cramer.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://www.bing.com/th?id=ONUT.VtNfEqrzZd1vRgGtzugy3A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMAT": [
@@ -438,20 +438,20 @@
         "image_kind": ""
       },
       {
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-10-13",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "EXCLUSIVE: Vietnam's first chip plant unlikely to meet 2027 target, sources say no deal yet with ASML",
         "url": "https://www.reuters.com/world/asia-pacific/vietnams-first-chip-plant-unlikely-meet-2027-target-sources-say-no-deal-yet-with-2026-10-26/",
         "publisher": "Reuters",
         "date": "2026-10-26",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "ASML’s 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says",
-        "publisher": "Bloomberg",
-        "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.VJcFk9J_3s2xQ4cqOVu9Gw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMD": [
@@ -879,7 +879,7 @@
         "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
         "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
         "publisher": "The Wall Street Journal",
-        "date": "2026-11-29",
+        "date": "2026-11-23",
         "image": "https://www.bing.com/th?id=ONUT.VsovRN4Ii5aLN8QN9XNSLw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
@@ -914,24 +914,24 @@
         "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.dRTny77R79bkmvbqrDPA0A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.p5ArzJNTMbzl3jSnQxH_Lg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Dell shares gain after strong AI server demand boosts annual forecast",
-        "url": "https://www.reuters.com/business/retail-consumer/dell-shares-gain-after-strong-ai-server-demand-boosts-annual-forecast-2026-09-02/",
+        "title": "Dell, HPE results to put AI demand to the test after tech rout",
+        "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
         "publisher": "Reuters",
-        "date": "2026-09-02",
-        "image": "",
-        "image_kind": ""
+        "date": "2026-11-23",
+        "image": "https://www.bing.com/th?id=ONUT.QyfnaDbz3jRNjpWVIGq3pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Dell Lifts Outlook as Revenue Doubles on Server Demand",
         "url": "https://www.wsj.com/business/earnings/dell-lifts-outlook-as-revenue-doubles-on-server-demand-40c14b0b",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.Uphryuy_Tk9exQZpvdiDDw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       }
     ],
     "HPE": [
@@ -952,31 +952,23 @@
         "image_kind": ""
       },
       {
-        "title": "HPE raises forecasts on AI demand, shares fall on supply concerns",
-        "url": "https://www.reuters.com/business/hpe-raises-annual-forecasts-ai-networking-demand-lifts-quarterly-revenue-2026-09-02/",
-        "publisher": "Reuters",
-        "date": "2026-09-02",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "HPE shares tumble as shrinking AI margins overshadow upbeat forecast",
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "HPE boosts networking growth outlook, gets $1.2 billion AI order from cloud firm Vultr",
+        "url": "https://www.reuters.com/business/hpe-boosts-networking-growth-outlook-gets-12-billion-ai-order-cloud-firm-vultr-2026-09-30/",
+        "publisher": "Reuters",
+        "date": "2026-09-30",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "VRT": [
-      {
-        "title": "Vertiv to buy Utility Innovation Group for up to $2.6 billion in data center push",
-        "url": "https://www.reuters.com/legal/transactional/vertiv-strikes-145-billion-deal-microgrid-firm-utility-innovation-group-2026-09-02/",
-        "publisher": "Reuters",
-        "date": "2026-09-02",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Vertiv, Alphabet examples of AI 'haves and have-nots,' investor says",
         "url": "https://www.reuters.com/video/watch/idRW424529102026RP1/",
@@ -992,6 +984,14 @@
         "date": "2026-09-24",
         "image": "https://www.vertiv.com/4a78fd/contentassets/d4eb093046414d43a34e73675ec85991/vertiv-king-press-release_image_1601x1088.png",
         "image_kind": "article"
+      },
+      {
+        "title": "Vertiv to buy Utility Innovation Group for up to $2.6 billion in data center push",
+        "url": "https://www.reuters.com/legal/transactional/vertiv-strikes-145-billion-deal-microgrid-firm-utility-innovation-group-2026-09-02/",
+        "publisher": "Reuters",
+        "date": "2026-09-02",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "SMCI": [
@@ -1494,14 +1494,6 @@
     "DDOG": [],
     "SNOW": [
       {
-        "title": "Snowflake lifts annual revenue forecast on cloud and AI demand, shares soar",
-        "url": "https://www.reuters.com/business/snowflake-lifts-annual-product-revenue-forecast-demand-cloud-data-platform-2026-09-02/",
-        "publisher": "Reuters",
-        "date": "2026-09-02",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Snowflake's AI-powered results send shares soaring, buoy software stocks",
         "url": "https://www.reuters.com/business/snowflake-shares-surge-ai-demand-powers-growth-lifts-outlook-2026-09-03/",
         "publisher": "Reuters",
@@ -1522,6 +1514,14 @@
         "url": "https://www.snowflake.com/en/blog/snowflake-decision-cortex-ai-functions/",
         "publisher": "Snowflake",
         "date": "2026-10-08",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Snowflake lifts annual revenue forecast on cloud and AI demand, shares soar",
+        "url": "https://www.reuters.com/business/snowflake-lifts-annual-product-revenue-forecast-demand-cloud-data-platform-2026-09-02/",
+        "publisher": "Reuters",
+        "date": "2026-09-02",
         "image": "",
         "image_kind": ""
       }
