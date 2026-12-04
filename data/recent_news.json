@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:46:07+00:00",
+  "generated_at": "2026-12-04T09:18:06+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -166,19 +166,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-        "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
-        "publisher": "Associated Press",
-        "date": "2026-12-03",
-        "image": "https://www.bing.com/th?id=ONUT.8auUQC__1Uv57iWqp85bgg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "US senators take shots at Nvidia CEO Huang",
         "url": "https://www.reuters.com/legal/government/us-senators-take-shots-nvidia-ceo-huang-2026-12-03/",
         "publisher": "Reuters",
         "date": "2026-12-03",
         "image": "https://www.bing.com/th?id=ONUT.nvEdLSUeBQ3B9rUxyzlt9A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
+        "url": "https://www.reuters.com/technology/nvidia-ceo-said-he-did-not-disclose-sexual-relationship-with-alice-huang-2026-12-03/",
+        "publisher": "Reuters",
+        "date": "2026-12-03",
+        "image": "https://www.bing.com/th?id=ONUT.oLllOx4UF9G6fG6nF9IFtQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -242,11 +242,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-        "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+        "title": "Apple Music Replay ’26 launches a redesigned highlight reel and a new all‑time view of users’ listening",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
         "publisher": "Apple",
         "date": "2026-11-29",
-        "image": "https://www.bing.com/th?id=ONUT.82Rr8CVA7gzHrPaIFV5yyQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.NMfYVdXO6EI_oV2k04kpnQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -771,7 +771,7 @@
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
         "publisher": "CNBC",
         "date": "2026-11-19",
-        "image": "https://www.bing.com/th?id=ONUT.J_HGjEI99Yje3ypqfoN9hg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
       },
       {
@@ -944,18 +944,18 @@
         "image_kind": "article"
       },
       {
+        "title": "Dell, HPE results to put AI demand to the test after tech rout",
+        "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
+        "publisher": "Reuters",
+        "date": "2026-11-23",
+        "image": "https://www.bing.com/th?id=ONUT.QyfnaDbz3jRNjpWVIGq3pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "HPE shares tumble as shrinking AI margins overshadow upbeat forecast",
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "HPE boosts networking growth outlook, gets $1.2 billion AI order from cloud firm Vultr",
-        "url": "https://www.reuters.com/business/hpe-boosts-networking-growth-outlook-gets-12-billion-ai-order-cloud-firm-vultr-2026-09-30/",
-        "publisher": "Reuters",
-        "date": "2026-09-30",
         "image": "",
         "image_kind": ""
       },
