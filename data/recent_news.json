@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:39:02+00:00",
+  "generated_at": "2026-12-05T03:04:11+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -54,20 +54,20 @@
         "image_kind": ""
       },
       {
-        "title": "China’s Tencent leases 100,000 chips from Oracle to accelerate AI push",
-        "url": "https://www.ft.com/content/8799b33d-f07c-4a03-82f0-bf5d3d1d29e9?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-09-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Business Leaders Remember the Folksy ‘Oracle’ and Investing Trailblazer",
         "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
         "publisher": "The New York Times",
         "date": "2026-11-30",
         "image": "https://www.bing.com/th?id=ONUT.OJl-knQYarcxMiyfAQIrCA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Oracle says OpenAI infrastructure deal is fully funded after final capital raise",
+        "url": "https://www.reuters.com/business/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-2026-11-20/",
+        "publisher": "Reuters",
+        "date": "2026-11-20",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "GOOG": [
@@ -150,39 +150,55 @@
     ],
     "NVDA": [
       {
-        "title": "Stock Movers: Ulta Beauty, Nvidia, Strategy",
-        "url": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-ulta-beauty-nvidia-strategy-podcast",
+        "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+        "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-04",
+        "image": "https://www.bing.com/th?id=ONUT.ep8fK2qM16P0sj-PDx5D0Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
         "publisher": "Bloomberg",
         "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.HfORmtDNzJcjSFXIu326Fg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.RodIwgzy7dZjv7lBwqhjNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Congress Pushes for More Hearings on Nvidia and Chip Smuggling",
-        "url": "https://www.nytimes.com/2026/12/04/us/nvidia-jensen-huang-congress.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.1fqZPc2EASoQqY7kYq0QOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips",
-        "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+        "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+        "url": "https://www.reuters.com/video/watch/idRW344304122026RP1/",
         "publisher": "Reuters",
         "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.s_L27Ldb2QrKKZorrT7hFA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.CCM7ilsza4_JPSqI5ZqQ_A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week",
-        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
-        "publisher": "Associated Press",
-        "date": "2026-12-03",
-        "image": "https://www.bing.com/th?id=ONUT.6BzWdDCOWQvXCPeruK4p7g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-04",
+        "image": "https://www.bing.com/th?id=ONUT.FZsuC6PI1s2J0fwWcpaY0Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "MRVL": [
+      {
+        "title": "GlobalFoundries, Marvell expand chip capacity deal for AI data center connectivity",
+        "url": "https://www.reuters.com/business/globalfoundries-marvell-expand-chip-capacity-deal-ai-data-center-connectivity-2026-09-17/",
+        "publisher": "Reuters",
+        "date": "2026-09-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Marvell raises 2028 revenue forecast on strong AI data center demand",
+        "url": "https://www.reuters.com/business/marvell-raises-2028-revenue-forecast-strong-ai-data-center-demand-2026-10-06/",
+        "publisher": "Reuters",
+        "date": "2026-10-06",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
         "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
@@ -192,28 +208,12 @@
         "image_kind": "article"
       },
       {
-        "title": "Marvell’s CEO Said the One Thing AI Investors Fear",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/QyO5HmBe0hePtomJq3qg",
+        "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
+        "url": "https://www.wsj.com/business/deals/marvell-to-buy-lumentum-for-80-billion-in-all-stock-ai-deal-c9fd43a6",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-02",
-        "image": "https://www.bing.com/th?id=ONUT.X-FP46fqVX4lQ0nsBgcbOw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-        "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
-        "publisher": "Reuters",
-        "date": "2026-12-01",
+        "date": "2026-11-02",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Options Action: Marvell options pop into earnings",
-        "url": "https://www.cnbc.com/video/2026/12/01/options-action-marvell-options-pop-into-earnings.html",
-        "publisher": "CNBC",
-        "date": "2026-12-01",
-        "image": "https://www.bing.com/th?id=ONUT.XIFutz8igyFzuS-mHmAAcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AAPL": [
@@ -388,11 +388,19 @@
     ],
     "TSM": [
       {
-        "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC’s computer chip factories",
-        "url": "https://apnews.com/article/tsmc-computer-chips-arizona-trump-cdc7faa84895ddeb19bd114061e9dd85",
-        "publisher": "Associated Press",
-        "date": "2026-11-26",
-        "image": "https://www.bing.com/th?id=ONUT.psgG-84IgfQKylvgZOXXtg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "TSMC says it has not increased investment in Arizona factory",
+        "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+        "publisher": "Reuters",
+        "date": "2026-12-05",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Trump breaks ground on TSMC's Arizona expansion",
+        "url": "https://www.reuters.com/video/watch/idRW343604122026RP1/",
+        "publisher": "Reuters",
+        "date": "2026-12-04",
+        "image": "https://www.bing.com/th?id=ONUT.sMK8f1yMZtFoZJUBosELhQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -404,54 +412,46 @@
         "image_kind": ""
       },
       {
-        "title": "Trump viajará a Arizona la próxima semana por expansión de fábricas de chips de TSMC",
-        "url": "https://apnews.com/article/trump-tsmc-arizona-fabrica-chips-b942549c0a34395bf2a9d2075ea7951b",
-        "publisher": "Associated Press",
-        "date": "2026-11-26",
-        "image": "https://www.bing.com/th?id=ONUT.dsu-mAGCk1tBmtM4zDLV7Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "TSMC unit seeks Texas property tax limit for proposed $22.6 billion chip making facility",
-        "url": "https://www.reuters.com/business/tsmc-unit-seeks-texas-property-tax-limit-proposed-226-billion-chip-making-2026-11-24/",
-        "publisher": "Reuters",
-        "date": "2026-11-24",
+        "title": "TSMC Celebrates Continued U.S. Expansion",
+        "url": "https://pr.tsmc.com/english/news/3358",
+        "publisher": "TSMC",
+        "date": "2026-12-03",
         "image": "",
         "image_kind": ""
       }
     ],
     "ASML": [
       {
-        "title": "Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-03/dutch-lawmakers-urge-us-to-stop-bill-curbing-asml-china-exports",
-        "publisher": "Bloomberg",
-        "date": "2026-12-03",
-        "image": "https://www.bing.com/th?id=ONUT.XbH5ladXnYb8SqheQ6_Hyw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced",
-        "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
-        "publisher": "Reuters",
-        "date": "2026-12-03",
+        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
+        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-14",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy",
-        "publisher": "Bloomberg",
-        "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.rQJGKZuifjDwAaRjnxubnQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "ASML 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/asml-s-2028-sales-face-10-cut-under-match-act-jpmorgan-says",
-        "publisher": "Bloomberg",
-        "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.VJcFk9J_3s2xQ4cqOVu9Gw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-10-13",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "EXCLUSIVE: Vietnam's first chip plant unlikely to meet 2027 target, sources say no deal yet with ASML",
+        "url": "https://www.reuters.com/world/asia-pacific/vietnams-first-chip-plant-unlikely-meet-2027-target-sources-say-no-deal-yet-with-2026-10-26/",
+        "publisher": "Reuters",
+        "date": "2026-10-26",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AMD": [
@@ -845,6 +845,14 @@
         "image_kind": ""
       },
       {
+        "title": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA",
+        "url": "https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA",
+        "publisher": "Synopsys",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
         "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
         "publisher": "Reuters",
@@ -884,18 +892,18 @@
         "image_kind": "article"
       },
       {
+        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
+        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-23",
+        "image": "https://www.bing.com/th?id=ONUT.qbwn3dr7ZX0sooAXV2oztA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
         "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-12",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "How Cisco Is Rewiring Its Corporate Structure for the AI Era",
-        "url": "https://www.wsj.com/video/how-cisco-is-rewiring-its-corporate-structure-for-the-ai-era/F019309C-81D2-42ED-880B-A4FF1FEDE274",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-13",
         "image": "",
         "image_kind": ""
       }
@@ -914,15 +922,15 @@
         "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.3_wTRxk0vBzrlMy4pMFkLw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
         "publisher": "Reuters",
         "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.QyfnaDbz3jRNjpWVIGq3pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.4OcFj7Xif4ewLj2Td9IS8A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
