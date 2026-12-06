@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:33:38+00:00",
+  "generated_at": "2026-12-06T12:32:52+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -20,18 +20,18 @@
         "image_kind": "article"
       },
       {
+        "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+        "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+        "publisher": "Reuters",
+        "date": "2026-11-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
         "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
         "publisher": "CNBC",
         "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.zWbTCp-jS3KIEI-O9rYazw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-        "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-        "publisher": "CNBC",
-        "date": "2026-12-01",
         "image": "https://www.bing.com/th?id=ONUT.zWbTCp-jS3KIEI-O9rYazw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
@@ -46,19 +46,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports",
-        "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
-        "publisher": "Reuters",
-        "date": "2026-11-06",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Business Leaders Remember the Folksy ‘Oracle’ and Investing Trailblazer",
         "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
         "publisher": "The New York Times",
         "date": "2026-11-30",
         "image": "https://www.bing.com/th?id=ONUT.OJl-knQYarcxMiyfAQIrCA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
+        "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-dead-investing-lessons.html",
+        "publisher": "CNBC",
+        "date": "2026-12-02",
+        "image": "https://www.bing.com/th?id=ONUT.oIocGWyScyXjq1u-FkbG8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -133,7 +133,7 @@
         "title": "Exclusive | Broadcom CEO Intervened to Seal $63 Billion Anthropic Debt Deal",
         "url": "https://www.wsj.com/finance/broadcom-ceo-intervened-to-seal-63-billion-anthropic-debt-deal-c807754f",
         "publisher": "The Wall Street Journal",
-        "date": "2026-10-27",
+        "date": "2026-10-28",
         "image": "",
         "image_kind": ""
       }
@@ -150,9 +150,25 @@
     ],
     "NVDA": [
       {
-        "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-        "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
+        "title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+        "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
         "publisher": "Reuters",
+        "date": "2026-12-03",
+        "image": "https://www.bing.com/th?id=ONUT.j0zBlztT10e07doArBMxPA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+        "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+        "publisher": "Reuters",
+        "date": "2026-12-03",
+        "image": "https://www.bing.com/th?id=ONUT.wbLI9x4sNt_ylFm2WMNEFQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia filing delay raises new questions for chip group",
+        "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
         "date": "2026-12-05",
         "image": "",
         "image_kind": ""
@@ -163,22 +179,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-04",
         "image": "https://www.bing.com/th?id=ONUT.ep8fK2qM16P0sj-PDx5D0Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
-        "publisher": "Bloomberg",
-        "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.RodIwgzy7dZjv7lBwqhjNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
-        "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.FZsuC6PI1s2J0fwWcpaY0Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -193,7 +193,7 @@
       },
       {
         "title": "Marvell’s CEO Said the One Thing AI Investors Fear",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/QyO5HmBe0hePtomJq3qg",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/marvell-s-ceo-said-the-one-thing-ai-investors-fear-QyO5HmBe0hePtomJq3qg",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-02",
         "image": "https://www.bing.com/th?id=ONUT.X-FP46fqVX4lQ0nsBgcbOw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
@@ -252,14 +252,6 @@
     ],
     "AMZN": [
       {
-        "title": "Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree",
-        "publisher": "Bloomberg",
-        "date": "2026-12-02",
-        "image": "https://www.bing.com/th?id=ONUT.cWAic2bu4Of0wMmzB5EPpg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
         "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
         "publisher": "CNBC",
@@ -273,6 +265,14 @@
         "publisher": "CNBC",
         "date": "2026-12-04",
         "image": "https://www.bing.com/th?id=ONUT.g1um-hEPYkYxeHyN3NWYqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+        "publisher": "CNBC",
+        "date": "2026-11-30",
+        "image": "https://www.bing.com/th?id=ONUT.zWbTCp-jS3KIEI-O9rYazw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -344,12 +344,12 @@
         "image_kind": ""
       },
       {
-        "title": "Lumentum CEO defends Marvell deal after stock plunge: 'We've got work to do' with shareholders",
-        "url": "https://www.cnbc.com/2026/11/19/lumentum-marvell-deal-ceo-shareholders-cramer.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://image.cnbcfm.com/api/v1/image/108504028-1793627405428-gettyimages-2258806489-img_7474.jpeg?v=1793627424&w=1920&h=1080",
-        "image_kind": "article"
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
+        "date": "2026-11-02",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AMAT": [
@@ -396,14 +396,6 @@
         "image_kind": ""
       },
       {
-        "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-        "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
-        "publisher": "Reuters",
-        "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.XwLPxpITvcsvhmFjV2wyNg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Trump breaks ground on TSMC's Arizona expansion",
         "url": "https://www.reuters.com/video/watch/idRW343604122026RP1/",
         "publisher": "Reuters",
@@ -412,10 +404,18 @@
         "image_kind": "article"
       },
       {
-        "title": "TSMC Celebrates Continued U.S. Expansion",
-        "url": "https://pr.tsmc.com/english/news/3358",
-        "publisher": "TSMC",
-        "date": "2026-12-03",
+        "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
+        "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+        "publisher": "Reuters",
+        "date": "2026-12-04",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "TSMC unit seeks Texas property tax limit for proposed $22.6 billion chip making facility",
+        "url": "https://www.reuters.com/business/tsmc-unit-seeks-texas-property-tax-limit-proposed-226-billion-chip-making-2026-11-24/",
+        "publisher": "Reuters",
+        "date": "2026-11-24",
         "image": "",
         "image_kind": ""
       }
@@ -582,10 +582,10 @@
         "image_kind": ""
       },
       {
-        "title": "Micron Profit, Revenue Surge as Memory Crunch Looks to Last Through 2028",
-        "url": "https://www.wsj.com/business/earnings/micron-profit-revenue-surge-on-memory-demand-562034e6",
+        "title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+        "url": "https://www.wsj.com/tech/micron-ceo-still-sees-memory-crunch-lasting-through-2028-01c52749",
         "publisher": "The Wall Street Journal",
-        "date": "2026-09-30",
+        "date": "2026-12-01",
         "image": "",
         "image_kind": ""
       }
@@ -892,18 +892,18 @@
         "image_kind": "article"
       },
       {
-        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
-        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.qbwn3dr7ZX0sooAXV2oztA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
         "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "How Cisco Is Rewiring Its Corporate Structure for the AI Era",
+        "url": "https://www.wsj.com/video/how-cisco-is-rewiring-its-corporate-structure-for-the-ai-era/F019309C-81D2-42ED-880B-A4FF1FEDE274",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-13",
         "image": "",
         "image_kind": ""
       }
@@ -934,12 +934,12 @@
         "image_kind": "article"
       },
       {
-        "title": "Dell Lifts Outlook as Revenue Doubles on Server Demand",
-        "url": "https://www.wsj.com/business/earnings/dell-lifts-outlook-as-revenue-doubles-on-server-demand-40c14b0b",
+        "title": "Michael Dell, a Dot-Com Era Survivor, Has Tips to Beat an AI Bust",
+        "url": "https://www.wsj.com/tech/ai/michael-dell-a-dot-com-era-survivor-has-tips-to-beat-an-ai-bust-7987db49",
         "publisher": "The Wall Street Journal",
-        "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.Uphryuy_Tk9exQZpvdiDDw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-10-16",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "HPE": [
