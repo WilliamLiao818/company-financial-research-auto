@@ -131,10 +131,10 @@
       "net_income": 20685
     },
     "filing": {
-      "filed": "2026-10-30",
-      "form": "10-Q",
-      "accession": "0001018724-26-000040",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+      "filed": "2026-12-04",
+      "form": "8-K",
+      "accession": "0001104659-26-134848",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm"
     }
   },
   "ANET": {
@@ -275,10 +275,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-20",
+      "filed": "2026-12-07",
       "form": "8-K",
-      "accession": "0001193125-26-470356",
-      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/0001193125-26-470356-index.htm"
+      "accession": "0001193125-26-489658",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm"
     }
   },
   "CSCO": {
@@ -325,10 +325,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-10-21",
-      "form": "8-K",
-      "accession": "0001193125-26-427920",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/0001193125-26-427920-index.htm"
+      "filed": "2026-12-08",
+      "form": "10-Q",
+      "accession": "0001571996-26-000054",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/0001571996-26-000054-index.htm"
     }
   },
   "ENTG": {
@@ -688,10 +688,10 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm"
     },
     "filing": {
-      "filed": "2026-11-12",
-      "form": "8-K",
-      "accession": "0001835632-26-000026",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000026/0001835632-26-000026-index.htm"
+      "filed": "2026-12-01",
+      "form": "10-Q",
+      "accession": "0001835632-26-000034",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm"
     }
   },
   "MSFT": {
