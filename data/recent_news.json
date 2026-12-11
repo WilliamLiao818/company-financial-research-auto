@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T06:48:16+00:00",
+  "generated_at": "2026-12-11T20:02:34+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
       {
-        "title": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat",
-        "url": "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress",
-        "publisher": "Axios",
+        "title": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-11/microsoft-ai-chief-warns-of-deceptive-ai-video",
+        "publisher": "Bloomberg",
         "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.qaZ58sQJL7aM5mkut0II6Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Microsoft President Calls for Legal Guardrails on AI",
@@ -28,11 +28,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts",
+        "url": "https://www.cnbc.com/video/2026/12/11/microsoft-founder-bill-gates-on-ai-regulation-future-of-philanthropy-and-trump-accounts.html",
         "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.NLNr-6xwXILc1GAUWF8RiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.vzrx2T6BSUCgMjLge5QO9w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -72,27 +72,11 @@
     ],
     "GOOG": [
       {
-        "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries",
-        "url": "https://www.reuters.com/business/alphabet-drone-unit-wing-doordash-expand-partnership-faster-deliveries-2026-12-07/",
-        "publisher": "Reuters",
-        "date": "2026-12-07",
-        "image": "https://www.bing.com/th?id=ONUT.dclolNYeS9pEQKLYy1Sq7w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Exclusive | Alphabet’s Wing Drone-Delivery Service Expands Partnership With DoorDash",
-        "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-07",
-        "image": "https://www.bing.com/th?id=ONUT.eRPaH79w27tGCjPdw6uS8A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy",
-        "url": "https://www.reuters.com/business/retail-consumer/us-supreme-court-rejects-intel-google-challenge-us-agencys-patent-review-policy-2026-12-07/",
-        "publisher": "Reuters",
-        "date": "2026-12-07",
-        "image": "https://www.bing.com/th?id=ONUT.oVpkZsw_a_umryZ7IaUwiw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Google accelerates quantum security push",
+        "url": "https://www.cnbc.com/video/2026/12/11/google-accelerates-quantum-security-push.html",
+        "publisher": "CNBC",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.t8lMhjv9WTMRQ9hiF9S1kw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -101,6 +85,22 @@
         "publisher": "CNBC",
         "date": "2026-12-10",
         "image": "https://www.bing.com/th?id=ONUT.2lgrHHIlTr2GO-N5is6AiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Google rolls out Gemini agent and virtual AI coworkers",
+        "url": "https://www.cnbc.com/video/2026/12/09/google-rolls-out-gemini-agent-and-virtual-ai-coworkers.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.S48cTkQ4Qy7BuCxcQcG09A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+        "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.7IfHBzLW7x8hYOAGLEIZPg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,19 +150,19 @@
     ],
     "NVDA": [
       {
-        "title": "Balance of Power: Nvidia Tightens China Chip Controls",
-        "url": "https://www.bloomberg.com/news/audio/2026-12-10/balance-of-power-nvidia-tightens-china-chip-controls-podcast",
-        "publisher": "Bloomberg",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.tByG1UAQIYYv5PZdo7twdg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
+        "url": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.-8531vkTvxPKoLjikqJTTA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
-        "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
-        "publisher": "Associated Press",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.M5-WMrFRAbwQkPt7GSnHDw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "What Past CEO Scandals Say About Nvidia’s Future",
+        "url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.Z0TD2m7v-Zv13u5TQUmSUw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -174,11 +174,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Nvidia Takes New Steps to Keep Chips Out of China",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video",
-        "publisher": "Bloomberg",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.jYraR7u5wdsOSSh7NZCc-Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end",
+        "url": "https://www.cnbc.com/video/2026/12/11/fairlead-strategies-katie-stockton-on-the-potential-for-nvidia-stock-rebound-before-year-end.html",
+        "publisher": "CNBC",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.lVtcO9CBDVi8EAuQuatiXQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -252,6 +252,14 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon Just Stopped Selling AI Toys. Here’s What Parents Need to Know.",
+        "url": "https://www.nytimes.com/wirecutter/news/amazon-stops-selling-ai-toys/",
+        "publisher": "The New York Times",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.rfwfJRp9GVqus8_cWpv8eg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "New York Advances Bill to Regulate Amazon Deliveries",
         "url": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346",
         "publisher": "The Wall Street Journal",
@@ -274,14 +282,6 @@
         "date": "2026-12-09",
         "image": "https://www.bing.com/th?id=ONUT.j_7bo2P4fa9JxX-WnY5o_w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
-        "publisher": "Bloomberg",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.d2vBE95KWmHYNQaHS4Dgew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "META": [
@@ -302,19 +302,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
-        "publisher": "Bloomberg",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.Adu6ghdYrQl0Ljs_0tZ8uQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "The Meta Executive Who Has to Make Zuckerberg’s Huge AI Bets Add Up",
+        "url": "https://www.wsj.com/tech/susan-li-meta-8737f02e?mod=e2li",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.xA15Fu_Wtd3m_S1GtZo1Dg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-        "publisher": "Bloomberg",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.di7xWRLjFecEeDONaKpcdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Meta’s Top Accountant Sees the CPA Brief Expanding (and More Jobs Coming)",
+        "url": "https://www.wsj.com/cfo-journal/metas-top-accountant-sees-the-cpa-brief-expanding-and-more-jobs-coming-80212bad",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.Gjwn5Nlp6Jr68bmdje0mJA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -425,6 +425,14 @@
         "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
         "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
         "publisher": "The Wall Street Journal",
+        "date": "2026-10-15",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
         "date": "2026-10-14",
         "image": "",
         "image_kind": ""
@@ -434,14 +442,6 @@
         "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
         "publisher": "Reuters",
         "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "AI demand to exceed supply for 2 more years, says ASML",
-        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-10-13",
         "image": "",
         "image_kind": ""
       },
@@ -490,14 +490,6 @@
     ],
     "INTC": [
       {
-        "title": "U.S. Stocks Slide as Amazon, Intel Earnings Spark More AI Selling",
-        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-amazon-intel-earnings-spark-more-ai-selling-5670f50d",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Intel shares tumble after hours, hit by chip supply constraints, big cash burn",
         "url": "https://www.reuters.com/business/intel-signals-slower-growth-pc-market-remains-under-pressure-2026-10-29/",
         "publisher": "Reuters",
@@ -520,6 +512,14 @@
         "date": "2026-10-29",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang to testify before house intel committee in classified hearing",
+        "url": "https://www.cnbc.com/video/2026/12/04/nvidia-ceo-jensen-huang-to-testify-before-house-intel-committee-in-classified-hearing.html",
+        "publisher": "CNBC",
+        "date": "2026-12-04",
+        "image": "https://www.bing.com/th?id=ONUT.tG-2hKSDLYE3IMg4sGLj6w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "QCOM": [
@@ -833,8 +833,8 @@
         "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
         "publisher": "Synopsys",
         "date": "2026-12-07",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.kIjY3L84llGrNZCZzmTehQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMKR": [],
@@ -868,23 +868,31 @@
         "image_kind": ""
       },
       {
+        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
+        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-23",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
         "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-12",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Cisco’s President Says AI Can Liberate ‘Legacy’ Companies",
-        "url": "https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.xOuPul8H39IrIaq-D3Cpew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "DELL": [
+      {
+        "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
+        "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
+        "publisher": "Reuters",
+        "date": "2026-11-24",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
@@ -908,17 +916,17 @@
         "date": "2026-10-16",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "JERA teams up with Dell, RHAELM on Japan's AI infrastructure, building data centre near Tokyo",
-        "url": "https://www.reuters.com/business/energy/jera-teams-up-with-dell-rhaelm-ai-infrastructure-development-japan-2026-10-01/",
-        "publisher": "Reuters",
-        "date": "2026-10-01",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "HPE": [
+      {
+        "title": "HPE Lifts Outlook as AI Demand Boosts Revenue, Profit",
+        "url": "https://www.wsj.com/business/earnings/hpe-lifts-outlook-as-ai-demand-boosts-revenue-profit-1ae221df",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-23",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
@@ -942,14 +950,6 @@
         "date": "2026-11-18",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "HPE CEO: Europe getting act together on AI, still early in deployment",
-        "url": "https://www.cnbc.com/video/2026/12/03/hpe-ceo-neri-europe-getting-act-together-ai-buildout-early-deployment.html",
-        "publisher": "CNBC",
-        "date": "2026-12-03",
-        "image": "https://www.bing.com/th?id=ONUT.exBnCbnDymG2_PojJuYcnw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "VRT": [
@@ -980,20 +980,20 @@
         "image_kind": ""
       },
       {
-        "title": "Supermicro Brings NVIDIA Aerial RAN Computer Solutions to the Network Edge with Nokia to Enable Low-latency AI Services",
-        "url": "https://www.prnewswire.com/news-releases/supermicro-brings-nvidia-aerial-ran-computer-solutions-to-the-network-edge-with-nokia-to-enable-low-latency-ai-services-302914853.html",
-        "publisher": "Super Micro Computer, Inc. / PR Newswire",
-        "date": "2026-10-21",
-        "image": "https://www.bing.com/th?id=ONUT.fFBvLOjtdzk6LTZIt03ldQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Super Micro Computer Shares Up as Preliminary Revenue Tops Guidance",
         "url": "https://www.wsj.com/business/earnings/super-micro-computer-shares-up-as-preliminary-revenue-tops-guidance-be7f5f1f",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-20",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Supermicro Brings NVIDIA Aerial RAN Computer Solutions to the Network Edge with Nokia to Enable Low-latency AI Services",
+        "url": "https://www.prnewswire.com/news-releases/supermicro-brings-nvidia-aerial-ran-computer-solutions-to-the-network-edge-with-nokia-to-enable-low-latency-ai-services-302914853.html",
+        "publisher": "Super Micro Computer, Inc. / PR Newswire",
+        "date": "2026-10-21",
+        "image": "https://www.bing.com/th?id=ONUT.fFBvLOjtdzk6LTZIt03ldQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "WDC": [
@@ -1098,8 +1098,8 @@
         "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
         "publisher": "Bloomberg",
         "date": "2026-11-27",
-        "image": "https://www.bing.com/th?id=ONUT.pHRo3vjkjfoDQLXwsDbmQg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business",
@@ -1346,19 +1346,19 @@
         "image_kind": "article"
       },
       {
-        "title": "IBM CEO Krishna: AI is discovering new math techniques that quantum could use to break encryption",
-        "url": "https://www.cnbc.com/video/2026/12/04/ibm-ceo-krishna-ai-is-discovering-new-math-techniques-that-quantum-could-use-to-break-encryption.html",
-        "publisher": "CNBC",
-        "date": "2026-12-04",
-        "image": "https://www.bing.com/th?id=ONUT.VRwzbCNJXQQ61v_hwwfWsg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "IBM CEO Arvind Krishna: We see ourselves as a leader in quantum computing",
         "url": "https://www.cnbc.com/video/2026/12/10/ibm-ceo-arvind-krishna-we-see-ourselves-as-a-leader-in-quantum-computing.html",
         "publisher": "CNBC",
         "date": "2026-12-10",
         "image": "https://www.bing.com/th?id=ONUT.-E6ADjnqpCGrvnNGXD7JgQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
+        "url": "https://www.cnbc.com/2026/12/09/ibm-quantum-day-post-quantum-security.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.oTQrknD_3bRozG1PeUr10w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1435,6 +1435,14 @@
     ],
     "NET": [
       {
+        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
+        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-05",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Cloud Workload Security supports Google Cloud",
         "url": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
         "publisher": "Cloudflare",
@@ -1457,14 +1465,6 @@
         "date": "2026-11-10",
         "image": "https://www.bing.com/th?id=ONUT.GjPLXimb2_IyQD_T-ZEwqA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
-        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-05",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "DDOG": [],
@@ -1677,20 +1677,20 @@
     "SWKS": [],
     "STX": [
       {
-        "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
-        "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-27",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "UBS 30th Annual Global Technology and AI Conference 2026",
         "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
         "publisher": "Seagate",
         "date": "2026-11-30",
         "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
         "image_kind": "article"
+      },
+      {
+        "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
+        "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-27",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Seagate falls in extended trading on quarterly results",
