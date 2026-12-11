@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-10T18:52:05+00:00",
+  "generated_at": "2026-12-11T06:48:16+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
+      {
+        "title": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat",
+        "url": "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress",
+        "publisher": "Axios",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.qaZ58sQJL7aM5mkut0II6Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Microsoft President Calls for Legal Guardrails on AI",
         "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/microsoft-president-calls-for-legal-guardrails-on-ai-1dcG1JIHQFcvhBt2Yhai",
@@ -26,23 +34,15 @@
         "date": "2026-12-08",
         "image": "https://www.bing.com/th?id=ONUT.NLNr-6xwXILc1GAUWF8RiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-        "publisher": "CNBC",
-        "date": "2026-11-30",
-        "image": "https://www.bing.com/th?id=ONUT.zWbTCp-jS3KIEI-O9rYazw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "ORCL": [
       {
-        "title": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
-        "publisher": "Bloomberg",
-        "date": "2026-12-03",
-        "image": "https://www.bing.com/th?id=ONUT.u88XdgXFOoNLzZuycW9TTA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Oracle CEO on Community Opposition to Data Centers",
+        "url": "https://www.wsj.com/video/oracle-ceo-on-community-opposition-to-data-centers/069D43B1-F2F1-4886-A10B-EF370CD05192",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.TYjLCuLlTxWvb5Z1dWYn5g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -96,11 +96,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Google rolls out Gemini agent and virtual AI coworkers",
-        "url": "https://www.cnbc.com/video/2026/12/09/google-rolls-out-gemini-agent-and-virtual-ai-coworkers.html",
+        "title": "Google bets on virtual AI coworkers to capture more corporate spending",
+        "url": "https://www.cnbc.com/video/2026/12/11/google-bets-on-virtual-ai-coworkers-to-capture-more-corporate-spending.html",
         "publisher": "CNBC",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.S48cTkQ4Qy7BuCxcQcG09A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.2lgrHHIlTr2GO-N5is6AiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,7 +150,15 @@
     ],
     "NVDA": [
       {
-        "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen",
+        "title": "Balance of Power: Nvidia Tightens China Chip Controls",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-10/balance-of-power-nvidia-tightens-china-chip-controls-podcast",
+        "publisher": "Bloomberg",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.tByG1UAQIYYv5PZdo7twdg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang apologizes for poor judgment about security",
         "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
         "publisher": "Associated Press",
         "date": "2026-12-10",
@@ -158,27 +166,19 @@
         "image_kind": "article"
       },
       {
-        "title": "From ‘love contracts’ to legal risks, Nvidia’s CEO saga puts a spotlight on workplace romances",
-        "url": "https://apnews.com/article/workplace-relationships-affair-jensen-huang-d563459ada22a2a546f4290038ade22d",
-        "publisher": "Associated Press",
+        "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+        "url": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33",
+        "publisher": "The Wall Street Journal",
         "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.w4lEQ2wQ39jBJWmkBw_pGg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.0W86to7TpO4g1fTp1ClnLA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Read Nvidia CEO Jensen Huang’s Message to Intelligence Committee",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/read-nvidia-ceo-jensen-huang-s-message-to-intelligence-committee",
+        "title": "Nvidia Takes New Steps to Keep Chips Out of China",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video",
         "publisher": "Bloomberg",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.RUsb21kA8MNoCLj4TGfSgA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days: Here's what to expect",
-        "url": "https://www.cnbc.com/video/2026/12/10/nvidia-ceo-to-make-3rd-congressional-appearance-in-10-days.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.K81jicMPhsVZ0qoc1h3klg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.jYraR7u5wdsOSSh7NZCc-Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -868,31 +868,23 @@
         "image_kind": ""
       },
       {
-        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
-        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-23",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
         "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-12",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Cisco’s President Says AI Can Liberate ‘Legacy’ Companies",
+        "url": "https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.xOuPul8H39IrIaq-D3Cpew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "DELL": [
-      {
-        "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
-        "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
-        "publisher": "Reuters",
-        "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
@@ -916,17 +908,17 @@
         "date": "2026-10-16",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "JERA teams up with Dell, RHAELM on Japan's AI infrastructure, building data centre near Tokyo",
+        "url": "https://www.reuters.com/business/energy/jera-teams-up-with-dell-rhaelm-ai-infrastructure-development-japan-2026-10-01/",
+        "publisher": "Reuters",
+        "date": "2026-10-01",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "HPE": [
-      {
-        "title": "HPE Lifts Outlook as AI Demand Boosts Revenue, Profit",
-        "url": "https://www.wsj.com/business/earnings/hpe-lifts-outlook-as-ai-demand-boosts-revenue-profit-1ae221df",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
@@ -950,6 +942,14 @@
         "date": "2026-11-18",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "HPE CEO: Europe getting act together on AI, still early in deployment",
+        "url": "https://www.cnbc.com/video/2026/12/03/hpe-ceo-neri-europe-getting-act-together-ai-buildout-early-deployment.html",
+        "publisher": "CNBC",
+        "date": "2026-12-03",
+        "image": "https://www.bing.com/th?id=ONUT.exBnCbnDymG2_PojJuYcnw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "VRT": [
@@ -1435,14 +1435,6 @@
     ],
     "NET": [
       {
-        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
-        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-05",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Cloud Workload Security supports Google Cloud",
         "url": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
         "publisher": "Cloudflare",
@@ -1465,6 +1457,14 @@
         "date": "2026-11-10",
         "image": "https://www.bing.com/th?id=ONUT.GjPLXimb2_IyQD_T-ZEwqA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
+        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-05",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "DDOG": [],
