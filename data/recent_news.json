@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:52:35+00:00",
+  "generated_at": "2026-12-13T18:22:39+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -38,6 +38,14 @@
     ],
     "ORCL": [
       {
+        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
+        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-07",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "China’s Tencent leases 100,000 chips from Oracle to accelerate AI push, FT reports",
         "url": "https://www.reuters.com/world/china/chinas-tencent-leases-100000-chips-oracle-accelerate-ai-push-ft-reports-2026-10-01/",
         "publisher": "Reuters",
@@ -59,14 +67,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-09",
         "image": "https://www.bing.com/th?id=ONUT.9rDBZRK-vkgcgcjg0RH7Tw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Oracle CEO on the AI Arms Race | WSJLI",
-        "url": "https://www.wsj.com/video/oracle-ceo-on-the-ai-arms-race-wsjli/6C718965-CD3B-4275-873E-08DCD193C819",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.QZQyIOxZUI1M70beLgFuNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,6 +150,14 @@
     ],
     "NVDA": [
       {
+        "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+        "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-13",
+        "image": "https://www.bing.com/th?id=ONUT.pMKmn5bj779nZ-jlbTznXw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
         "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/",
         "publisher": "Reuters",
@@ -162,7 +170,7 @@
         "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.XOwIY3gYg1yAen0SItwvNg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ORMS.800cef3d9480900fea5cfe41514223c3&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -170,14 +178,6 @@
         "url": "https://www.reuters.com/legal/litigation/takeaways-nvidias-delayed-quarterly-filing-ceo-pay-cut-2026-12-10/",
         "publisher": "Reuters",
         "date": "2026-12-10",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-        "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-09",
         "image": "",
         "image_kind": ""
       }
@@ -260,14 +260,6 @@
         "image_kind": "article"
       },
       {
-        "title": "New York Advances Bill to Regulate Amazon Deliveries",
-        "url": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.bYAFOv7rOmBlfmI0znJArA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
         "url": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0",
         "publisher": "The Wall Street Journal",
@@ -276,11 +268,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Power On Podcast: Amazon is Taking Alexa Mobile",
-        "url": "https://www.bloomberg.com/news/audio/2026-12-09/power-on-podcast-amazon-is-taking-alexa-mobile",
+        "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
         "publisher": "Bloomberg",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.j_7bo2P4fa9JxX-WnY5o_w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.d2vBE95KWmHYNQaHS4Dgew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
+        "url": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.bYAFOv7rOmBlfmI0znJArA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -872,8 +872,8 @@
         "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-23",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.uwV6qSz6KhnPahBUmN5hLQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
@@ -1094,14 +1094,6 @@
         "image_kind": ""
       },
       {
-        "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-        "publisher": "Bloomberg",
-        "date": "2026-11-27",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business",
         "url": "https://www.wsj.com/business/earnings/palantir-lifts-outlook-as-u-s-commercial-business-overtakes-government-business-16eb693f",
         "publisher": "The Wall Street Journal",
@@ -1114,6 +1106,14 @@
         "url": "https://www.reuters.com/legal/litigation/palantir-london-mayors-office-settle-lawsuit-over-uk-police-contract-2026-10-14/",
         "publisher": "Reuters",
         "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
+        "publisher": "Bloomberg",
+        "date": "2026-11-27",
         "image": "",
         "image_kind": ""
       }
