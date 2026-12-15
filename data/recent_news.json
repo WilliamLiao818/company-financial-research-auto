@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T19:58:13+00:00",
+  "generated_at": "2026-12-15T10:58:58+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
+      {
+        "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+        "url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
+        "publisher": "Associated Press",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.vzmYubXUEQnNebxuJClLCA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
         "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
         "publisher": "The New York Times",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.Jbldg1telPrxbL5MuzLCeg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software",
-        "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.Dih_3CKr2F7WZ7m3lvB9fw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -28,45 +28,45 @@
         "image_kind": "article"
       },
       {
-        "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-        "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
         "publisher": "CNBC",
-        "date": "2026-12-13",
-        "image": "https://www.bing.com/th?id=ONUT.vmY0mm0Q00pHAeMhlKKzAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.NLNr-6xwXILc1GAUWF8RiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "ORCL": [
       {
-        "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings",
+        "title": "US-India Sign Trade Deal, Oracle Cloud Revenue Doubles, More",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-15/us-india-sign-trade-deal-oracle-cloud-revenue-doubles-more",
         "publisher": "Bloomberg",
         "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.Q7-lx8jo2nijONHmxI8ldQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.lZoBiTKMb-KJOFgIqdS0sg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "How Oracle’s Leadership Triumvirate Shares Power",
-        "url": "https://www.wsj.com/business/how-oracles-leadership-triumvirate-shares-power-a2742914",
+        "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+        "url": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.7eK35Or66IYWq700zQQ4cA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.AhJ01TRd9pDlTnrhZm2o9w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Morning Call Sheet: Oracle earnings, AI credit risks and Fed outlook",
-        "url": "https://www.cnbc.com/video/2026/12/14/morning-call-sheet-oracle-earnings-ai-credit-risks-and-fed-outlook.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.7Q8GzxmlUBsTBviWzGT18A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Oracle Sits on an AI Knife-Edge",
+        "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.ge7JhfWOqejkeLTRH82CKQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-        "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-        "publisher": "CNBC",
+        "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates",
+        "publisher": "Bloomberg",
         "date": "2026-12-14",
-        "image": "https://image.cnbcfm.com/api/v1/image/108284914-1774894684852-OPTIONS_ACTION_2026_CNBC_COM_SPECIAL_REPORT_HEADER_BKGD_1497x160_v02.jpg?v=1774894766",
+        "image": "https://www.bing.com/th?id=ONUT.RiYtpBHi2qjMqEhgjD7HKg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -92,7 +92,7 @@
         "url": "https://www.cnbc.com/video/2026/12/14/google-unveils-new-gemini-ai-agent.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
-        "image": "https://image.cnbcfm.com/api/v1/image/108570307-17972690311797269029-50241115595-1080pnbcnews.jpg?v=1797269030&w=1920&h=1080",
+        "image": "https://www.bing.com/th?id=ONUT.BGevgz9XgJOoWgzJ1WbHBA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -122,19 +122,19 @@
         "image_kind": "article"
       },
       {
-        "title": "VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle",
-        "url": "https://www.cnbc.com/video/2026/12/10/vanecks-nicholas-frasse-on-broadcom-earnings-and-the-ai-chip-supercycle.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.iEz6A7UKhio0NYptsT5F3g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Broadcom beats on earnings, shares spike in extended trading",
         "url": "https://www.cnbc.com/video/2026/12/09/broadcom-beats-on-earnings-shares-spike-in-extended-trading.html",
         "publisher": "CNBC",
         "date": "2026-12-09",
         "image": "https://www.bing.com/th?id=ONUT.OBzYzKMbbrvuEbaGqfR3Pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+        "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.L9BhIG8bzU8Od7QeeM1U6Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,6 +150,14 @@
     ],
     "NVDA": [
       {
+        "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+        "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.c08FFJ9A8yCNZuzkVdY4xg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
         "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
         "publisher": "The Wall Street Journal",
@@ -158,27 +166,19 @@
         "image_kind": "article"
       },
       {
+        "title": "The US Must Give Nvidia a Hand in Tracking Chips",
+        "url": "https://www.bloomberg.com/opinion/articles/2026-12-15/the-us-must-give-nvidia-a-hand-in-tracking-chips",
+        "publisher": "Bloomberg",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.XcvUnC-DcDvyn2GKglY3XA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Why Hair Dryers Were Key to a $2.5 Billion Nvidia Chip-Smuggling Ring",
         "url": "https://www.wsj.com/video/why-hair-dryers-were-key-to-a-25-billion-nvidia-chip-smuggling-ring/1CFC2ABF-EAC1-4D85-B0CB-7AF8B94B32C6",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT._2C5DLp5WjdLXnGXfz74RA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia needs to lower 2027 guidance to reset expectations: Klay Group",
-        "url": "https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html",
-        "publisher": "CNBC",
-        "date": "2026-12-13",
-        "image": "https://www.bing.com/th?id=ONUT.jrWbmAU4B5YYoMumI7sU6g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.XoLgkvV3JHgaUjdNVRSMHw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -218,11 +218,19 @@
     ],
     "AAPL": [
       {
-        "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
-        "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-07",
-        "image": "https://www.bing.com/th?id=ONUT.EfYRTQZ-J5IOlV-ydcqojA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+        "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.nwuk4t13KuB8p1kSRWCh3w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.1ct8IUznDr0365fxYx3Azw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -231,14 +239,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-09",
         "image": "https://www.bing.com/th?id=ONUT.-01UPB_WCDlDjzi_kpxR-Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Apple delays new AI features for Apple Watch after customer feedback and privacy concerns",
-        "url": "https://www.cnbc.com/video/2026/12/14/apple-delays-new-ai-features-for-apple-watch-after-customer-feedback-and-privacy-concerns.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://image.cnbcfm.com/api/v1/image/108570402-Apple_delays_new_AI_features_for_Apple_Watch_after_customer_feedback_and_privacy_concerns.jpg?v=1797276300&w=1920&h=1080",
         "image_kind": "article"
       },
       {
@@ -260,14 +260,6 @@
         "image_kind": "article"
       },
       {
-        "title": "New York Advances Bill to Regulate Amazon Deliveries",
-        "url": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.bYAFOv7rOmBlfmI0znJArA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
         "url": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0",
         "publisher": "The Wall Street Journal",
@@ -276,11 +268,19 @@
         "image_kind": "article"
       },
       {
-        "title": "No. 12 Arizona signs multiyear deal with Amazon to broadcast basketball games",
-        "url": "https://apnews.com/article/arizona-basketball-amazon-prime-d164409598fa6db4e04a8e1f79deffcf",
-        "publisher": "Associated Press",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.FiMZGpS86fxCeH-KfymNNg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
+        "publisher": "Bloomberg",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.d2vBE95KWmHYNQaHS4Dgew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
+        "url": "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.bYAFOv7rOmBlfmI0znJArA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -524,14 +524,6 @@
     ],
     "QCOM": [
       {
-        "title": "Qualcomm shares slump as weak smartphone chip sales overshadow data-center momentum",
-        "url": "https://www.reuters.com/business/retail-consumer/qualcomm-slumps-weak-smartphone-chip-sales-overshadow-data-center-momentum-2026-11-05/",
-        "publisher": "Reuters",
-        "date": "2026-11-05",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Huawei agrees to a multi-year patent licensing deal with Qualcomm",
         "url": "https://www.reuters.com/legal/litigation/huawei-agrees-multi-year-patent-licensing-deal-with-qualcomm-2026-10-05/",
         "publisher": "Reuters",
@@ -548,12 +540,20 @@
         "image_kind": ""
       },
       {
-        "title": "EXCLUSIVE: Qualcomm to cut jobs worldwide in performance-focused layoffs, internal memo shows",
-        "url": "https://www.reuters.com/business/qualcomm-cut-jobs-worldwide-performance-focused-layoffs-internal-memo-shows-2026-10-20/",
+        "title": "Qualcomm signs major 5G infrastructure deal with SpaceX for Starlink Mobile network",
+        "url": "https://www.reuters.com/business/media-telecom/qualcomm-signs-major-5g-infrastructure-deal-with-spacex-starlink-mobile-network-2026-11-04/",
         "publisher": "Reuters",
-        "date": "2026-10-20",
-        "image": "https://www.bing.com/th?id=ONUT.-Sgjv5M_uC6hjLK4-VR9ag&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-11-04",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Qualcomm shares slump as weak smartphone chip sales overshadow data-center momentum",
+        "url": "https://www.reuters.com/business/retail-consumer/qualcomm-slumps-weak-smartphone-chip-sales-overshadow-data-center-momentum-2026-11-05/",
+        "publisher": "Reuters",
+        "date": "2026-11-05",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "MU": [
@@ -716,10 +716,10 @@
         "image_kind": ""
       },
       {
-        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
-        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
+        "title": "Japan to invest up to $21 billion in two GlobalFoundries chip factories in New York",
+        "url": "https://www.reuters.com/business/retail-consumer/japan-invest-up-21-billion-two-us-chip-factories-be-run-by-globalfoundries-2026-10-14/",
         "publisher": "Reuters",
-        "date": "2026-10-08",
+        "date": "2026-10-14",
         "image": "",
         "image_kind": ""
       },
@@ -732,12 +732,12 @@
         "image_kind": ""
       },
       {
-        "title": "Japan to invest up to $21 billion in two GlobalFoundries chip factories in New York",
-        "url": "https://www.reuters.com/business/retail-consumer/japan-invest-up-21-billion-two-us-chip-factories-be-run-by-globalfoundries-2026-10-14/",
+        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
+        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
         "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "https://www.bing.com/th?id=ONUT.lF-Alcy-khMcSQCfC4ZAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-10-08",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "KLAC": [],
@@ -872,8 +872,8 @@
         "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-23",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
@@ -913,7 +913,7 @@
         "title": "Michael Dell, a Dot-Com Era Survivor, Has Tips to Beat an AI Bust",
         "url": "https://www.wsj.com/tech/ai/michael-dell-a-dot-com-era-survivor-has-tips-to-beat-an-ai-bust-7987db49",
         "publisher": "The Wall Street Journal",
-        "date": "2026-10-17",
+        "date": "2026-10-16",
         "image": "",
         "image_kind": ""
       }
@@ -1110,11 +1110,11 @@
         "image_kind": ""
       },
       {
-        "title": "Dan Ives on Palantir's AI leadership and growing enterprise demand",
-        "url": "https://www.cnbc.com/video/2026/12/14/dan-ives-on-palantirs-ai-leadership-and-growing-enterprise-demand.html",
+        "title": "Inside Palantir’s sovereign ai ‘revolution’",
+        "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.yEM2WZR-be1AKuZwPhTAGg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.252c_KIH3tIQM4pIQyArkA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1435,6 +1435,14 @@
     ],
     "NET": [
       {
+        "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+        "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+        "publisher": "Reuters",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.yQ2j_02UBCL2fuSZYuGa8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
         "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
         "publisher": "The Wall Street Journal",
@@ -1443,27 +1451,19 @@
         "image_kind": ""
       },
       {
-        "title": "Cloud Workload Security supports Google Cloud",
-        "url": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
-        "publisher": "Cloudflare",
-        "date": "2026-12-01",
-        "image": "https://www.bing.com/th?id=ONUT.F40fhitwDhp9-jVfVlQhjQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Get your storefront ready for AI shopping agents",
-        "url": "https://developers.cloudflare.com/use-cases/solutions/prepare-storefront-for-ai-agents/",
-        "publisher": "Cloudflare",
-        "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.JjrWYN_aWRJk-Wo7KK1LJA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Cloudflare CEO warns of risks of 'Uncle Jensen's crazy credit card'",
-        "url": "https://www.cnbc.com/video/2026/11/10/cloudflare-ceo-warns-of-risks-of-uncle-jensens-crazy-credit-card.html",
+        "title": "'It's like Y2K every single day,' says Cloudflare CEO on AI cyber threats",
+        "url": "https://www.cnbc.com/video/2026/12/14/its-like-y2k-every-single-day-says-cloudflare-ceo-on-ai-cyber-threats.html",
         "publisher": "CNBC",
-        "date": "2026-11-10",
-        "image": "https://www.bing.com/th?id=ONUT.GjPLXimb2_IyQD_T-ZEwqA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.kCAromkKYGlx74wEeghZmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+        "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.yURWz88IQMLy4dlMsu63vQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
