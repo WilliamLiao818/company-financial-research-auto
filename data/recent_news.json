@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:23:05+00:00",
+  "generated_at": "2026-12-18T23:04:24+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -46,14 +46,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "url": "https://www.reuters.com/video/watch/idRW580415122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.K5xeulUOcjsXIBwouBt3iA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Oracle Earnings: The Highlights",
         "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
         "publisher": "The Wall Street Journal",
@@ -67,6 +59,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-15",
         "image": "https://www.bing.com/th?id=ONUT.ge7JhfWOqejkeLTRH82CKQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "What to Watch For in Oracle Earnings",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/what-to-watch-for-in-oracle-earnings-u7z8hnQNBkmJdLhDSnn7",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -106,14 +106,6 @@
     ],
     "AVGO": [
       {
-        "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-        "publisher": "Reuters",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.ELyPkcsDkFuYS13QV15TTw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
         "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
         "publisher": "The Wall Street Journal",
@@ -122,20 +114,28 @@
         "image_kind": "article"
       },
       {
-        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
-        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
         "publisher": "Reuters",
-        "date": "2026-10-05",
+        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
-        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-07",
-        "image": "",
-        "image_kind": ""
+        "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.wx4pWr7y84fnaReekYakGA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle",
+        "url": "https://www.cnbc.com/video/2026/12/10/vanecks-nicholas-frasse-on-broadcom-earnings-and-the-ai-chip-supercycle.html",
+        "publisher": "CNBC",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.iEz6A7UKhio0NYptsT5F3g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "SNDK": [
@@ -158,27 +158,27 @@
         "image_kind": "article"
       },
       {
+        "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO",
+        "url": "https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a",
+        "publisher": "Associated Press",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.sfur2HchgUuYrMgDRrCrOg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+        "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.TpRdar0_9Voh-SGZbOz6ZQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
         "url": "https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8",
         "publisher": "Associated Press",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT._KH66AG5myI5vI9GqP039A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-        "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.I2tmwNy_CoGxUo_pJb0T6w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Howard Lutnick Gives Heated Senate Testimony on Nvidia and Chip Smuggling",
-        "url": "https://www.wsj.com/video/howard-lutnick-gives-heated-senate-testimony-on-nvidia-and-chip-smuggling/D7087E0E-AFB2-400A-B321-E50E41D27EE2",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.FEA-9A47Is5BOLbX07xgPQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT._ayGVAXyNs1ztgwaX-wiWw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -234,53 +234,53 @@
         "image_kind": ""
       },
       {
-        "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
-        "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.nwuk4t13KuB8p1kSRWCh3w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Apple, Micron announce $8.5 billion deal to make memory chips in Virginia",
+        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-announce-8-point-5-billion-deal-to-make-memory-chips-in-virginia.html",
+        "publisher": "CNBC",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.MRaoGqrJxr4QdEO8uJEgXw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
-        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-deepen-ties-with-8-point-5-billion-memory-deal.html",
+        "title": "Frank Cappelleri on whether it's time to buy into Apple",
+        "url": "https://www.cnbc.com/video/2026/12/18/frank-cappelleri-on-whether-its-time-to-buy-into-apple.html",
         "publisher": "CNBC",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.5oWbV768IS_S-EHr9_DsjA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "AMZN": [
+      {
+        "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+        "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+        "publisher": "Reuters",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.mpjRyIWaOLcEMA1M8lYrkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
+        "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-15",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+        "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/",
+        "publisher": "Reuters",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.7--H8_QLoMfkREx728vqoA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
         "url": "https://apnews.com/article/nyc-amazon-deliveries-mamdani-bezos-f0ebcfb76b796182a983dc38f384385e",
         "publisher": "Associated Press",
         "date": "2026-12-17",
         "image": "https://www.bing.com/th?id=ONUT.Zkp3Vj2LdAoReE_Z7CEDAg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
-        "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.FwOtbSRI8gBo2yAif2eQKA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Jim Cramer on how Amazon is becoming a prime AI play",
-        "url": "https://www.cnbc.com/investingclub/video/2026/12/17/jim-cramer-on-how-amazon-is-becoming-a-prime-ai-play.html",
-        "publisher": "CNBC",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.A0EhBajYlKjYXhz5U2sJ1Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Amazon has said all along they would comply with safety and rules: Partnerships for NYC's Fulop",
-        "url": "https://www.cnbc.com/video/2026/12/17/amazon-has-said-all-along-they-would-comply-with-safety-and-rules-partnerships-for-nycs-fulop.html",
-        "publisher": "CNBC",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.4R4nK0zwwWyB9OaHx1seuQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -294,14 +294,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-        "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.1zWhoct_r6m1riVtUTMqrA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
         "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
         "publisher": "Bloomberg",
@@ -310,11 +302,19 @@
         "image_kind": "article"
       },
       {
-        "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-        "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+        "url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
         "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.J97wTH9vTwcWF-VdnPA1Hg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+        "publisher": "Meta",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.89jYNUVY1Ktw1TQ5vUCiAQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -396,6 +396,14 @@
         "image_kind": "article"
       },
       {
+        "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+        "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+        "publisher": "Reuters",
+        "date": "2026-12-04",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
         "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
         "publisher": "The Wall Street Journal",
@@ -406,14 +414,6 @@
       {
         "title": "TSMC confirms new $22.6 billion factory in Texas",
         "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-        "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
         "publisher": "Reuters",
         "date": "2026-12-16",
         "image": "",
@@ -797,6 +797,14 @@
         "image_kind": ""
       },
       {
+        "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.dvVaejYU9DOi0R_q3aLdNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
         "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
         "publisher": "Reuters",
@@ -811,14 +819,6 @@
         "date": "2026-12-08",
         "image": "https://www.bing.com/th?id=ONUT.Af_9deW4hAD3XvTOKawkDA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
-        "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
-        "publisher": "Synopsys",
-        "date": "2026-12-07",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "AMKR": [],
@@ -894,8 +894,8 @@
         "image_kind": ""
       },
       {
-        "title": "Michael Dell, a Dot-Com Era Survivor, Has Tips to Beat an AI Bust",
-        "url": "https://www.wsj.com/tech/ai/michael-dell-a-dot-com-era-survivor-has-tips-to-beat-an-ai-bust-7987db49",
+        "title": "How Dell Transformed From PC King to AI Infrastructure Giant",
+        "url": "https://www.wsj.com/video/how-dell-transformed-from-pc-king-to-ai-infrastructure-giant/272E6B65-4453-4A89-89B2-077CBB1A707A",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-17",
         "image": "",
@@ -1334,7 +1334,7 @@
         "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
         "publisher": "CNBC",
         "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108183656-1754669527774-gettyimages-2218892091-AFP_49Q43G8.jpeg?v=1790597370&w=1920&h=1080",
         "image_kind": "article"
       },
       {
@@ -1443,19 +1443,19 @@
         "image_kind": ""
       },
       {
-        "title": "'It's like Y2K every single day,' says Cloudflare CEO on AI cyber threats",
-        "url": "https://www.cnbc.com/video/2026/12/14/its-like-y2k-every-single-day-says-cloudflare-ceo-on-ai-cyber-threats.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.kCAromkKYGlx74wEeghZmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
         "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.yURWz88IQMLy4dlMsu63vQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cloudflare CEO Matthew Prince goes one-on-one with Jim Cramer",
+        "url": "https://www.cnbc.com/video/2026/12/14/cloudflare-ceo-matthew-prince-goes-one-on-one-with-jim-cramer.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.ujuoXoMp_ZnUw-Z4_OVjew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1478,18 +1478,18 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle Expands Native AI and Data Services on OCI with Snowflake",
-        "url": "https://www.snowflake.com/en/news/press-releases/oracle-expands-native-ai-and-data-services-on-oci-with-snowflake/",
-        "publisher": "Snowflake",
-        "date": "2026-10-26",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "How Snowflake's Accounting Team Cut Variance Commentary from Hours to Minutes with AI",
         "url": "https://www.snowflake.com/en/blog/ai-variance-commentary/",
         "publisher": "Snowflake",
         "date": "2026-12-07",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Every Action Observed: Full-Stack Agent Tracing with Cortex AI Gateway",
+        "url": "https://www.snowflake.com/en/blog/engineering/cortex-ai-gateway-agent-tracing/",
+        "publisher": "Snowflake",
+        "date": "2026-10-19",
         "image": "",
         "image_kind": ""
       }
@@ -1650,18 +1650,18 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-11",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Monolithic Power Systems, Inc. (MPWR.SG) | Stock Price & Latest News",
         "url": "https://www.reuters.com/markets/companies/MPWR.SG/key-details/",
         "publisher": "Reuters",
         "date": "2026-12-04",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=0ADC:LSE",
+        "publisher": "Financial Times",
+        "date": "2026-10-09",
         "image": "",
         "image_kind": ""
       }
