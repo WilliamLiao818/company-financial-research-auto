@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:38:55+00:00",
+  "generated_at": "2026-12-19T09:36:42+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -20,19 +20,19 @@
         "image_kind": ""
       },
       {
-        "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
-        "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/",
-        "publisher": "Reuters",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
         "url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936",
         "publisher": "Associated Press",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.vzmYubXUEQnNebxuJClLCA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+        "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.Jbldg1telPrxbL5MuzLCeg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -158,6 +158,14 @@
         "image_kind": "article"
       },
       {
+        "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
+        "url": "https://apnews.com/article/nvidia-wall-street-ai-chips-economy-china-68622370e9d2b3d9fe4c260a390e2d9f",
+        "publisher": "Associated Press",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.SsishujWi_GSqUHtgmj_BA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO",
         "url": "https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a",
         "publisher": "Associated Press",
@@ -171,14 +179,6 @@
         "publisher": "The New York Times",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.TpRdar0_9Voh-SGZbOz6ZQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
-        "url": "https://apnews.com/article/ai-2026-openai-anthropic-nvidia-china-9e7280d9b3469d7b750004b305ece7e8",
-        "publisher": "Associated Press",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT._ayGVAXyNs1ztgwaX-wiWw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -208,12 +208,12 @@
         "image_kind": ""
       },
       {
-        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
-        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
-        "publisher": "The New York Times",
-        "date": "2026-11-02",
-        "image": "",
-        "image_kind": ""
+        "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+        "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+        "publisher": "CNBC",
+        "date": "2026-12-08",
+        "image": "https://www.bing.com/th?id=ONUT.c7MOzZNmZosWNPeu2y_CiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AAPL": [
@@ -242,11 +242,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Frank Cappelleri on whether it's time to buy into Apple",
-        "url": "https://www.cnbc.com/video/2026/12/18/frank-cappelleri-on-whether-its-time-to-buy-into-apple.html",
+        "title": "Apple, Micron announce $8.5 billion deal to make memory chips in Virginia",
+        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-announce-8-point-5-billion-deal-to-make-memory-chips-in-virginia.html",
         "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.MRaoGqrJxr4QdEO8uJEgXw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -294,14 +294,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-        "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.1zWhoct_r6m1riVtUTMqrA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
         "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
         "publisher": "Bloomberg",
@@ -310,11 +302,19 @@
         "image_kind": "article"
       },
       {
-        "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-        "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+        "url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
         "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.J97wTH9vTwcWF-VdnPA1Hg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+        "publisher": "Meta",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.89jYNUVY1Ktw1TQ5vUCiAQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -396,14 +396,6 @@
         "image_kind": "article"
       },
       {
-        "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-        "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
-        "publisher": "Reuters",
-        "date": "2026-12-04",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
         "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
         "publisher": "The Wall Street Journal",
@@ -414,6 +406,14 @@
       {
         "title": "TSMC confirms new $22.6 billion factory in Texas",
         "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
+        "publisher": "Reuters",
+        "date": "2026-12-16",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+        "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
         "publisher": "Reuters",
         "date": "2026-12-16",
         "image": "",
@@ -566,14 +566,6 @@
         "image_kind": "article"
       },
       {
-        "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
-        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.QVE6dEm6TbRnbYM5eClIxQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
         "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
         "publisher": "CNBC",
@@ -584,6 +576,14 @@
       {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
+        "url": "https://www.cnbc.com/video/2026/12/18/microns-100-billion-plan-to-turn-new-york-into-an-ai-chip-hub.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
@@ -735,6 +735,14 @@
         "image_kind": "article"
       },
       {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
         "url": "https://newsroom.lamresearch.com/blog/advanced-packaging-next-frontier-ai-scaling/",
         "publisher": "Lam Research",
@@ -748,14 +756,6 @@
         "publisher": "Lam Research",
         "date": "2026-11-11",
         "image": "https://www.bing.com/th?id=ONUT.F-wuwaKitn7io1rm9LdCOw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Why I see a buying opportunity in Lam Research ahead of earnings",
-        "url": "https://www.cnbc.com/video/2026/10/15/why-i-see-a-buying-opportunity-in-lam-research-ahead-of-earnings.html",
-        "publisher": "CNBC",
-        "date": "2026-10-15",
-        "image": "https://www.bing.com/th?id=ONUT.ngkwSIO-bNJqcaCLO9vB7g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1478,18 +1478,18 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle Expands Native AI and Data Services on OCI with Snowflake",
-        "url": "https://www.snowflake.com/en/news/press-releases/oracle-expands-native-ai-and-data-services-on-oci-with-snowflake/",
+        "title": "Optimize Production AI Functions with CoCoEvolve",
+        "url": "https://www.snowflake.com/en/blog/engineering/optimize-cortex-ai-functions-cocoevolve/",
         "publisher": "Snowflake",
-        "date": "2026-10-26",
+        "date": "2026-11-09",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "How Snowflake's Accounting Team Cut Variance Commentary from Hours to Minutes with AI",
-        "url": "https://www.snowflake.com/en/blog/ai-variance-commentary/",
+        "title": "Oracle Expands Native AI and Data Services on OCI with Snowflake",
+        "url": "https://www.snowflake.com/en/news/press-releases/oracle-expands-native-ai-and-data-services-on-oci-with-snowflake/",
         "publisher": "Snowflake",
-        "date": "2026-12-07",
+        "date": "2026-10-26",
         "image": "",
         "image_kind": ""
       }
