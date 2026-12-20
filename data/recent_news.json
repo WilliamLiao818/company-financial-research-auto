@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-19T09:36:42+00:00",
+  "generated_at": "2026-12-20T09:42:49+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
-      {
-        "title": "Microsoft sued over technology used in AI processing chips",
-        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
         "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
@@ -33,6 +25,14 @@
         "publisher": "The New York Times",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.Jbldg1telPrxbL5MuzLCeg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.zzPKS4UkctpQFfh2Ua5JWw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -83,7 +83,7 @@
         "title": "Second Google engineer resigns publicly amid AI concerns",
         "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
         "publisher": "Associated Press",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
@@ -106,14 +106,6 @@
     ],
     "AVGO": [
       {
-        "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-        "publisher": "Reuters",
-        "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.ELyPkcsDkFuYS13QV15TTw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
         "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
         "publisher": "The Wall Street Journal",
@@ -122,20 +114,28 @@
         "image_kind": "article"
       },
       {
-        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
-        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
         "publisher": "Reuters",
-        "date": "2026-10-05",
+        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
-        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-07",
-        "image": "",
-        "image_kind": ""
+        "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "publisher": "CNBC",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.wx4pWr7y84fnaReekYakGA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle",
+        "url": "https://www.cnbc.com/video/2026/12/10/vanecks-nicholas-frasse-on-broadcom-earnings-and-the-ai-chip-supercycle.html",
+        "publisher": "CNBC",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.iEz6A7UKhio0NYptsT5F3g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "SNDK": [
@@ -174,11 +174,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
-        "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
-        "publisher": "The New York Times",
+        "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+        "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+        "publisher": "The Wall Street Journal",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.TpRdar0_9Voh-SGZbOz6ZQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.I2tmwNy_CoGxUo_pJb0T6w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -208,12 +208,12 @@
         "image_kind": ""
       },
       {
-        "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-        "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
-        "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.c7MOzZNmZosWNPeu2y_CiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
+        "date": "2026-11-02",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AAPL": [
@@ -224,14 +224,6 @@
         "date": "2026-12-16",
         "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
-        "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
       },
       {
         "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
@@ -248,39 +240,47 @@
         "date": "2026-12-16",
         "image": "https://www.bing.com/th?id=ONUT.MRaoGqrJxr4QdEO8uJEgXw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Frank Cappelleri on whether it's time to buy into Apple",
+        "url": "https://www.cnbc.com/video/2026/12/18/frank-cappelleri-on-whether-its-time-to-buy-into-apple.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMZN": [
-      {
-        "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-        "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.mpjRyIWaOLcEMA1M8lYrkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-        "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-        "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.7--H8_QLoMfkREx728vqoA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
       {
         "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
         "url": "https://apnews.com/article/nyc-amazon-deliveries-mamdani-bezos-f0ebcfb76b796182a983dc38f384385e",
         "publisher": "Associated Press",
         "date": "2026-12-17",
         "image": "https://www.bing.com/th?id=ONUT.Zkp3Vj2LdAoReE_Z7CEDAg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
+        "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.FwOtbSRI8gBo2yAif2eQKA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+        "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+        "publisher": "CNBC",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.M7xZG50sRfhZVUPzmHXy8A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,32 +558,32 @@
     ],
     "MU": [
       {
-        "title": "Stocks rise for third day but Micron stalls chip rally",
-        "url": "https://www.reuters.com/video/watch/idRW661418122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.PXl0RC2Sx1UjCEd6PptNzA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+        "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.Si7RxbW37gyP6MNJq4vFlQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
-        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
-        "publisher": "CNBC",
+        "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c",
+        "publisher": "The Wall Street Journal",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.QVE6dEm6TbRnbYM5eClIxQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
-        "url": "https://www.cnbc.com/video/2026/12/18/microns-100-billion-plan-to-turn-new-york-into-an-ai-chip-hub.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
@@ -898,8 +898,8 @@
         "url": "https://www.wsj.com/video/how-dell-transformed-from-pc-king-to-ai-infrastructure-giant/272E6B65-4453-4A89-89B2-077CBB1A707A",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-17",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.sq9_GzCBJn9SfIuiWh3DAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "HPE": [
@@ -1447,7 +1447,7 @@
         "url": "https://www.cnbc.com/video/2026/12/14/its-like-y2k-every-single-day-says-cloudflare-ceo-on-ai-cyber-threats.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.kCAromkKYGlx74wEeghZmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570619-2ED3-MM-B-BLOCK-SHORT-121426.jpg?v=1797294382&w=1920&h=1080",
         "image_kind": "article"
       },
       {
@@ -1649,6 +1649,14 @@
     ],
     "STM": [],
     "MPWR": [
+      {
+        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/income-statement/annual",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-19",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Monolithic Power Systems, Inc.",
         "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
