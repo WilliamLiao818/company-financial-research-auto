@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:08:03+00:00",
+  "generated_at": "2026-12-21T21:50:38+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -20,20 +20,20 @@
         "image_kind": "article"
       },
       {
+        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
         "publisher": "Bloomberg",
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "ORCL": [
@@ -72,12 +72,12 @@
     ],
     "GOOG": [
       {
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.JgPoQ_h2tmn6Hf5OUK46YA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Second Google engineer resigns publicly amid AI concerns",
@@ -158,11 +158,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.bsSANIcSVSkUiAV6NXK2_Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+        "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+        "publisher": "Associated Press",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.VAiPjv0f88DmdxLFKHByJg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+        "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.EFTgmaUghWwSVFNaihm-JQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -171,14 +179,6 @@
         "publisher": "Associated Press",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.SsishujWi_GSqUHtgmj_BA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO",
-        "url": "https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a",
-        "publisher": "Associated Press",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.sfur2HchgUuYrMgDRrCrOg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -226,14 +226,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
-        "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.nwuk4t13KuB8p1kSRWCh3w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Apple, Micron announce $8.5 billion deal to make memory chips in Virginia",
         "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-announce-8-point-5-billion-deal-to-make-memory-chips-in-virginia.html",
         "publisher": "CNBC",
@@ -248,6 +240,14 @@
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
+        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-deepen-ties-with-8-point-5-billion-memory-deal.html",
+        "publisher": "CNBC",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.5oWbV768IS_S-EHr9_DsjA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMZN": [
@@ -260,19 +260,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-        "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
+        "title": "Amazon, Vistra, X-Energy Plan Pennsylvania Nuclear Project",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/HYAhLghFzwcnFc3ZVmnq",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-20",
+        "image": "https://www.bing.com/th?id=ONUT.AWM2dVId8iSqNTR--wVCAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
-        "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.FwOtbSRI8gBo2yAif2eQKA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -294,28 +294,28 @@
         "image_kind": "article"
       },
       {
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.JgPoQ_h2tmn6Hf5OUK46YA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+        "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
+        "publisher": "Reuters",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.1zWhoct_r6m1riVtUTMqrA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
-        "url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
+        "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+        "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
         "publisher": "Reuters",
-        "date": "2026-12-17",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.J97wTH9vTwcWF-VdnPA1Hg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?",
+        "url": "https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-        "publisher": "Meta",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.89jYNUVY1Ktw1TQ5vUCiAQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "LITE": [
@@ -370,18 +370,18 @@
         "image_kind": ""
       },
       {
-        "title": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
-        "url": "https://www.wsj.com/video/applied-materials-ceo-addresses-250-million-export-control-fine/75C9BD12-B6AC-49F1-B3E4-DE4E30D1D3A1",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-09",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Dutch chip tool maker Besi soars after Applied Materials moves to double stake",
         "url": "https://www.reuters.com/business/shares-be-semiconductor-jump-over-9-after-applied-materials-raises-stake-20-2026-10-27/",
         "publisher": "Reuters",
         "date": "2026-10-27",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+        "url": "https://www.wsj.com/video/applied-materials-ceo-addresses-250-million-export-control-fine/75C9BD12-B6AC-49F1-B3E4-DE4E30D1D3A1",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-09",
         "image": "",
         "image_kind": ""
       }
@@ -558,6 +558,22 @@
     ],
     "MU": [
       {
+        "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
+        "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.Si7RxbW37gyP6MNJq4vFlQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
+        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Stocks rise for third day but Micron stalls chip rally",
         "url": "https://www.reuters.com/video/watch/idRW661418122026RP1/",
         "publisher": "Reuters",
@@ -566,27 +582,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
-        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "publisher": "CNBC",
+        "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
+        "publisher": "Bloomberg",
         "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.k5rPvfHFTP173cAvJizE1A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -797,14 +797,6 @@
         "image_kind": ""
       },
       {
-        "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.dvVaejYU9DOi0R_q3aLdNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
         "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
         "publisher": "Reuters",
@@ -818,6 +810,14 @@
         "publisher": "CNBC",
         "date": "2026-12-08",
         "image": "https://www.bing.com/th?id=ONUT.Af_9deW4hAD3XvTOKawkDA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
+        "url": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+        "publisher": "Synopsys",
+        "date": "2026-12-07",
+        "image": "https://www.bing.com/th?id=ONUT.kIjY3L84llGrNZCZzmTehQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -964,28 +964,28 @@
         "image_kind": ""
       },
       {
+        "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
+        "publisher": "Supermicro",
+        "date": "2026-12-16",
+        "image": "https://mmx.prnewswire.com/media/MS2055631/PR_Image_4U_16_1200x628_r2.jpg?id=OA3136070",
+        "image_kind": "article"
+      },
+      {
         "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
         "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
         "publisher": "Super Micro Computer, Inc. / PR Newswire",
         "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Supermicro Brings NVIDIA Aerial RAN Computer Solutions to the Network Edge with Nokia to Enable Low-latency AI Services",
-        "url": "https://www.prnewswire.com/news-releases/supermicro-brings-nvidia-aerial-ran-computer-solutions-to-the-network-edge-with-nokia-to-enable-low-latency-ai-services-302914853.html",
-        "publisher": "Super Micro Computer, Inc. / PR Newswire",
-        "date": "2026-10-21",
-        "image": "https://www.bing.com/th?id=ONUT.fFBvLOjtdzk6LTZIt03ldQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
         "image_kind": "article"
       },
       {
-        "title": "Super Micro Computer Shares Up as Preliminary Revenue Tops Guidance",
-        "url": "https://www.wsj.com/business/earnings/super-micro-computer-shares-up-as-preliminary-revenue-tops-guidance-be7f5f1f",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-20",
-        "image": "",
-        "image_kind": ""
+        "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
+        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Unifies-DCBBS-Proactive-Services-with-SuperCloud-Software-Suite-and-AI-Driven-Operations-to-Deliver-Guaranteed-99-9-GPU-and-AI-Infrastructure-Uptime/default.aspx",
+        "publisher": "Supermicro",
+        "date": "2026-12-09",
+        "image": "https://mmx.prnewswire.com/media/MS2052231/SuperCloud-Software-Suite-for-DCBBS.jpg?id=OA3126861",
+        "image_kind": "article"
       }
     ],
     "WDC": [
