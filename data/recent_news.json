@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:50:38+00:00",
+  "generated_at": "2026-12-22T04:11:35+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -54,30 +54,30 @@
         "image_kind": "article"
       },
       {
+        "title": "Oracle jumps but US stocks close down as energy shares weigh",
+        "url": "https://www.reuters.com/video/watch/idRW580415122026RP1/",
+        "publisher": "Reuters",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.K5xeulUOcjsXIBwouBt3iA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Oracle Earnings: The Highlights",
         "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-15",
         "image": "https://www.bing.com/th?id=ONUT.Asd_jzmsWSgYaGx-rqyKVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Oracle Sits on an AI Knife-Edge",
-        "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.ge7JhfWOqejkeLTRH82CKQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "GOOG": [
       {
-        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-        "publisher": "Reuters",
+        "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+        "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+        "publisher": "The Wall Street Journal",
         "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.pZ0GdZZaC2PjVcbIdqo11A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Second Google engineer resigns publicly amid AI concerns",
@@ -158,6 +158,14 @@
         "image_kind": "article"
       },
       {
+        "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
+        "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.Z4gYokfIl3yk6B7iLnVHuQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
         "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
         "publisher": "Associated Press",
@@ -171,14 +179,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.EFTgmaUghWwSVFNaihm-JQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy",
-        "url": "https://apnews.com/article/nvidia-wall-street-ai-chips-economy-china-68622370e9d2b3d9fe4c260a390e2d9f",
-        "publisher": "Associated Press",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.SsishujWi_GSqUHtgmj_BA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -268,19 +268,19 @@
         "image_kind": "article"
       },
       {
+        "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
+        "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.FwOtbSRI8gBo2yAif2eQKA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
         "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
         "publisher": "CNBC",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -302,12 +302,12 @@
         "image_kind": "article"
       },
       {
-        "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-        "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+        "title": "Rogue AI agents, Gaza strikes, Meta settlement (updated)",
+        "url": "https://www.reuters.com/podcasts/openai-agents-go-rogue-meta-settlement-cash-fight-ice-intel-2026-12-21/",
         "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.J97wTH9vTwcWF-VdnPA1Hg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?",
@@ -574,19 +574,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Stocks rise for third day but Micron stalls chip rally",
-        "url": "https://www.reuters.com/video/watch/idRW661418122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.PXl0RC2Sx1UjCEd6PptNzA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
         "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
         "publisher": "Bloomberg",
         "date": "2026-12-17",
         "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -777,14 +777,6 @@
         "date": "2026-10-26",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Cadence Expands ChipStack AI Super Agent with a New Agent for RTL Generation and Early PPA Optimization",
-        "url": "https://login.cadence.com/content/cadence-www/global/en_US/home/company/newsroom/press-releases/pr/2026/cadence-expands-chipstack-ai-super-agent-with-a-new-agent-for.html",
-        "publisher": "Cadence Design Systems, Inc.",
-        "date": "2026-09-22",
-        "image": "https://www.bing.com/th?id=ONUT.55pJ4-eQ8ZQIMa16nd4lww&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "SNPS": [
@@ -797,10 +789,10 @@
         "image_kind": ""
       },
       {
-        "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
-        "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
+        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
+        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
         "publisher": "Reuters",
-        "date": "2026-09-30",
+        "date": "2026-10-01",
         "image": "",
         "image_kind": ""
       },
@@ -976,8 +968,8 @@
         "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
         "publisher": "Super Micro Computer, Inc. / PR Newswire",
         "date": "2026-12-15",
-        "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
@@ -1478,18 +1470,18 @@
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
-        "publisher": "Snowflake",
-        "date": "2026-10-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Optimize Production AI Functions with CoCoEvolve",
         "url": "https://www.snowflake.com/en/blog/engineering/optimize-cortex-ai-functions-cocoevolve/",
         "publisher": "Snowflake",
         "date": "2026-11-09",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
+        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "publisher": "Snowflake",
+        "date": "2026-10-30",
         "image": "",
         "image_kind": ""
       }
@@ -1650,18 +1642,18 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/income-statement/annual",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-19",
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
+        "publisher": "Financial Times",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-11",
+        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/income-statement/annual",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-19",
         "image": "",
         "image_kind": ""
       },
@@ -2129,8 +2121,8 @@
         "url": "https://www.reuters.com/legal/transactional/dana-stockholders-approve-51-billion-eaton-mobility-deal-2026-12-07/",
         "publisher": "Reuters",
         "date": "2026-12-07",
-        "image": "https://www.bing.com/th?id=ONUT.XgFPgd8kCVUTck0_k1zC1w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "In first trade of MLB offseason, Red Sox deal Nate Eaton to Athletics",
