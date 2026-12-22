@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:11:35+00:00",
+  "generated_at": "2026-12-22T10:42:58+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -54,19 +54,19 @@
         "image_kind": "article"
       },
       {
+        "title": "Positive Oracle earnings result does little to ease AI jitters",
+        "url": "https://www.reuters.com/video/watch/idRW567015122026RP1/",
+        "publisher": "Reuters",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.9J1v8MDpR0Th8jWjMpZrrQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Oracle jumps but US stocks close down as energy shares weigh",
         "url": "https://www.reuters.com/video/watch/idRW580415122026RP1/",
         "publisher": "Reuters",
         "date": "2026-12-15",
         "image": "https://www.bing.com/th?id=ONUT.K5xeulUOcjsXIBwouBt3iA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Oracle Earnings: The Highlights",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.Asd_jzmsWSgYaGx-rqyKVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -96,11 +96,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-        "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
-        "publisher": "The Wall Street Journal",
+        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+        "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+        "publisher": "Associated Press",
         "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.Fw5aAoXXe8YNH-g_DVkMxg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,6 +150,14 @@
     ],
     "NVDA": [
       {
+        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+        "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
+        "publisher": "Associated Press",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.enxWkF53he9NYfOu9j_7pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
         "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac",
         "publisher": "Associated Press",
@@ -171,14 +179,6 @@
         "publisher": "Associated Press",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.VAiPjv0f88DmdxLFKHByJg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
-        "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.EFTgmaUghWwSVFNaihm-JQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -294,14 +294,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-        "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.1zWhoct_r6m1riVtUTMqrA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Rogue AI agents, Gaza strikes, Meta settlement (updated)",
         "url": "https://www.reuters.com/podcasts/openai-agents-go-rogue-meta-settlement-cash-fight-ice-intel-2026-12-21/",
         "publisher": "Reuters",
@@ -314,6 +306,14 @@
         "url": "https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html",
         "publisher": "The New York Times",
         "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+        "url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
+        "publisher": "Reuters",
+        "date": "2026-12-17",
         "image": "",
         "image_kind": ""
       }
@@ -446,12 +446,12 @@
         "image_kind": ""
       },
       {
-        "title": "EXCLUSIVE: Vietnam's first chip plant unlikely to meet 2027 target, sources say no deal yet with ASML",
-        "url": "https://www.reuters.com/world/asia-pacific/vietnams-first-chip-plant-unlikely-meet-2027-target-sources-say-no-deal-yet-with-2026-10-26/",
+        "title": "ASML to continue expansion plans despite new US bill on China sales",
+        "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
-        "date": "2026-10-26",
-        "image": "",
-        "image_kind": ""
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMD": [
@@ -490,6 +490,14 @@
     ],
     "INTC": [
       {
+        "title": "Intel wins major China AI chip commitments as Nvidia falters",
+        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+        "publisher": "Reuters",
+        "date": "2026-12-22",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "U.S. Stocks Slide as Amazon, Intel Earnings Spark More AI Selling",
         "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-amazon-intel-earnings-spark-more-ai-selling-5670f50d",
         "publisher": "The Wall Street Journal",
@@ -500,14 +508,6 @@
       {
         "title": "Intel shares tumble after hours, hit by chip supply constraints, big cash burn",
         "url": "https://www.reuters.com/business/intel-signals-slower-growth-pc-market-remains-under-pressure-2026-10-29/",
-        "publisher": "Reuters",
-        "date": "2026-10-29",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Amazon burns cash, Intel flags weak PC demand as AI boom's costs ripple across markets",
-        "url": "https://www.reuters.com/business/weak-quarter-intel-sends-shivers-through-cooling-chip-stocks-2026-10-29/",
         "publisher": "Reuters",
         "date": "2026-10-29",
         "image": "",
@@ -582,11 +582,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
+        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -789,10 +789,10 @@
         "image_kind": ""
       },
       {
-        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
-        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
+        "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
+        "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
         "publisher": "Reuters",
-        "date": "2026-10-01",
+        "date": "2026-09-30",
         "image": "",
         "image_kind": ""
       },
@@ -956,20 +956,20 @@
         "image_kind": ""
       },
       {
+        "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
+        "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
+        "publisher": "Super Micro Computer, Inc. / PR Newswire",
+        "date": "2026-12-15",
+        "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
+        "image_kind": "article"
+      },
+      {
         "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
         "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
         "publisher": "Supermicro",
         "date": "2026-12-16",
         "image": "https://mmx.prnewswire.com/media/MS2055631/PR_Image_4U_16_1200x628_r2.jpg?id=OA3136070",
         "image_kind": "article"
-      },
-      {
-        "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
-        "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
-        "publisher": "Super Micro Computer, Inc. / PR Newswire",
-        "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
       },
       {
         "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
@@ -1086,18 +1086,18 @@
         "image_kind": ""
       },
       {
-        "title": "Palantir and London mayor's office settle lawsuit over UK police contract",
-        "url": "https://www.reuters.com/legal/litigation/palantir-london-mayors-office-settle-lawsuit-over-uk-police-contract-2026-10-14/",
-        "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "PLTRUS.PE | Palantir Technologies Inc. Annual Balance Sheet",
         "url": "https://www.wsj.com/market-data/quotes/PE/XLIM/PLTRUS/financials/annual/balance-sheet",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
+        "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+        "publisher": "Reuters",
+        "date": "2026-11-27",
         "image": "",
         "image_kind": ""
       }
@@ -1435,19 +1435,19 @@
         "image_kind": ""
       },
       {
-        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-        "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.yURWz88IQMLy4dlMsu63vQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Cloudflare CEO Matthew Prince goes one-on-one with Jim Cramer",
         "url": "https://www.cnbc.com/video/2026/12/14/cloudflare-ceo-matthew-prince-goes-one-on-one-with-jim-cramer.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.ujuoXoMp_ZnUw-Z4_OVjew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+        "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.yURWz88IQMLy4dlMsu63vQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1470,18 +1470,18 @@
         "image_kind": ""
       },
       {
-        "title": "Optimize Production AI Functions with CoCoEvolve",
-        "url": "https://www.snowflake.com/en/blog/engineering/optimize-cortex-ai-functions-cocoevolve/",
-        "publisher": "Snowflake",
-        "date": "2026-11-09",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
         "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
         "publisher": "Snowflake",
         "date": "2026-10-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Optimize Production AI Functions with CoCoEvolve",
+        "url": "https://www.snowflake.com/en/blog/engineering/optimize-cortex-ai-functions-cocoevolve/",
+        "publisher": "Snowflake",
+        "date": "2026-11-09",
         "image": "",
         "image_kind": ""
       }
@@ -1642,18 +1642,18 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
         "url": "https://www.wsj.com/market-data/stock/mpwr/financials/income-statement/annual",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-19",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
+        "publisher": "Financial Times",
+        "date": "2026-12-11",
         "image": "",
         "image_kind": ""
       },
