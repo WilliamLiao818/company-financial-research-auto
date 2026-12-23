@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-23T19:42:17+00:00",
+  "generated_at": "2026-12-23T23:51:35+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
-      {
-        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -34,6 +26,14 @@
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.Jbldg1telPrxbL5MuzLCeg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
+        "url": "https://www.cnbc.com/video/2026/12/21/microsofts-nadella-warns-of-rising-ai-security-costs-as-openai-expands-access-to-unreleased-models.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.Onm61gF04oQNvVhVqY7Szg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "ORCL": [
@@ -43,6 +43,14 @@
         "publisher": "Bloomberg",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.GPt57jvDYeEyKX3Z5ig2Mg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle Earnings: The Highlights",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.Asd_jzmsWSgYaGx-rqyKVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -59,14 +67,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-        "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.yar4tY2L1d4LIjISbKuZWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -96,11 +96,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-        "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
-        "publisher": "The Wall Street Journal",
+        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+        "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+        "publisher": "Associated Press",
         "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.Fw5aAoXXe8YNH-g_DVkMxg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -118,24 +118,24 @@
         "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.jQdycnn2ZG5ljqIsUDvsZg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
-        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-        "publisher": "CNBC",
-        "date": "2026-12-09",
-        "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
-        "image_kind": "article"
+        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
+        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "publisher": "Reuters",
+        "date": "2026-10-05",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
+        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-07",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "SNDK": [
@@ -149,6 +149,14 @@
       }
     ],
     "NVDA": [
+      {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+        "publisher": "Reuters",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
         "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
@@ -164,14 +172,6 @@
         "date": "2026-12-22",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-        "publisher": "Reuters",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.oaf4vTYqo1Jg4Zdrn_FwtA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       },
       {
         "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
@@ -226,19 +226,19 @@
         "image_kind": ""
       },
       {
+        "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
+        "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Frank Cappelleri on whether it's time to buy into Apple",
         "url": "https://www.cnbc.com/video/2026/12/18/frank-cappelleri-on-whether-its-time-to-buy-into-apple.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
-        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-deepen-ties-with-8-point-5-billion-memory-deal.html",
-        "publisher": "CNBC",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.5oWbV768IS_S-EHr9_DsjA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -260,28 +260,28 @@
         "image_kind": "article"
       },
       {
-        "title": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion",
-        "url": "https://www.cnbc.com/video/2026/12/22/x-energy-ceo-j-clay-sell-amazon-and-vistra-deal-advances-nuclear-expansion.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.eggr-eGKQoQtzqbJk851Fg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+        "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-        "publisher": "CNBC",
+        "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+        "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+        "publisher": "Reuters",
         "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.ENw02kO9lI8BDYfhDrUYSg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-        "publisher": "CNBC",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
+        "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "META": [
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
-        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
-        "publisher": "Lam Research",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
         "publisher": "CNBC",
         "date": "2026-11-19",
         "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
+      },
+      {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -828,36 +828,36 @@
     "ANET": [],
     "CSCO": [
       {
-        "title": "Former Cisco CEO John Chambers on AI buildout: A recession is a realistic possibility in 2027",
-        "url": "https://www.cnbc.com/video/2026/12/11/former-cisco-ceo-john-chambers-on-ai-buildout-a-recession-is-a-realistic-possibility-in-2027.html",
-        "publisher": "CNBC",
-        "date": "2026-12-11",
-        "image": "https://www.bing.com/th?id=ONUT.ns2hEqKlv05s-qCKLy7a6A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Cisco lifts annual revenue forecast on strong AI networking demand",
+        "url": "https://www.reuters.com/business/media-telecom/cisco-raises-annual-revenue-forecast-strong-ai-networking-demand-2026-11-12/",
+        "publisher": "Reuters",
+        "date": "2026-11-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
+        "url": "https://www.reuters.com/legal/litigation/judge-denies-ai-source-code-review-us-patent-lawsuits-against-cisco-fortinet-2026-12-08/",
+        "publisher": "Reuters",
+        "date": "2026-12-08",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
+        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-23",
+        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Project Quarry Expands to Detecting Memory Poisoning in AI Agents",
-        "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
-        "publisher": "Cisco",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.sLch9_o-aYmTjbw9kpQBsA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
-        "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
-        "publisher": "Cisco",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.saKIU5TgRoN8q0GoeEMAuQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift",
-        "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift",
-        "publisher": "Cisco",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.-YP3_KQe_gFq-f9qtBpwqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
+        "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-12",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "DELL": [
@@ -916,8 +916,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -1314,6 +1314,14 @@
     ],
     "IBM": [
       {
+        "title": "IBM projects annual quantum revenue potential of $30 billion within a decade",
+        "url": "https://www.cnbc.com/video/2026/12/10/ibm-projects-annual-quantum-revenue-potential-of-30-billion-within-a-decade.html",
+        "publisher": "CNBC",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.LgQ48xCS-WDeqEQsdu_9nw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
         "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
         "publisher": "CNBC",
@@ -1335,14 +1343,6 @@
         "publisher": "CNBC",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.b3wVp9M0xcLQtanc-c4BPw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
-        "url": "https://www.cnbc.com/video/2026/12/22/trade-tracker-josh-brown-buys-ibm-and-palantir.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.CEC1zvTEBnuTJAS4H6XMFw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1427,12 +1427,12 @@
         "image_kind": ""
       },
       {
-        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
-        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-05",
-        "image": "",
-        "image_kind": ""
+        "title": "'It's like Y2K every single day,' says Cloudflare CEO on AI cyber threats",
+        "url": "https://www.cnbc.com/video/2026/12/14/its-like-y2k-every-single-day-says-cloudflare-ceo-on-ai-cyber-threats.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570619-2ED3-MM-B-BLOCK-SHORT-121426.jpg?v=1797294382&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
