@@ -1,73 +1,73 @@
 {
-  "generated_at": "2026-12-22T20:00:56+00:00",
+  "generated_at": "2026-12-23T01:44:12+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
       {
-        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
+        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
         "publisher": "Reuters",
-        "date": "2026-12-21",
+        "date": "2026-12-02",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
-        "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
-        "publisher": "Associated Press",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.Vqkrv0Ao0pm-n_HHvE_Z8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports",
+        "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
+        "publisher": "Reuters",
+        "date": "2026-11-06",
+        "image": "https://www.bing.com/th?id=ONUT.QKEZGE5zkbMSjtNdhIjsQg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
+        "title": "Microsoft Quarterly Profit Soars as Cloud Growth Accelerates",
+        "url": "https://www.wsj.com/tech/microsoft-msft-q1-earnings-report-2027-stock-5809ce40",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-28",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-        "publisher": "Bloomberg",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Microsoft’s Profit Jumps 32% Despite Big Increase in Spending",
+        "url": "https://www.nytimes.com/2026/10/28/technology/microsoft-earnings-ai.html",
+        "publisher": "The New York Times",
+        "date": "2026-10-28",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "ORCL": [
       {
-        "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-        "publisher": "Bloomberg",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.GPt57jvDYeEyKX3Z5ig2Mg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-16",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "url": "https://www.reuters.com/video/watch/idRW580415122026RP1/",
+        "title": "Positive Oracle earnings result does little to ease AI jitters",
+        "url": "https://www.reuters.com/video/watch/idRW567015122026RP1/",
         "publisher": "Reuters",
         "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.K5xeulUOcjsXIBwouBt3iA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.b-iuwxIzWey9neuoULYUcQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Oracle Sits on an AI Knife-Edge",
-        "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
+        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.ge7JhfWOqejkeLTRH82CKQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "date": "2026-10-07",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-        "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.yar4tY2L1d4LIjISbKuZWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "China’s Tencent leases 100,000 chips from Oracle to accelerate AI push, FT reports",
+        "url": "https://www.reuters.com/world/china/chinas-tencent-leases-100000-chips-oracle-accelerate-ai-push-ft-reports-2026-10-01/",
+        "publisher": "Reuters",
+        "date": "2026-10-01",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "GOOG": [
@@ -114,14 +114,6 @@
         "image_kind": "article"
       },
       {
-        "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
-        "url": "https://www.reuters.com/legal/legalindustry/uva-files-patent-lawsuit-against-broadcom-att-over-wi-fi-technology-2026-12-22/",
-        "publisher": "Reuters",
-        "date": "2026-12-22",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
         "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
         "publisher": "Reuters",
@@ -135,6 +127,14 @@
         "publisher": "CNBC",
         "date": "2026-12-09",
         "image": "https://www.bing.com/th?id=ONUT.wx4pWr7y84fnaReekYakGA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle",
+        "url": "https://www.cnbc.com/video/2026/12/10/vanecks-nicholas-frasse-on-broadcom-earnings-and-the-ai-chip-supercycle.html",
+        "publisher": "CNBC",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.iEz6A7UKhio0NYptsT5F3g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -150,70 +150,70 @@
     ],
     "NVDA": [
       {
-        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-        "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
-        "publisher": "Associated Press",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.enxWkF53he9NYfOu9j_7pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
-        "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
+        "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+        "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.Z4gYokfIl3yk6B7iLnVHuQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-        "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
-        "publisher": "Associated Press",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.VAiPjv0f88DmdxLFKHByJg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak",
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b",
-        "publisher": "Associated Press",
         "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.K8sy1GF6NxZJYMQ1hBDSDg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.bkMKEEFpmaMn16aAlOJ9Lg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "What US chip export controls will mean for Nvidia and the world",
+        "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-22",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+        "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+        "publisher": "Reuters",
+        "date": "2026-12-22",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/chinese-regulator-penalise-fintech-company-over-how-it-disclosed-nvidia-chip-2026-12-22/",
+        "publisher": "Reuters",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.4MuS8nOKfXIrIckPil-viQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "MRVL": [
       {
-        "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-        "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
-        "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.c7MOzZNmZosWNPeu2y_CiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Marvell raises 2028 revenue forecast on strong AI data center demand",
+        "url": "https://www.reuters.com/business/marvell-raises-2028-revenue-forecast-strong-ai-data-center-demand-2026-10-06/",
+        "publisher": "Reuters",
+        "date": "2026-10-06",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
+        "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-01",
+        "image": "https://www.bing.com/th?id=ONUT.pk6ZNipDmp0tSMjWMpCLUQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago",
-        "url": "https://www.cnbc.com/video/2026/12/08/marvell-ceo-on-lumentum-merger-combined-company-effectively-grew-2x-from-where-we-were-a-year-ago.html",
-        "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.c7MOzZNmZosWNPeu2y_CiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
+        "url": "https://www.wsj.com/business/deals/marvell-to-buy-lumentum-for-80-billion-in-all-stock-ai-deal-c9fd43a6",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-02",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Marvell Technology CEO Matt Murphy goes one-on-one with Jim Cramer",
-        "url": "https://www.cnbc.com/video/2026/12/08/marvell-technology-ceo-matt-murphy-goes-one-on-one-with-jim-cramer.html",
-        "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.1PfhbbAx1yr5cwDGXZVxnQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms",
-        "url": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
-        "publisher": "Marvell",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.DZ2TNfksQFeYSBe1KvxJMQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+        "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AAPL": [
@@ -224,6 +224,14 @@
         "date": "2026-12-16",
         "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+        "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+        "publisher": "Reuters",
+        "date": "2026-12-22",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Apple, Micron announce $8.5 billion deal to make memory chips in Virginia",
@@ -240,14 +248,6 @@
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Apple and Micron deepen ties with $8.5 billion memory deal",
-        "url": "https://www.cnbc.com/video/2026/12/16/apple-and-micron-deepen-ties-with-8-point-5-billion-memory-deal.html",
-        "publisher": "CNBC",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.5oWbV768IS_S-EHr9_DsjA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMZN": [
@@ -257,14 +257,6 @@
         "publisher": "Associated Press",
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.NBlPnsGKfFZmCNgLZO5TWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Amazon, Vistra, X-Energy Plan Pennsylvania Nuclear Project",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/HYAhLghFzwcnFc3ZVmnq",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.AWM2dVId8iSqNTR--wVCAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -281,6 +273,14 @@
         "publisher": "CNBC",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -302,20 +302,20 @@
         "image_kind": "article"
       },
       {
-        "title": "Rogue AI agents, Gaza strikes, Meta settlement (updated)",
-        "url": "https://www.reuters.com/podcasts/openai-agents-go-rogue-meta-settlement-cash-fight-ice-intel-2026-12-21/",
+        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+        "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
         "publisher": "Reuters",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.1zWhoct_r6m1riVtUTMqrA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Can Meta, Amazon and Google Convince People to Give A.I. Products for Christmas?",
+        "url": "https://www.nytimes.com/2026/12/20/style/christmas-gifts-ai-products-meta-google-amazon.html",
+        "publisher": "The New York Times",
         "date": "2026-12-21",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-        "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.DAIqshCTItvkifP19C1RWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "LITE": [
@@ -328,6 +328,14 @@
         "image_kind": ""
       },
       {
+        "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+        "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Marvell doubles down on AI boom with costly $115 billion Lumentum deal",
         "url": "https://www.reuters.com/legal/transactional/marvell-buy-lumentum-115-billion-deal-ai-data-center-bet-2026-11-02/",
         "publisher": "Reuters",
@@ -336,20 +344,12 @@
         "image_kind": "article"
       },
       {
-        "title": "How Marvell and Lumentum stack up in AI's optical race",
-        "url": "https://www.reuters.com/business/how-marvell-lumentum-stack-up-ais-optical-race-2026-11-02/",
-        "publisher": "Reuters",
-        "date": "2026-11-02",
+        "title": "LITE.AT | Lumentum Holdings Inc. Quarterly Balance Sheet",
+        "url": "https://www.wsj.com/market-data/quotes/AT/XWBO/LITE/financials/quarter/balance-sheet",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-17",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
-        "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
-        "publisher": "CNBC",
-        "date": "2026-12-08",
-        "image": "https://www.bing.com/th?id=ONUT.c7MOzZNmZosWNPeu2y_CiQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMAT": [
@@ -370,23 +370,31 @@
         "image_kind": ""
       },
       {
-        "title": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
-        "url": "https://www.wsj.com/video/applied-materials-ceo-addresses-250-million-export-control-fine/75C9BD12-B6AC-49F1-B3E4-DE4E30D1D3A1",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-09",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Dutch chip tool maker Besi soars after Applied Materials moves to double stake",
         "url": "https://www.reuters.com/business/shares-be-semiconductor-jump-over-9-after-applied-materials-raises-stake-20-2026-10-27/",
         "publisher": "Reuters",
         "date": "2026-10-27",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+        "url": "https://www.wsj.com/video/applied-materials-ceo-addresses-250-million-export-control-fine/75C9BD12-B6AC-49F1-B3E4-DE4E30D1D3A1",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-09",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "TSM": [
+      {
+        "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
+        "publisher": "Bloomberg",
+        "date": "2026-12-09",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
         "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
@@ -406,14 +414,6 @@
       {
         "title": "TSMC confirms new $22.6 billion factory in Texas",
         "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-        "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
         "publisher": "Reuters",
         "date": "2026-12-16",
         "image": "",
@@ -480,12 +480,12 @@
         "image_kind": ""
       },
       {
-        "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
-        "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
-        "publisher": "AMD",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.EKw0dDCy4UJIAcatIxnweA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "AMD to Acquire World Labs for $8.2 Billion",
+        "url": "https://www.wsj.com/tech/ai/amd-to-acquire-world-labs-for-8-2-billion-a8d03d11",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-09-28",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "INTC": [
@@ -496,14 +496,6 @@
         "date": "2026-12-22",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Lutnick Touts Intel Deal",
-        "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/fkK2My5MaJpB1HNdCjhy",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.-oRPLYEp81Qhbxc58vl0gw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       },
       {
         "title": "U.S. Stocks Slide as Amazon, Intel Earnings Spark More AI Selling",
@@ -520,6 +512,14 @@
         "date": "2026-10-29",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+        "publisher": "Bloomberg",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.iV7jqvLAKPm3Kr5rEDHiBg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "QCOM": [
@@ -592,22 +592,6 @@
     ],
     "TXN": [
       {
-        "title": "I'm buying Texas Instruments after the chip sell-off. Here's why I see growth and income",
-        "url": "https://www.cnbc.com/2026/11/23/im-buying-texas-instruments-after-the-chip-sell-off-heres-why-i-see-growth-and-income.html",
-        "publisher": "CNBC",
-        "date": "2026-11-23",
-        "image": "https://image.cnbcfm.com/api/v1/image/108555874-1795121591371-gettyimages-1238168136-20220201SOPAMASL012.jpeg?v=1795121618&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
-        "title": "Trade Tracker: Kevin Simpson buys Texas Instruments",
-        "url": "https://www.cnbc.com/video/2026/11/20/trade-tracker-kevin-simpson-buys-texas-instruments.html",
-        "publisher": "CNBC",
-        "date": "2026-11-20",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556650-17951965531795196551-49756855512-1080pnbcnews.jpg?v=1795196552&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
         "title": "Texas Instruments Posts Higher Profit, Revenue",
         "url": "https://www.wsj.com/business/earnings/texas-instruments-posts-higher-profit-revenue-23a867a6",
         "publisher": "The Wall Street Journal",
@@ -622,6 +606,22 @@
         "date": "2026-10-21",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "I'm buying Texas Instruments after the chip sell-off. Here's why I see growth and income",
+        "url": "https://www.cnbc.com/2026/11/23/im-buying-texas-instruments-after-the-chip-sell-off-heres-why-i-see-growth-and-income.html",
+        "publisher": "CNBC",
+        "date": "2026-11-23",
+        "image": "https://image.cnbcfm.com/api/v1/image/108555874-1795121591371-gettyimages-1238168136-20220201SOPAMASL012.jpeg?v=1795121618&w=1920&h=1080",
+        "image_kind": "article"
+      },
+      {
+        "title": "Trade Tracker: Kevin Simpson buys Texas Instruments",
+        "url": "https://www.cnbc.com/video/2026/11/20/trade-tracker-kevin-simpson-buys-texas-instruments.html",
+        "publisher": "CNBC",
+        "date": "2026-11-20",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556650-17951965531795196551-49756855512-1080pnbcnews.jpg?v=1795196552&w=1920&h=1080",
+        "image_kind": "article"
       }
     ],
     "ADI": [
@@ -700,10 +700,10 @@
     ],
     "GFS": [
       {
-        "title": "GlobalFoundries to Build Two Chip Plants With Up to $21 Billion Funding",
-        "url": "https://www.wsj.com/tech/globalfoundries-to-build-two-chip-fabs-with-up-to-21-billion-funding-e74083ac",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-14",
+        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
+        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
+        "publisher": "Reuters",
+        "date": "2026-10-08",
         "image": "",
         "image_kind": ""
       },
@@ -716,10 +716,10 @@
         "image_kind": ""
       },
       {
-        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
-        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
-        "publisher": "Reuters",
-        "date": "2026-10-08",
+        "title": "GlobalFoundries to Build Two Chip Plants With Up to $21 Billion Funding",
+        "url": "https://www.wsj.com/tech/globalfoundries-to-build-two-chip-fabs-with-up-to-21-billion-funding-e74083ac",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-14",
         "image": "",
         "image_kind": ""
       }
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
-        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
         "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
         "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
         "publisher": "Lam Research",
         "date": "2026-12-14",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
+        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-11-19",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -781,6 +781,14 @@
     ],
     "SNPS": [
       {
+        "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work",
+        "url": "https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/",
+        "publisher": "Reuters",
+        "date": "2026-09-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
         "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
         "publisher": "Reuters",
@@ -803,14 +811,6 @@
         "date": "2026-12-07",
         "image": "https://www.bing.com/th?id=ONUT.kIjY3L84llGrNZCZzmTehQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work",
-        "url": "https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/",
-        "publisher": "Reuters",
-        "date": "2026-09-30",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "AMKR": [],
@@ -862,20 +862,20 @@
     ],
     "DELL": [
       {
+        "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
+        "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
+        "publisher": "Reuters",
+        "date": "2026-11-24",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
         "publisher": "Reuters",
         "date": "2026-11-23",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-        "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/",
-        "publisher": "Reuters",
-        "date": "2026-12-11",
-        "image": "https://www.bing.com/th?id=ONUT.AUY9BfivEdEDTPACbj0LRg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       },
       {
         "title": "Dell Lifts Outlook as Revenue Doubles on Server Demand",
@@ -904,6 +904,14 @@
         "image_kind": "article"
       },
       {
+        "title": "Dell, HPE results to put AI demand to the test after tech rout",
+        "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
+        "publisher": "Reuters",
+        "date": "2026-11-23",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "HPE shares tumble as shrinking AI margins overshadow upbeat forecast",
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
@@ -916,14 +924,6 @@
         "url": "https://www.wsj.com/business/deals/hpe-adds-former-jpmorgan-exec-to-board-amends-agreement-with-elliott-investment-fb99517b",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-18",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Dell, HPE results to put AI demand to the test after tech rout",
-        "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
-        "publisher": "Reuters",
-        "date": "2026-11-23",
         "image": "",
         "image_kind": ""
       }
@@ -948,6 +948,14 @@
     ],
     "SMCI": [
       {
+        "title": "Super Micro Computer Revenue Surges on AI Infrastructure Demand",
+        "url": "https://www.wsj.com/business/earnings/super-micro-computer-revenue-surges-on-ai-infrastructure-demand-32e5542c",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-03",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
         "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
         "publisher": "Supermicro",
@@ -960,8 +968,8 @@
         "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
         "publisher": "Super Micro Computer, Inc. / PR Newswire",
         "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
+        "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
+        "image_kind": "article"
       },
       {
         "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
@@ -970,14 +978,6 @@
         "date": "2026-12-09",
         "image": "https://mmx.prnewswire.com/media/MS2052231/SuperCloud-Software-Suite-for-DCBBS.jpg?id=OA3126861",
         "image_kind": "article"
-      },
-      {
-        "title": "Super Micro Computer Revenue Surges on AI Infrastructure Demand",
-        "url": "https://www.wsj.com/business/earnings/super-micro-computer-revenue-surges-on-ai-infrastructure-demand-32e5542c",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-03",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "WDC": [
@@ -1070,18 +1070,10 @@
     ],
     "PLTR": [
       {
-        "title": "PLTRUS.PE | Palantir Technologies Inc. Annual Balance Sheet",
-        "url": "https://www.wsj.com/market-data/quotes/PE/XLIM/PLTRUS/financials/annual/balance-sheet",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
-        "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+        "title": "Palantir forecasts strong quarterly revenue on AI demand",
+        "url": "https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/",
         "publisher": "Reuters",
-        "date": "2026-11-27",
+        "date": "2026-11-02",
         "image": "",
         "image_kind": ""
       },
@@ -1094,10 +1086,18 @@
         "image_kind": ""
       },
       {
-        "title": "Palantir forecasts strong quarterly revenue on AI demand",
-        "url": "https://www.reuters.com/technology/palantir-tops-third-quarter-revenue-estimates-strong-ai-software-demand-2026-11-02/",
+        "title": "Palantir and London mayor's office settle lawsuit over UK police contract",
+        "url": "https://www.reuters.com/legal/litigation/palantir-london-mayors-office-settle-lawsuit-over-uk-police-contract-2026-10-14/",
         "publisher": "Reuters",
-        "date": "2026-11-02",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "PLTRUS.PE | Palantir Technologies Inc. Annual Balance Sheet",
+        "url": "https://www.wsj.com/market-data/quotes/PE/XLIM/PLTRUS/financials/annual/balance-sheet",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-14",
         "image": "",
         "image_kind": ""
       }
@@ -1314,18 +1314,18 @@
     ],
     "IBM": [
       {
-        "title": "IBM projects annual quantum revenue potential of $30 billion within a decade",
-        "url": "https://www.cnbc.com/video/2026/12/10/ibm-projects-annual-quantum-revenue-potential-of-30-billion-within-a-decade.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://www.bing.com/th?id=ONUT.LgQ48xCS-WDeqEQsdu_9nw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
         "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
         "publisher": "CNBC",
         "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cramer's lightning round: Buy IBM",
+        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
@@ -1423,6 +1423,14 @@
         "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
         "publisher": "Reuters",
         "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.yQ2j_02UBCL2fuSZYuGa8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
+        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-05",
         "image": "",
         "image_kind": ""
       },
@@ -1440,14 +1448,6 @@
         "publisher": "CNBC",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.yURWz88IQMLy4dlMsu63vQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Cloudflare CEO Matthew Prince goes one-on-one with Jim Cramer",
-        "url": "https://www.cnbc.com/video/2026/12/14/cloudflare-ceo-matthew-prince-goes-one-on-one-with-jim-cramer.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.ujuoXoMp_ZnUw-Z4_OVjew&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -1669,20 +1669,20 @@
     "SWKS": [],
     "STX": [
       {
-        "title": "UBS 30th Annual Global Technology and AI Conference 2026",
-        "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
-        "publisher": "Seagate",
-        "date": "2026-11-30",
-        "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
-        "image_kind": "article"
-      },
-      {
         "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
         "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-27",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "UBS 30th Annual Global Technology and AI Conference 2026",
+        "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
+        "publisher": "Seagate",
+        "date": "2026-11-30",
+        "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
+        "image_kind": "article"
       },
       {
         "title": "Seagate falls in extended trading on quarterly results",
@@ -2109,6 +2109,14 @@
     ],
     "ETN": [
       {
+        "title": "Eaton to acquire Italy's grid equipment maker COL Group for €810 million to expand in Europe",
+        "url": "https://www.reuters.com/business/eaton-acquire-italys-grid-equipment-maker-col-group-810-million-expand-europe-2026-09-25/",
+        "publisher": "Reuters",
+        "date": "2026-09-25",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Dana stockholders approve $5.1 billion Eaton mobility deal",
         "url": "https://www.reuters.com/legal/transactional/dana-stockholders-approve-51-billion-eaton-mobility-deal-2026-12-07/",
         "publisher": "Reuters",
@@ -2121,14 +2129,6 @@
         "url": "https://www.nytimes.com/athletic/7736443/2026/10/29/nate-eaton-red-sox-athletics-trade/",
         "publisher": "The New York Times",
         "date": "2026-10-29",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Eaton to acquire Italy's grid equipment maker COL Group for €810 million to expand in Europe",
-        "url": "https://www.reuters.com/business/eaton-acquire-italys-grid-equipment-maker-col-group-810-million-expand-europe-2026-09-25/",
-        "publisher": "Reuters",
-        "date": "2026-09-25",
         "image": "",
         "image_kind": ""
       }
