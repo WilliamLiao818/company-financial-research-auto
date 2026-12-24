@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:39:46+00:00",
+  "generated_at": "2026-12-24T23:46:38+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -46,14 +46,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
-        "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
-        "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Oracle Sits on an AI Knife-Edge",
         "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
         "publisher": "The Wall Street Journal",
@@ -67,6 +59,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.RiYtpBHi2qjMqEhgjD7HKg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -234,19 +234,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Apple rewards shareholders while its rivals pour billions into AI",
-        "url": "https://www.cnbc.com/video/2026/12/23/apple-rewards-shareholders-while-its-rivals-pour-billions-into-ai.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.JWkjER-qYL8WZ_RWd-_64g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Frank Cappelleri on whether it's time to buy into Apple",
         "url": "https://www.cnbc.com/video/2026/12/18/frank-cappelleri-on-whether-its-time-to-buy-into-apple.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Apple Music introduces Selfie Sing",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+        "publisher": "Apple",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.Rs6npmtkCLx_Ee2dJxYAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -256,8 +256,8 @@
         "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
         "publisher": "Reuters",
         "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
@@ -268,20 +268,20 @@
         "image_kind": "article"
       },
       {
-        "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
-        "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.FwOtbSRI8gBo2yAif2eQKA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
         "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
         "publisher": "The New York Times",
         "date": "2026-12-17",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion",
+        "url": "https://www.cnbc.com/video/2026/12/22/x-energy-ceo-j-clay-sell-amazon-and-vistra-deal-advances-nuclear-expansion.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.eggr-eGKQoQtzqbJk851Fg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "META": [
@@ -291,6 +291,14 @@
         "publisher": "Reuters",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.5UsyqPkTSqgsa7rMaJo2Cw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Louisiana landowners sued over project to power Meta data center",
+        "url": "https://apnews.com/video/louisiana-landowners-sued-over-project-to-power-meta-data-center-a330c92353c94b7b9ba4a0ec6ff5b8d7",
+        "publisher": "Associated Press",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.Z0e7YmrfRByoXxOf1x1H1Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -307,14 +315,6 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.ZiXfbt7VaRyfWxNKZKIDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
-        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
-        "publisher": "The New York Times",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
-        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
-        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
-        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
-        "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "AI demand to exceed supply for 2 more years, says ASML",
-        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-10-13",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.X2tlyZmbgyT2eOVpm7bKkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.1uhjgvYJdt4d05AuTkCpRQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,14 +558,6 @@
     ],
     "MU": [
       {
-        "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-        "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.Si7RxbW37gyP6MNJq4vFlQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Stocks rise for third day but Micron stalls chip rally",
         "url": "https://www.reuters.com/video/watch/idRW661418122026RP1/",
         "publisher": "Reuters",
@@ -587,6 +579,14 @@
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "publisher": "CNBC",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.k5rPvfHFTP173cAvJizE1A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -916,8 +916,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -956,19 +956,19 @@
         "image_kind": ""
       },
       {
+        "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
+        "publisher": "Supermicro",
+        "date": "2026-12-16",
+        "image": "https://mmx.prnewswire.com/media/MS2055631/PR_Image_4U_16_1200x628_r2.jpg?id=OA3136070",
+        "image_kind": "article"
+      },
+      {
         "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
         "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
         "publisher": "Super Micro Computer, Inc. / PR Newswire",
         "date": "2026-12-15",
         "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
-        "image_kind": "article"
-      },
-      {
-        "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
-        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Unifies-DCBBS-Proactive-Services-with-SuperCloud-Software-Suite-and-AI-Driven-Operations-to-Deliver-Guaranteed-99-9-GPU-and-AI-Infrastructure-Uptime/default.aspx",
-        "publisher": "Supermicro",
-        "date": "2026-12-09",
-        "image": "https://mmx.prnewswire.com/media/MS2052231/SuperCloud-Software-Suite-for-DCBBS.jpg?id=OA3126861",
         "image_kind": "article"
       }
     ],
@@ -1306,36 +1306,36 @@
     ],
     "IBM": [
       {
-        "title": "IBM raises annual software revenue outlook as deal delays ease",
-        "url": "https://www.reuters.com/business/ibm-raises-annual-software-revenue-outlook-deal-delays-ease-2026-10-21/",
-        "publisher": "Reuters",
-        "date": "2026-10-21",
-        "image": "",
-        "image_kind": ""
+        "title": "Cramer's lightning round: Buy IBM",
+        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "What’s News in Markets: Meta’s AI Bill, IBM’s Comeback, Musk Explores Merger",
-        "url": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-metas-ai-bill-ibms-comeback-musk-explores-merger/646fd7e5-95b8-4443-b827-ce44bb9ecbfb",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-24",
-        "image": "",
-        "image_kind": ""
+        "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+        "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.b3wVp9M0xcLQtanc-c4BPw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "IBM Reports Higher Profit as Some Delayed Deals Come Through",
-        "url": "https://www.wsj.com/business/earnings/ibm-reports-higher-profit-as-some-slipped-deals-come-through-c0bb0640",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-21",
-        "image": "",
-        "image_kind": ""
+        "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
+        "url": "https://www.cnbc.com/video/2026/12/22/trade-tracker-josh-brown-buys-ibm-and-palantir.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.CEC1zvTEBnuTJAS4H6XMFw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "Former IBM employee drops trade-secret lawsuit against company",
-        "url": "https://www.reuters.com/legal/litigation/former-ibm-employee-drops-trade-secret-lawsuit-against-company-2026-12-01/",
-        "publisher": "Reuters",
-        "date": "2026-12-01",
-        "image": "",
-        "image_kind": ""
+        "title": "IBM CEO Arvind Krishna: We see ourselves as a leader in quantum computing",
+        "url": "https://www.cnbc.com/video/2026/12/10/ibm-ceo-arvind-krishna-we-see-ourselves-as-a-leader-in-quantum-computing.html",
+        "publisher": "CNBC",
+        "date": "2026-12-10",
+        "image": "https://image.cnbcfm.com/api/v1/image/108568373-1796921649155-1796921563-50158046705-hd.jpg?v=1796921650&w=1920&h=1080",
+        "image_kind": "article"
       }
     ],
     "ACN": [
@@ -1462,10 +1462,10 @@
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
+        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
         "publisher": "Snowflake",
-        "date": "2026-10-30",
+        "date": "2026-11-30",
         "image": "",
         "image_kind": ""
       },
