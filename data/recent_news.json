@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:27:35+00:00",
+  "generated_at": "2026-12-25T23:33:13+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -83,7 +83,7 @@
         "title": "Second Google engineer resigns publicly amid AI concerns",
         "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
         "publisher": "Associated Press",
-        "date": "2026-12-19",
+        "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
@@ -96,11 +96,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Youssef Squali: Google search growth to rebound, TPU sales to surge in 2027",
-        "url": "https://www.cnbc.com/video/2026/12/24/youssef-squali-google-search-growth-to-rebound-tpu-sales-to-surge-in-2027.html",
-        "publisher": "CNBC",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.roV4tlRTOgZpIulKiqIcdQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+        "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+        "publisher": "Associated Press",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -166,19 +166,19 @@
         "image_kind": "article"
       },
       {
-        "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
-        "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.vD2dse5Fzq3pf9XZq7DPgg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
         "url": "https://www.cnbc.com/video/2026/12/23/spacex-nvidia-deal-signals-ai-power-consolidation-risks-big-technologys-kantrowitz.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
         "image": "https://www.bing.com/th?id=ONUT.0GbnB2pVEHVVEpF_e5J_bw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -438,19 +438,19 @@
         "image_kind": "article"
       },
       {
-        "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.1uhjgvYJdt4d05AuTkCpRQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
         "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
         "image": "https://image.cnbcfm.com/api/v1/image/108258178-1769608364156-asml_high_na_still.jpg?v=1769608421&w=1920&h=1080",
+        "image_kind": "article"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -574,19 +574,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Stocks rise for third day but Micron stalls chip rally",
-        "url": "https://www.reuters.com/video/watch/idRW661418122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.PXl0RC2Sx1UjCEd6PptNzA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
         "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
         "publisher": "Bloomberg",
         "date": "2026-12-17",
         "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -848,8 +848,8 @@
         "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
@@ -1306,36 +1306,36 @@
     ],
     "IBM": [
       {
-        "title": "Cramer's lightning round: Buy IBM",
-        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "IBM raises annual software revenue outlook as deal delays ease",
+        "url": "https://www.reuters.com/business/ibm-raises-annual-software-revenue-outlook-deal-delays-ease-2026-10-21/",
+        "publisher": "Reuters",
+        "date": "2026-10-21",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-        "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.b3wVp9M0xcLQtanc-c4BPw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "What’s News in Markets: Meta’s AI Bill, IBM’s Comeback, Musk Explores Merger",
+        "url": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-metas-ai-bill-ibms-comeback-musk-explores-merger/646fd7e5-95b8-4443-b827-ce44bb9ecbfb",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-24",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
-        "url": "https://www.cnbc.com/video/2026/12/22/trade-tracker-josh-brown-buys-ibm-and-palantir.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.CEC1zvTEBnuTJAS4H6XMFw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "IBM Reports Higher Profit as Some Delayed Deals Come Through",
+        "url": "https://www.wsj.com/business/earnings/ibm-reports-higher-profit-as-some-slipped-deals-come-through-c0bb0640",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-21",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "IBM CEO Arvind Krishna: We see ourselves as a leader in quantum computing",
-        "url": "https://www.cnbc.com/video/2026/12/10/ibm-ceo-arvind-krishna-we-see-ourselves-as-a-leader-in-quantum-computing.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://image.cnbcfm.com/api/v1/image/108568373-1796921649155-1796921563-50158046705-hd.jpg?v=1796921650&w=1920&h=1080",
-        "image_kind": "article"
+        "title": "Former IBM employee drops trade-secret lawsuit against company",
+        "url": "https://www.reuters.com/legal/litigation/former-ibm-employee-drops-trade-secret-lawsuit-against-company-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "ACN": [
