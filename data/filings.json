@@ -400,10 +400,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-03",
-      "form": "10-Q",
-      "accession": "0001408710-26-000041",
-      "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/0001408710-26-000041-index.htm"
+      "filed": "2026-12-11",
+      "form": "8-K",
+      "accession": "0001408710-26-000043",
+      "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000043/0001408710-26-000043-index.htm"
     }
   },
   "GFS": {
