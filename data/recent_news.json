@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:46:38+00:00",
+  "generated_at": "2026-12-25T11:01:04+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -88,19 +88,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
-        "publisher": "Bloomberg",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.vOTx0LVvjwV6rtpHzLKGvA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Google launches Gemini Helium AI model that can cut coding costs",
         "url": "https://www.cnbc.com/video/2026/12/18/google-launches-gemini-helium-ai-model-that-can-cut-coding-costs.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.II__TBcK28IXxTlQIgUt0A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Youssef Squali: Google search growth to rebound, TPU sales to surge in 2027",
+        "url": "https://www.cnbc.com/video/2026/12/24/youssef-squali-google-search-growth-to-rebound-tpu-sales-to-surge-in-2027.html",
+        "publisher": "CNBC",
+        "date": "2026-12-24",
+        "image": "https://www.bing.com/th?id=ONUT.roV4tlRTOgZpIulKiqIcdQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -218,6 +218,14 @@
     ],
     "AAPL": [
       {
+        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
+        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
         "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
         "publisher": "Reuters",
@@ -240,17 +248,25 @@
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.xuiHKWzaAts0_BYNEtrMdw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Apple Music introduces Selfie Sing",
-        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-        "publisher": "Apple",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.Rs6npmtkCLx_Ee2dJxYAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMZN": [
+      {
+        "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+        "url": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
+        "publisher": "Associated Press",
+        "date": "2026-12-20",
+        "image": "https://www.bing.com/th?id=ONUT.NBlPnsGKfFZmCNgLZO5TWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Amazon, Vistra, X-Energy Plan Pennsylvania Nuclear Project",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/HYAhLghFzwcnFc3ZVmnq",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.AWM2dVId8iSqNTR--wVCAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
         "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
@@ -266,22 +282,6 @@
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.ENw02kO9lI8BDYfhDrUYSg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-        "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion",
-        "url": "https://www.cnbc.com/video/2026/12/22/x-energy-ceo-j-clay-sell-amazon-and-vistra-deal-advances-nuclear-expansion.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.eggr-eGKQoQtzqbJk851Fg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "META": [
@@ -291,14 +291,6 @@
         "publisher": "Reuters",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.5UsyqPkTSqgsa7rMaJo2Cw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Louisiana landowners sued over project to power Meta data center",
-        "url": "https://apnews.com/video/louisiana-landowners-sued-over-project-to-power-meta-data-center-a330c92353c94b7b9ba4a0ec6ff5b8d7",
-        "publisher": "Associated Press",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.Z0e7YmrfRByoXxOf1x1H1Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -315,6 +307,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.ZiXfbt7VaRyfWxNKZKIDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
+        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
+        "publisher": "The New York Times",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -566,11 +566,11 @@
         "image_kind": "article"
       },
       {
-        "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
-        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c",
-        "publisher": "The Wall Street Journal",
+        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
+        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
+        "publisher": "CNBC",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.QVE6dEm6TbRnbYM5eClIxQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -582,11 +582,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "title": "Trade Tracker: Jim Lebenthal buys more Micron",
+        "url": "https://www.cnbc.com/video/2026/12/21/trade-tracker-jim-lebenthal-buys-more-micron.html",
         "publisher": "CNBC",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.k5rPvfHFTP173cAvJizE1A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.xyimFFFp0m1n6X30mq-ucg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -828,36 +828,36 @@
     "ANET": [],
     "CSCO": [
       {
-        "title": "Cisco lifts annual revenue forecast on strong AI networking demand",
-        "url": "https://www.reuters.com/business/media-telecom/cisco-raises-annual-revenue-forecast-strong-ai-networking-demand-2026-11-12/",
-        "publisher": "Reuters",
-        "date": "2026-11-12",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Judge denies AI source code review in US patent lawsuits against Cisco, Fortinet",
-        "url": "https://www.reuters.com/legal/litigation/judge-denies-ai-source-code-review-us-patent-lawsuits-against-cisco-fortinet-2026-12-08/",
-        "publisher": "Reuters",
-        "date": "2026-12-08",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
-        "url": "https://www.wsj.com/tech/cisco-openai-launch-project-to-safeguard-agentic-ai-f48e6420",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Former Cisco CEO John Chambers on AI buildout: A recession is a realistic possibility in 2027",
+        "url": "https://www.cnbc.com/video/2026/12/11/former-cisco-ceo-john-chambers-on-ai-buildout-a-recession-is-a-realistic-possibility-in-2027.html",
+        "publisher": "CNBC",
+        "date": "2026-12-11",
+        "image": "https://www.bing.com/th?id=ONUT.ns2hEqKlv05s-qCKLy7a6A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
-        "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-12",
-        "image": "",
-        "image_kind": ""
+        "title": "Project Quarry Expands to Detecting Memory Poisoning in AI Agents",
+        "url": "https://blogs.cisco.com/ai/project-quarry-expands-to-detecting-memory-poisoning-in-ai-agents",
+        "publisher": "Cisco",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.sLch9_o-aYmTjbw9kpQBsA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "AI Agents Don’t Clock Out: Rethinking Credentials for Every Action",
+        "url": "https://blogs.cisco.com/security/rethinking-credentials-for-every-action",
+        "publisher": "Cisco",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.saKIU5TgRoN8q0GoeEMAuQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift",
+        "url": "https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift",
+        "publisher": "Cisco",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.-YP3_KQe_gFq-f9qtBpwqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "DELL": [
@@ -916,8 +916,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -1306,36 +1306,36 @@
     ],
     "IBM": [
       {
-        "title": "Cramer's lightning round: Buy IBM",
-        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.Z6ndyD4l2mwlJRuv6qi4pQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "IBM raises annual software revenue outlook as deal delays ease",
+        "url": "https://www.reuters.com/business/ibm-raises-annual-software-revenue-outlook-deal-delays-ease-2026-10-21/",
+        "publisher": "Reuters",
+        "date": "2026-10-21",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-        "url": "https://www.cnbc.com/2026/12/22/josh-brown-buys-ibm-says-buyers-are-in-control-here.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.b3wVp9M0xcLQtanc-c4BPw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "What’s News in Markets: Meta’s AI Bill, IBM’s Comeback, Musk Explores Merger",
+        "url": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-metas-ai-bill-ibms-comeback-musk-explores-merger/646fd7e5-95b8-4443-b827-ce44bb9ecbfb",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-24",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Trade Tracker: Josh Brown buys IBM and Palantir",
-        "url": "https://www.cnbc.com/video/2026/12/22/trade-tracker-josh-brown-buys-ibm-and-palantir.html",
-        "publisher": "CNBC",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.CEC1zvTEBnuTJAS4H6XMFw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "IBM Reports Higher Profit as Some Delayed Deals Come Through",
+        "url": "https://www.wsj.com/business/earnings/ibm-reports-higher-profit-as-some-slipped-deals-come-through-c0bb0640",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-21",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "IBM CEO Arvind Krishna: We see ourselves as a leader in quantum computing",
-        "url": "https://www.cnbc.com/video/2026/12/10/ibm-ceo-arvind-krishna-we-see-ourselves-as-a-leader-in-quantum-computing.html",
-        "publisher": "CNBC",
-        "date": "2026-12-10",
-        "image": "https://image.cnbcfm.com/api/v1/image/108568373-1796921649155-1796921563-50158046705-hd.jpg?v=1796921650&w=1920&h=1080",
-        "image_kind": "article"
+        "title": "Former IBM employee drops trade-secret lawsuit against company",
+        "url": "https://www.reuters.com/legal/litigation/former-ibm-employee-drops-trade-secret-lawsuit-against-company-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "ACN": [
@@ -2113,14 +2113,6 @@
         "url": "https://www.nytimes.com/athletic/7736443/2026/10/29/nate-eaton-red-sox-athletics-trade/",
         "publisher": "The New York Times",
         "date": "2026-10-29",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Eaton to acquire Italy's grid equipment maker COL Group for €810 million to expand in Europe",
-        "url": "https://www.reuters.com/business/eaton-acquire-italys-grid-equipment-maker-col-group-810-million-expand-europe-2026-09-25/",
-        "publisher": "Reuters",
-        "date": "2026-09-25",
         "image": "",
         "image_kind": ""
       }
