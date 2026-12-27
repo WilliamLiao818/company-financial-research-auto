@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:33:30+00:00",
+  "generated_at": "2026-12-27T10:41:02+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -46,14 +46,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle Earnings: The Highlights",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.Asd_jzmsWSgYaGx-rqyKVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Oracle Sits on an AI Knife-Edge",
         "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
         "publisher": "The Wall Street Journal",
@@ -68,6 +60,14 @@
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.RiYtpBHi2qjMqEhgjD7HKg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "GOOG": [
@@ -80,27 +80,27 @@
         "image_kind": "article"
       },
       {
-        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.VQGWenwAcfiO7UO3p2DGdg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+        "publisher": "Bloomberg",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.vOTx0LVvjwV6rtpHzLKGvA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
-        "url": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
-        "publisher": "Reuters",
-        "date": "2026-12-20",
-        "image": "",
-        "image_kind": ""
+        "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+        "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+        "publisher": "Associated Press",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "Second Google engineer resigns publicly amid AI concerns",
-        "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
-        "publisher": "Associated Press",
-        "date": "2026-12-19",
-        "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+        "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.BGevgz9XgJOoWgzJ1WbHBA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -122,10 +122,10 @@
         "image_kind": ""
       },
       {
-        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
-        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "title": "Broadcom CEO sees capital hurdle to AI growth, 'casino' in AI investing",
+        "url": "https://www.reuters.com/world/asia-pacific/broadcom-ceo-says-biggest-hurdle-ai-fuelled-tech-growth-is-capital-not-memory-2026-10-12/",
         "publisher": "Reuters",
-        "date": "2026-10-05",
+        "date": "2026-10-12",
         "image": "",
         "image_kind": ""
       },
@@ -158,39 +158,31 @@
         "image_kind": "article"
       },
       {
-        "title": "How Nvidia’s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
-        "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-        "publisher": "The New York Times",
+        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+        "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
+        "publisher": "Associated Press",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.enxWkF53he9NYfOu9j_7pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+        "publisher": "Reuters",
         "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.yLODFbx9IS5okQh1rRm00w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT._adwiOJL53DWuwwkm1jVKw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
-        "url": "https://www.cnbc.com/video/2026/12/23/spacex-nvidia-deal-signals-ai-power-consolidation-risks-big-technologys-kantrowitz.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.0GbnB2pVEHVVEpF_e5J_bw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+        "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.bkMKEEFpmaMn16aAlOJ9Lg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "MRVL": [
-      {
-        "title": "Marvell raises 2028 revenue forecast on strong AI data center demand",
-        "url": "https://www.reuters.com/business/marvell-raises-2028-revenue-forecast-strong-ai-data-center-demand-2026-10-06/",
-        "publisher": "Reuters",
-        "date": "2026-10-06",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
         "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
@@ -214,9 +206,25 @@
         "date": "2026-12-01",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Breakingviews - COMMENTARY: China adds latency to Marvell's optical mega-deal",
+        "url": "https://www.reuters.com/commentary/breakingviews/china-adds-latency-marvells-optical-mega-deal-2026-11-02/",
+        "publisher": "Reuters",
+        "date": "2026-11-02",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AAPL": [
+      {
+        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
+        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
         "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
@@ -226,39 +234,23 @@
         "image_kind": ""
       },
       {
+        "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+        "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.nwuk4t13KuB8p1kSRWCh3w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
         "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
         "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Apple Music introduces Selfie Sing",
-        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-        "publisher": "Apple",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.Rs6npmtkCLx_Ee2dJxYAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Apple Original Films unveils first look at “Bola,” new feature starring and directed by Idris Elba",
-        "url": "https://www.apple.com/tv-pr/news/2026/12/apple-original-films-unveils-first-look-at-bola-new-feature-starring-and-directed-by-idris-elba/",
-        "publisher": "Apple",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.dW-zo8j8X3iB4XD0UALYyg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AMZN": [
-      {
-        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-25",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
         "url": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
@@ -276,12 +268,20 @@
         "image_kind": "article"
       },
       {
-        "title": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-        "url": "https://www.reuters.com/legal/litigation/vistra-amazon-backed-x-energy-sign-agreement-proposed-us-nuclear-project-2026-12-21/",
-        "publisher": "Reuters",
+        "title": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion",
+        "url": "https://www.cnbc.com/video/2026/12/22/x-energy-ceo-j-clay-sell-amazon-and-vistra-deal-advances-nuclear-expansion.html",
+        "publisher": "CNBC",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.eggr-eGKQoQtzqbJk851Fg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+        "publisher": "CNBC",
         "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "META": [
@@ -438,19 +438,19 @@
         "image_kind": "article"
       },
       {
-        "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.1uhjgvYJdt4d05AuTkCpRQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
         "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
         "publisher": "CNBC",
         "date": "2026-12-14",
         "image": "https://image.cnbcfm.com/api/v1/image/108258178-1769608364156-asml_high_na_still.jpg?v=1769608421&w=1920&h=1080",
+        "image_kind": "article"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -472,20 +472,20 @@
         "image_kind": ""
       },
       {
-        "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
-        "url": "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-01",
-        "image": "",
-        "image_kind": ""
+        "title": "AMD EPYC™ 9006 SP8 Server CPUs Now in Production: Built for Enterprise. Ready for Agentic AI.",
+        "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
+        "publisher": "AMD",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.biGfZOHSwIDxu6_c2evNzQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "AMD to Acquire World Labs for $8.2 Billion",
-        "url": "https://www.wsj.com/tech/ai/amd-to-acquire-world-labs-for-8-2-billion-a8d03d11",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-09-28",
-        "image": "",
-        "image_kind": ""
+        "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
+        "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+        "publisher": "AMD",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.EKw0dDCy4UJIAcatIxnweA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "INTC": [
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
-        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
         "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
         "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
         "publisher": "Lam Research",
         "date": "2026-12-14",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
+        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-11-19",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -916,8 +916,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -1078,18 +1078,18 @@
         "image_kind": ""
       },
       {
-        "title": "Palantir and London mayor's office settle lawsuit over UK police contract",
-        "url": "https://www.reuters.com/legal/litigation/palantir-london-mayors-office-settle-lawsuit-over-uk-police-contract-2026-10-14/",
-        "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "PLTRUS.PE | Palantir Technologies Inc. Annual Balance Sheet",
         "url": "https://www.wsj.com/market-data/quotes/PE/XLIM/PLTRUS/financials/annual/balance-sheet",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
+        "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
+        "publisher": "Reuters",
+        "date": "2026-11-27",
         "image": "",
         "image_kind": ""
       }
@@ -1419,12 +1419,12 @@
         "image_kind": ""
       },
       {
-        "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
-        "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-05",
-        "image": "",
-        "image_kind": ""
+        "title": "'It's like Y2K every single day,' says Cloudflare CEO on AI cyber threats",
+        "url": "https://www.cnbc.com/video/2026/12/14/its-like-y2k-every-single-day-says-cloudflare-ceo-on-ai-cyber-threats.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570619-2ED3-MM-B-BLOCK-SHORT-121426.jpg?v=1797294382&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
@@ -1446,14 +1446,6 @@
     "DDOG": [],
     "SNOW": [
       {
-        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
-        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
-        "publisher": "Reuters",
-        "date": "2026-12-02",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
         "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc",
         "publisher": "The Wall Street Journal",
@@ -1466,6 +1458,14 @@
         "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
         "publisher": "Snowflake",
         "date": "2026-11-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+        "publisher": "Reuters",
+        "date": "2026-12-02",
         "image": "",
         "image_kind": ""
       },
@@ -1634,18 +1634,18 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-21",
+        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/cash-flow/annual",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-23",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/income-statement/annual",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-22",
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
+        "publisher": "Financial Times",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
       },
