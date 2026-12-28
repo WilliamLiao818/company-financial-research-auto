@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-27T10:41:02+00:00",
+  "generated_at": "2026-12-28T12:20:31+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
+      {
+        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -17,14 +25,6 @@
         "publisher": "Bloomberg",
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-        "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.Jbldg1telPrxbL5MuzLCeg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -54,19 +54,19 @@
         "image_kind": "article"
       },
       {
-        "title": "What to Watch For in Oracle Earnings",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/what-to-watch-for-in-oracle-earnings-u7z8hnQNBkmJdLhDSnn7",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.ZeXRgqXoE-PVkhZEo-MAHQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
         "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates",
         "publisher": "Bloomberg",
         "date": "2026-12-14",
         "image": "https://www.bing.com/th?id=ONUT.RiYtpBHi2qjMqEhgjD7HKg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+        "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.yar4tY2L1d4LIjISbKuZWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -77,6 +77,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.4S412rK-QP-S8qma2ZHjkA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+        "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.BGevgz9XgJOoWgzJ1WbHBA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -94,30 +102,22 @@
         "date": "2026-12-16",
         "image": "https://www.bing.com/th?id=ONUT.in9BDh_TKIk2dZg2y1xjwA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-        "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.BGevgz9XgJOoWgzJ1WbHBA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AVGO": [
-      {
-        "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-        "publisher": "Reuters",
-        "date": "2026-12-09",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
         "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-09",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
+        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "publisher": "Reuters",
+        "date": "2026-10-05",
         "image": "",
         "image_kind": ""
       },
@@ -158,31 +158,39 @@
         "image_kind": "article"
       },
       {
-        "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-        "url": "https://apnews.com/article/cargo-theft-california-nvidia-chips-trucks-0d60556fcfed530db41f08f87ab1cc41",
-        "publisher": "Associated Press",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.enxWkF53he9NYfOu9j_7pg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-        "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
-        "publisher": "Reuters",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT._adwiOJL53DWuwwkm1jVKw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-        "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
+        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.bkMKEEFpmaMn16aAlOJ9Lg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-27",
+        "image": "https://www.bing.com/th?id=ONUT.Zq5k2SB4bCleP5xKT27mqQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+        "publisher": "The New York Times",
+        "date": "2026-12-28",
+        "image": "https://www.bing.com/th?id=ONUT.cYQ9ZbmswbAxnj-Of7VDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+        "publisher": "Bloomberg",
+        "date": "2026-12-27",
+        "image": "https://www.bing.com/th?id=ONUT.PwlEZBg6msp1Cmr00pOMww&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "MRVL": [
+      {
+        "title": "Marvell raises 2028 revenue forecast on strong AI data center demand",
+        "url": "https://www.reuters.com/business/marvell-raises-2028-revenue-forecast-strong-ai-data-center-demand-2026-10-06/",
+        "publisher": "Reuters",
+        "date": "2026-10-06",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
         "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
@@ -206,25 +214,9 @@
         "date": "2026-12-01",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Breakingviews - COMMENTARY: China adds latency to Marvell's optical mega-deal",
-        "url": "https://www.reuters.com/commentary/breakingviews/china-adds-latency-marvells-optical-mega-deal-2026-11-02/",
-        "publisher": "Reuters",
-        "date": "2026-11-02",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "AAPL": [
-      {
-        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
-        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
       {
         "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
         "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
@@ -234,37 +226,45 @@
         "image_kind": ""
       },
       {
-        "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
-        "url": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.nwuk4t13KuB8p1kSRWCh3w&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
         "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
         "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Apple Music introduces Selfie Sing",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+        "publisher": "Apple",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.Rs6npmtkCLx_Ee2dJxYAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Apple Original Films unveils first look at “Bola,” new feature starring and directed by Idris Elba",
+        "url": "https://www.apple.com/tv-pr/news/2026/12/apple-original-films-unveils-first-look-at-bola-new-feature-starring-and-directed-by-idris-elba/",
+        "publisher": "Apple",
+        "date": "2026-12-14",
+        "image": "https://www.bing.com/th?id=ONUT.dW-zo8j8X3iB4XD0UALYyg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMZN": [
       {
-        "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-        "url": "https://apnews.com/article/brazil-amazon-rainforest-belo-monte-electricity-hydropower-xingu-river-d6ca64114a89b15e83a38fb864178a2d",
-        "publisher": "Associated Press",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.NBlPnsGKfFZmCNgLZO5TWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-25",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Amazon, Vistra, X-Energy Plan Pennsylvania Nuclear Project",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/HYAhLghFzwcnFc3ZVmnq",
-        "publisher": "The Wall Street Journal",
+        "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+        "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+        "publisher": "Reuters",
         "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.AWM2dVId8iSqNTR--wVCAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.ENw02kO9lI8BDYfhDrUYSg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -310,11 +310,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-        "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-        "publisher": "CNBC",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.6phQLNYMtMGrEmcU_-IcCQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
+        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
+        "publisher": "The New York Times",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -472,19 +472,19 @@
         "image_kind": ""
       },
       {
+        "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
+        "url": "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "AMD EPYC™ 9006 SP8 Server CPUs Now in Production: Built for Enterprise. Ready for Agentic AI.",
         "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
         "publisher": "AMD",
         "date": "2026-12-21",
         "image": "https://www.bing.com/th?id=ONUT.biGfZOHSwIDxu6_c2evNzQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
-        "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
-        "publisher": "AMD",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.EKw0dDCy4UJIAcatIxnweA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
-        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
-        "publisher": "Lam Research",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
         "publisher": "CNBC",
         "date": "2026-11-19",
         "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
+      },
+      {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -862,18 +862,18 @@
     ],
     "DELL": [
       {
-        "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
-        "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
-        "publisher": "Reuters",
-        "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.dXGXIxQdKzX0RQx-7fPC3g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
         "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
         "publisher": "Reuters",
         "date": "2026-11-23",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+        "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/",
+        "publisher": "Reuters",
+        "date": "2026-12-11",
         "image": "",
         "image_kind": ""
       },
@@ -956,19 +956,19 @@
         "image_kind": ""
       },
       {
-        "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
-        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
-        "publisher": "Supermicro",
-        "date": "2026-12-16",
-        "image": "https://mmx.prnewswire.com/media/MS2055631/PR_Image_4U_16_1200x628_r2.jpg?id=OA3136070",
-        "image_kind": "article"
-      },
-      {
         "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
         "url": "https://www.prnewswire.com/news-releases/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security-302967441.html",
         "publisher": "Super Micro Computer, Inc. / PR Newswire",
         "date": "2026-12-15",
         "image": "https://rt.prnewswire.com/rt.gif?NewsItemId=DC20536&Transmission_Id=202612150900PR_NEWS_USPR_____DC20536&DateId=20261215",
+        "image_kind": "article"
+      },
+      {
+        "title": "Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+        "url": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Pioneers-Ultra-Capacity-20PB-Petascale-All-Flash-Storage-Server-for-AI-Data-Centers/default.aspx",
+        "publisher": "Supermicro",
+        "date": "2026-12-16",
+        "image": "https://mmx.prnewswire.com/media/MS2055631/PR_Image_4U_16_1200x628_r2.jpg?id=OA3136070",
         "image_kind": "article"
       }
     ],
@@ -1078,20 +1078,20 @@
         "image_kind": ""
       },
       {
-        "title": "PLTRUS.PE | Palantir Technologies Inc. Annual Balance Sheet",
-        "url": "https://www.wsj.com/market-data/quotes/PE/XLIM/PLTRUS/financials/annual/balance-sheet",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-14",
+        "title": "Palantir and London mayor's office settle lawsuit over UK police contract",
+        "url": "https://www.reuters.com/legal/litigation/palantir-london-mayors-office-settle-lawsuit-over-uk-police-contract-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Poland signs contract with Palantir worth $300 mln over 5 years",
-        "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/",
-        "publisher": "Reuters",
-        "date": "2026-11-27",
-        "image": "",
-        "image_kind": ""
+        "title": "Dan Ives on Palantir's AI leadership and growing enterprise demand",
+        "url": "https://www.cnbc.com/video/2026/12/14/dan-ives-on-palantirs-ai-leadership-and-growing-enterprise-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-12-14",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570046-0_19_2ED4-MC-DanIves-121426.png?v=1797248666&w=1920&h=1080",
+        "image_kind": "article"
       }
     ],
     "TSLA": [
@@ -1446,6 +1446,14 @@
     "DDOG": [],
     "SNOW": [
       {
+        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+        "publisher": "Reuters",
+        "date": "2026-12-02",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
         "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc",
         "publisher": "The Wall Street Journal",
@@ -1458,14 +1466,6 @@
         "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
         "publisher": "Snowflake",
         "date": "2026-11-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
-        "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
-        "publisher": "Reuters",
-        "date": "2026-12-02",
         "image": "",
         "image_kind": ""
       },
@@ -1635,9 +1635,9 @@
     "MPWR": [
       {
         "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/cash-flow/annual",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/ratios-margins",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "image": "",
         "image_kind": ""
       },
