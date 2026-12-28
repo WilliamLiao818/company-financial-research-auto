@@ -472,10 +472,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-23",
-      "form": "8-K",
-      "accession": "0001645590-26-000097",
-      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/0001645590-26-000097-index.htm"
+      "filed": "2026-12-14",
+      "form": "10-K",
+      "accession": "0001645590-26-000100",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/0001645590-26-000100-index.htm"
     }
   },
   "IBM": {
@@ -547,10 +547,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-06",
+      "filed": "2026-12-18",
       "form": "8-K",
-      "accession": "0001193125-26-451824",
-      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/0001193125-26-451824-index.htm"
+      "accession": "0001193125-26-501779",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm"
     }
   },
   "LITE": {
@@ -743,10 +743,10 @@
   },
   "MU": {
     "filing": {
-      "filed": "2026-11-05",
-      "form": "8-K",
-      "accession": "0001104659-26-123389",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/0001104659-26-123389-index.htm"
+      "filed": "2026-12-18",
+      "form": "10-Q",
+      "accession": "0000723125-26-000044",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm"
     },
     "quarter": {
       "source_kind": "provider",
