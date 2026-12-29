@@ -225,10 +225,10 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
     },
     "filing": {
-      "filed": "2026-10-27",
-      "form": "8-K",
-      "accession": "0001193125-26-434271",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/0001193125-26-434271-index.htm"
+      "filed": "2026-12-16",
+      "form": "10-K",
+      "accession": "0001730168-26-000094",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
     }
   },
   "CDNS": {
@@ -807,10 +807,10 @@
       "net_income": 65287
     },
     "filing": {
-      "filed": "2026-11-23",
-      "form": "8-K",
-      "accession": "0001045810-26-000090",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm"
+      "filed": "2026-12-09",
+      "form": "10-Q",
+      "accession": "0001045810-26-000101",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
     }
   },
   "ORCL": {
@@ -829,10 +829,10 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
     },
     "filing": {
-      "filed": "2026-11-04",
-      "form": "8-K",
-      "accession": "0001193125-26-447507",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/0001193125-26-447507-index.htm"
+      "filed": "2026-12-15",
+      "form": "10-Q",
+      "accession": "0001193125-26-497485",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm"
     }
   },
   "PLTR": {
