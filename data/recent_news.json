@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-28T23:30:39+00:00",
+  "generated_at": "2026-12-29T04:56:09+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
-      {
-        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -26,6 +18,14 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
@@ -54,19 +54,19 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle Earnings: The Highlights",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/AxXSGkBrBdxYizwMioZh",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.Asd_jzmsWSgYaGx-rqyKVg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Oracle Sits on an AI Knife-Edge",
         "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-15",
         "image": "https://www.bing.com/th?id=ONUT.ge7JhfWOqejkeLTRH82CKQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle surges on earnings despite rising capex and cash burn",
+        "url": "https://www.cnbc.com/video/2026/12/15/oracle-surges-on-earnings-despite-rising-capex-and-cash-burn.html",
+        "publisher": "CNBC",
+        "date": "2026-12-15",
+        "image": "https://www.bing.com/th?id=ONUT.fAo53obOWD7UvKM6VsaVCw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -110,8 +110,8 @@
         "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
         "publisher": "Reuters",
         "date": "2026-12-09",
-        "image": "https://www.bing.com/th?id=ONUT.6wKBTv4rmIcvX6t4rYSObA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
@@ -242,11 +242,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Apple Music introduces Selfie Sing",
-        "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-        "publisher": "Apple",
-        "date": "2026-12-14",
-        "image": "https://www.bing.com/th?id=ONUT.Rs6npmtkCLx_Ee2dJxYAMw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+        "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+        "publisher": "CNBC",
+        "date": "2026-12-16",
+        "image": "https://www.bing.com/th?id=ONUT.WwcK5XNv1YBrX3kqL1HOng&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -286,14 +286,6 @@
     ],
     "META": [
       {
-        "title": "Dutch court orders sales halt of Meta smart glasses over privacy fears",
-        "url": "https://www.reuters.com/video/watch/idRW746124122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.5UsyqPkTSqgsa7rMaJo2Cw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Louisiana landowners sued over project to power Meta data center",
         "url": "https://apnews.com/video/louisiana-landowners-sued-over-project-to-power-meta-data-center-a330c92353c94b7b9ba4a0ec6ff5b8d7",
         "publisher": "Associated Press",
@@ -315,6 +307,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.ZiXfbt7VaRyfWxNKZKIDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+        "publisher": "CNBC",
+        "date": "2026-12-24",
+        "image": "https://www.bing.com/th?id=ONUT.6phQLNYMtMGrEmcU_-IcCQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -344,10 +344,10 @@
         "image_kind": "article"
       },
       {
-        "title": "LITE.AT | Lumentum Holdings Inc. Quarterly Balance Sheet",
-        "url": "https://www.wsj.com/market-data/quotes/AT/XWBO/LITE/financials/quarter/balance-sheet",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-17",
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
+        "date": "2026-11-02",
         "image": "",
         "image_kind": ""
       }
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
+        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
+        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-10-13",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.X2tlyZmbgyT2eOVpm7bKkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-        "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-        "publisher": "CNBC",
-        "date": "2026-12-14",
-        "image": "https://image.cnbcfm.com/api/v1/image/108258178-1769608364156-asml_high_na_still.jpg?v=1769608421&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
-        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
-        "publisher": "Lam Research",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
         "publisher": "CNBC",
         "date": "2026-11-19",
         "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
+      },
+      {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -781,18 +781,10 @@
     ],
     "SNPS": [
       {
-        "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work",
-        "url": "https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/",
+        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
+        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
         "publisher": "Reuters",
-        "date": "2026-09-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Synopsys, Amazon Web Services sign chip design licensing deal worth more than $1 billion",
-        "url": "https://www.reuters.com/business/retail-consumer/synopsys-amazon-web-services-sign-chip-design-licensing-deal-worth-more-than-1-2026-09-30/",
-        "publisher": "Reuters",
-        "date": "2026-09-30",
+        "date": "2026-10-01",
         "image": "",
         "image_kind": ""
       },
@@ -811,6 +803,14 @@
         "date": "2026-12-08",
         "image": "https://www.bing.com/th?id=ONUT.Af_9deW4hAD3XvTOKawkDA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work",
+        "url": "https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/",
+        "publisher": "Reuters",
+        "date": "2026-09-30",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "AMKR": [],
@@ -916,8 +916,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
