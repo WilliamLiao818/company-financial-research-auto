@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:12:05+00:00",
+  "generated_at": "2026-12-30T20:26:36+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -20,18 +20,18 @@
         "image_kind": "article"
       },
       {
-        "title": "Microsoft sued over technology used in AI processing chips",
-        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
+        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+        "publisher": "Bloomberg",
+        "date": "2026-12-20",
+        "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
-        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
         "publisher": "Reuters",
-        "date": "2026-12-21",
+        "date": "2026-12-18",
         "image": "",
         "image_kind": ""
       }
@@ -54,23 +54,31 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
+        "title": "Oracle Cloud Revenue Doubles While Delivery Concerns Persist",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Oracle gets a wish from the AI monkey’s paw",
-        "url": "https://www.reuters.com/commentary/breakingviews/oracle-gets-wish-ai-monkeys-paw-2026-12-15/",
+        "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
+        "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
         "publisher": "Reuters",
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "image": "",
         "image_kind": ""
       }
     ],
     "GOOG": [
+      {
+        "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+        "url": "https://apnews.com/video/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion-13de16c9e53f4f15bb9165747f961db7",
+        "publisher": "Associated Press",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.C7bqmpSGNrxoB0OyVHZHCw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
         "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
@@ -80,39 +88,23 @@
         "image_kind": "article"
       },
       {
+        "title": "What we know about the hack that hit Google's AI models",
+        "url": "https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Google says hacker stole code of two Gemini AI models in data breach",
         "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
         "publisher": "Reuters",
         "date": "2026-12-29",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
-        "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.4S412rK-QP-S8qma2ZHjkA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Google says attacker stole code of two Gemini AI models",
-        "url": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
-        "publisher": "CNBC",
-        "date": "2026-12-29",
-        "image": "https://www.bing.com/th?id=ONUT.TmGZcrb4dMuaV-LYDtVEIw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "AVGO": [
-      {
-        "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
-        "url": "https://www.reuters.com/legal/legalindustry/uva-files-patent-lawsuit-against-broadcom-att-over-wi-fi-technology-2026-12-22/",
-        "publisher": "Reuters",
-        "date": "2026-12-22",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
         "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
@@ -120,6 +112,14 @@
         "date": "2026-12-16",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Gil Luria discusses Broadcom's AI financing strategy",
+        "url": "https://www.cnbc.com/video/2026/12/30/gil-luria-discusses-broadcoms-ai-financing-strategy.html",
+        "publisher": "CNBC",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.uPwWnOTfD8E6rl2dcQhoyg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -134,7 +134,7 @@
         "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
         "publisher": "CNBC",
         "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.RaRci8mb3UlR-Urcyed6ag&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108231273-1764019497413-gettyimages-498541178-88290510.jpeg?v=1782856769&w=1920&h=1080",
         "image_kind": "article"
       }
     ],
@@ -218,14 +218,6 @@
     ],
     "AAPL": [
       {
-        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
-        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
         "publisher": "Bloomberg",
@@ -238,6 +230,14 @@
         "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
+        "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
         "image": "",
         "image_kind": ""
       },
@@ -294,28 +294,28 @@
         "image_kind": "article"
       },
       {
-        "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-        "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
-        "publisher": "Associated Press",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.YaEOaBpycFDYxClTXMUwgQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
-        "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
+        "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
+        "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.ZiXfbt7VaRyfWxNKZKIDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.kaBk0C-ixl2aLj0SxshEyg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
-        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
-        "publisher": "The New York Times",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Meta AI chief apologizes for using a slur at a private event",
+        "url": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6",
+        "publisher": "Associated Press",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.PGA0wG8N3WIktw0Qjit9Lw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+        "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "LITE": [
@@ -413,7 +413,7 @@
       },
       {
         "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
-        "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9?mod=ai_lead_pos2",
+        "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-16",
         "image": "",
@@ -430,7 +430,7 @@
         "image_kind": "article"
       },
       {
-        "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
+        "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
         "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
         "publisher": "Reuters",
         "date": "2026-12-30",
@@ -490,7 +490,7 @@
     ],
     "INTC": [
       {
-        "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+        "title": "Intel wins major China AI chip commitments as Nvidia falters",
         "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
@@ -514,12 +514,12 @@
         "image_kind": ""
       },
       {
-        "title": "AI Maverick Intel Inc. (AIMV) Financials - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/aimv/financials/ratios-margins",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
+        "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+        "publisher": "Bloomberg",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.iV7jqvLAKPm3Kr5rEDHiBg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "QCOM": [
@@ -566,11 +566,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips",
-        "url": "https://www.wsj.com/tech/micron-to-invest-more-than-1-billion-in-virginia-expansion-under-apple-deal-1cba2256",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.MMXOvKdx3ITUY3o3XVnFNw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
-        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
         "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
         "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
         "publisher": "Lam Research",
         "date": "2026-12-14",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
+        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-11-19",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -1403,6 +1403,14 @@
     ],
     "NET": [
       {
+        "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+        "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+        "publisher": "Reuters",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Cloudflare Stock Surges on Lifted Full-Year Outlook, Third-Quarter Revenue Growth",
         "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf",
         "publisher": "The Wall Street Journal",
@@ -1425,14 +1433,6 @@
         "date": "2026-12-15",
         "image": "https://www.bing.com/th?id=ONUT.wxnunszzJCMUY4MiT-6Bbw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-        "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
-        "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "DDOG": [],
@@ -1454,18 +1454,18 @@
         "image_kind": ""
       },
       {
-        "title": "AI/ML",
-        "url": "https://www.snowflake.com/en/blog/ai-ml/",
+        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
+        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
         "publisher": "Snowflake",
-        "date": "2026-12-16",
+        "date": "2026-11-30",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "title": "AI/ML",
+        "url": "https://www.snowflake.com/en/blog/ai-ml/",
         "publisher": "Snowflake",
-        "date": "2026-10-30",
+        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       }
@@ -1653,20 +1653,20 @@
     "SWKS": [],
     "STX": [
       {
-        "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
-        "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-27",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "UBS 30th Annual Global Technology and AI Conference 2026",
         "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
         "publisher": "Seagate",
         "date": "2026-11-30",
         "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
         "image_kind": "article"
+      },
+      {
+        "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
+        "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-27",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Seagate falls in extended trading on quarterly results",
