@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:57:32+00:00",
+  "generated_at": "2026-12-30T02:13:06+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -46,28 +46,28 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "url": "https://www.reuters.com/video/watch/idRW580415122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.K5xeulUOcjsXIBwouBt3iA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Oracle gets a wish from the AI monkey’s paw",
-        "url": "https://www.reuters.com/commentary/breakingviews/oracle-gets-wish-ai-monkeys-paw-2026-12-15/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
+        "title": "Oracle Cloud Revenue Doubles While Delivery Concerns Persist",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+        "publisher": "Bloomberg",
+        "date": "2026-12-14",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Jim Cramer recaps Oracle's quarterly results",
-        "url": "https://www.cnbc.com/investingclub/video/2026/12/15/jim-cramer-recaps-oracles-quarterly-results.html",
-        "publisher": "CNBC",
+        "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
+        "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+        "publisher": "Reuters",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Oracle Earnings: The Highlights",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/oracle-earnings-the-highlights-AxXSGkBrBdxYizwMioZh",
+        "publisher": "The Wall Street Journal",
         "date": "2026-12-15",
-        "image": "https://www.bing.com/th?id=ONUT.BPlYdtv69g9TX1kKFrq0Bw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       }
     ],
     "GOOG": [
@@ -166,19 +166,19 @@
         "image_kind": "article"
       },
       {
+        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+        "publisher": "Reuters",
+        "date": "2026-12-29",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
         "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
         "publisher": "The New York Times",
         "date": "2026-12-27",
         "image": "https://www.bing.com/th?id=ONUT.cYQ9ZbmswbAxnj-Of7VDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
-        "publisher": "Bloomberg",
-        "date": "2026-12-27",
-        "image": "https://www.bing.com/th?id=ONUT.PwlEZBg6msp1Cmr00pOMww&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -190,14 +190,6 @@
         "date": "2026-10-06",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
-        "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-01",
-        "image": "https://www.bing.com/th?id=ONUT.pk6ZNipDmp0tSMjWMpCLUQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       },
       {
         "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
@@ -212,6 +204,14 @@
         "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
         "publisher": "Reuters",
         "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
+        "date": "2026-11-02",
         "image": "",
         "image_kind": ""
       }
@@ -276,23 +276,15 @@
         "image_kind": "article"
       },
       {
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
         "publisher": "CNBC",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
     "META": [
-      {
-        "title": "Meta Wins Louisiana Approval to Power Its Biggest Data Center",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/meta-wins-louisiana-approval-to-power-its-biggest-data-center",
-        "publisher": "Bloomberg",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.W-9F8JpUjIm4Pjeq1XRucg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
       {
         "title": "Dutch court orders sales halt of Meta smart glasses over privacy fears",
         "url": "https://www.reuters.com/video/watch/idRW746124122026RP1/",
@@ -315,6 +307,14 @@
         "publisher": "The Wall Street Journal",
         "date": "2026-12-24",
         "image": "https://www.bing.com/th?id=ONUT.ZiXfbt7VaRyfWxNKZKIDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
+        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
+        "publisher": "The New York Times",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -344,9 +344,9 @@
         "image_kind": "article"
       },
       {
-        "title": "How Marvell and Lumentum stack up in AI's optical race",
-        "url": "https://www.reuters.com/business/how-marvell-lumentum-stack-up-ais-optical-race-2026-11-02/",
-        "publisher": "Reuters",
+        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
+        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
+        "publisher": "The New York Times",
         "date": "2026-11-02",
         "image": "",
         "image_kind": ""
@@ -781,14 +781,6 @@
     ],
     "SNPS": [
       {
-        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
-        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
-        "publisher": "Reuters",
-        "date": "2026-10-01",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
         "url": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
         "publisher": "Bloomberg",
@@ -805,10 +797,10 @@
         "image_kind": "article"
       },
       {
-        "title": "Synopsys, OpenAI strike deal to develop AI model for chip design work",
-        "url": "https://www.reuters.com/business/synopsys-openai-strike-deal-develop-ai-model-chip-design-work-2026-09-30/",
+        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
+        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
         "publisher": "Reuters",
-        "date": "2026-09-30",
+        "date": "2026-10-01",
         "image": "",
         "image_kind": ""
       }
@@ -1462,18 +1454,18 @@
         "image_kind": ""
       },
       {
-        "title": "AI/ML",
-        "url": "https://www.snowflake.com/en/blog/ai-ml/",
+        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
+        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
         "publisher": "Snowflake",
-        "date": "2026-12-16",
+        "date": "2026-11-30",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "title": "AI/ML",
+        "url": "https://www.snowflake.com/en/blog/ai-ml/",
         "publisher": "Snowflake",
-        "date": "2026-10-30",
+        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       }
