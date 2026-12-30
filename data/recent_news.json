@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:13:06+00:00",
+  "generated_at": "2026-12-30T11:12:05+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -28,12 +28,12 @@
         "image_kind": ""
       },
       {
-        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-        "publisher": "Bloomberg",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "ORCL": [
@@ -46,31 +46,39 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle Cloud Revenue Doubles While Delivery Concerns Persist",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
-        "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+        "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+        "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
         "publisher": "Reuters",
-        "date": "2026-12-14",
+        "date": "2026-12-30",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Oracle Earnings: The Highlights",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/oracle-earnings-the-highlights-AxXSGkBrBdxYizwMioZh",
-        "publisher": "The Wall Street Journal",
+        "title": "Oracle jumps but US stocks close down as energy shares weigh",
+        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "publisher": "Reuters",
+        "date": "2026-12-15",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Oracle gets a wish from the AI monkey’s paw",
+        "url": "https://www.reuters.com/commentary/breakingviews/oracle-gets-wish-ai-monkeys-paw-2026-12-15/",
+        "publisher": "Reuters",
         "date": "2026-12-15",
         "image": "",
         "image_kind": ""
       }
     ],
     "GOOG": [
+      {
+        "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+        "publisher": "Associated Press",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.vM6hezJXEvxE2_NiA20nRQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
       {
         "title": "Google says hacker stole code of two Gemini AI models in data breach",
         "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
@@ -88,14 +96,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-        "url": "https://www.cnbc.com/video/2026/12/29/hackers-steal-code-for-two-gemini-ai-models-in-cyberattack-on-google.html",
-        "publisher": "CNBC",
-        "date": "2026-12-29",
-        "image": "https://www.bing.com/th?id=ONUT.gi1j_4_qCa8lGPU1k23Vvw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Google says attacker stole code of two Gemini AI models",
         "url": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
         "publisher": "CNBC",
@@ -106,36 +106,36 @@
     ],
     "AVGO": [
       {
-        "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+        "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
+        "url": "https://www.reuters.com/legal/legalindustry/uva-files-patent-lawsuit-against-broadcom-att-over-wi-fi-technology-2026-12-22/",
         "publisher": "Reuters",
-        "date": "2026-12-09",
+        "date": "2026-12-22",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-        "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-09",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
-        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
         "publisher": "Reuters",
-        "date": "2026-10-05",
+        "date": "2026-12-16",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
-        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-07",
-        "image": "",
-        "image_kind": ""
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "publisher": "CNBC",
+        "date": "2026-12-29",
+        "image": "https://www.bing.com/th?id=ONUT.A4Tb_f21jrKfUxESN6W4og&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+        "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+        "publisher": "CNBC",
+        "date": "2026-12-24",
+        "image": "https://www.bing.com/th?id=ONUT.RaRci8mb3UlR-Urcyed6ag&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "SNDK": [
@@ -192,6 +192,14 @@
         "image_kind": ""
       },
       {
+        "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
+        "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-01",
+        "image": "https://www.bing.com/th?id=ONUT.pk6ZNipDmp0tSMjWMpCLUQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
         "url": "https://www.wsj.com/business/deals/marvell-to-buy-lumentum-for-80-billion-in-all-stock-ai-deal-c9fd43a6",
         "publisher": "The Wall Street Journal",
@@ -204,14 +212,6 @@
         "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
         "publisher": "Reuters",
         "date": "2026-12-01",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Driven by A.I. Boom, Marvell and Lumentum Announce $115 Billion Merger",
-        "url": "https://www.nytimes.com/2026/11/02/technology/marvell-lumentum-115-billion-merger-ai.html",
-        "publisher": "The New York Times",
-        "date": "2026-11-02",
         "image": "",
         "image_kind": ""
       }
@@ -276,11 +276,11 @@
         "image_kind": "article"
       },
       {
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
         "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -388,6 +388,22 @@
     ],
     "TSM": [
       {
+        "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+        "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
+        "publisher": "Reuters",
+        "date": "2026-12-10",
+        "image": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "TSMC expected to report sixth straight quarter of record profit thanks to AI boom",
+        "url": "https://www.reuters.com/world/china/tsmc-expected-report-sixth-straight-quarter-record-profit-thanks-ai-boom-2026-10-12/",
+        "publisher": "Reuters",
+        "date": "2026-10-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
         "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
         "publisher": "The New York Times",
@@ -397,24 +413,8 @@
       },
       {
         "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
-        "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
+        "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9?mod=ai_lead_pos2",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.FV6S6Q8396gyxdSWeKZwQQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "TSMC confirms new $22.6 billion factory in Texas",
-        "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
-        "publisher": "Reuters",
-        "date": "2026-12-16",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-        "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
-        "publisher": "Reuters",
         "date": "2026-12-16",
         "image": "",
         "image_kind": ""
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
-        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
-        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
-        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
-        "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "AI demand to exceed supply for 2 more years, says ASML",
-        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-10-13",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion",
+        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "https://www.bing.com/th?id=ONUT.X2tlyZmbgyT2eOVpm7bKkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -490,7 +490,7 @@
     ],
     "INTC": [
       {
-        "title": "Intel wins major China AI chip commitments as Nvidia falters",
+        "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
         "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
@@ -514,12 +514,12 @@
         "image_kind": ""
       },
       {
-        "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
-        "publisher": "Bloomberg",
-        "date": "2026-12-22",
-        "image": "https://www.bing.com/th?id=ONUT.iV7jqvLAKPm3Kr5rEDHiBg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "AI Maverick Intel Inc. (AIMV) Financials - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/aimv/financials/ratios-margins",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "QCOM": [
@@ -1454,18 +1454,18 @@
         "image_kind": ""
       },
       {
-        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
-        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
-        "publisher": "Snowflake",
-        "date": "2026-11-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "AI/ML",
         "url": "https://www.snowflake.com/en/blog/ai-ml/",
         "publisher": "Snowflake",
         "date": "2026-12-16",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
+        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "publisher": "Snowflake",
+        "date": "2026-10-30",
         "image": "",
         "image_kind": ""
       }
