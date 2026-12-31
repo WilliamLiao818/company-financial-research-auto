@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:30:16+00:00",
+  "generated_at": "2026-12-31T20:41:26+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -10,14 +10,6 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Vqkrv0Ao0pm-n_HHvE_Z8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Microsoft sued over technology used in AI processing chips",
-        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
       },
       {
         "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
@@ -34,6 +26,14 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "ORCL": [
@@ -46,14 +46,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
         "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
         "publisher": "Reuters",
@@ -62,12 +54,20 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle jumps but US stocks close down as energy shares weigh",
-        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
-        "publisher": "Reuters",
-        "date": "2026-12-15",
-        "image": "",
-        "image_kind": ""
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "publisher": "CNBC",
+        "date": "2026-12-29",
+        "image": "https://www.bing.com/th?id=ONUT.A4Tb_f21jrKfUxESN6W4og&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle verified you can build data centers and cme out ahead, says Jim Cramer",
+        "url": "https://www.cnbc.com/video/2026/12/17/oracle-verified-you-can-build-data-centers-and-cme-out-ahead-says-jim-cramer.html",
+        "publisher": "CNBC",
+        "date": "2026-12-17",
+        "image": "https://image.cnbcfm.com/api/v1/image/108573955-5ED3-MM-A-BLOCK-SHORT-121726.jpg?v=1797552684&w=1920&h=1080",
+        "image_kind": "article"
       }
     ],
     "GOOG": [
@@ -122,10 +122,10 @@
         "image_kind": ""
       },
       {
-        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
-        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "title": "Broadcom CEO sees capital hurdle to AI growth, 'casino' in AI investing",
+        "url": "https://www.reuters.com/world/asia-pacific/broadcom-ceo-says-biggest-hurdle-ai-fuelled-tech-growth-is-capital-not-memory-2026-10-12/",
         "publisher": "Reuters",
-        "date": "2026-10-05",
+        "date": "2026-10-12",
         "image": "",
         "image_kind": ""
       },
@@ -150,14 +150,6 @@
     ],
     "NVDA": [
       {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-        "publisher": "Reuters",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
         "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
         "publisher": "The Wall Street Journal",
@@ -179,6 +171,14 @@
         "publisher": "The New York Times",
         "date": "2026-12-27",
         "image": "https://www.bing.com/th?id=ONUT.cYQ9ZbmswbAxnj-Of7VDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+        "publisher": "Bloomberg",
+        "date": "2026-12-27",
+        "image": "https://www.bing.com/th?id=ONUT.PwlEZBg6msp1Cmr00pOMww&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -242,11 +242,11 @@
         "image_kind": ""
       },
       {
-        "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
-        "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
+        "title": "Apple rewards shareholders while its rivals pour billions into AI",
+        "url": "https://www.cnbc.com/video/2026/12/23/apple-rewards-shareholders-while-its-rivals-pour-billions-into-ai.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.JWkjER-qYL8WZ_RWd-_64g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -286,14 +286,6 @@
     ],
     "META": [
       {
-        "title": "Dutch court orders sales halt of Meta smart glasses over privacy fears",
-        "url": "https://www.reuters.com/video/watch/idRW746124122026RP1/",
-        "publisher": "Reuters",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.5UsyqPkTSqgsa7rMaJo2Cw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
         "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
         "publisher": "The Wall Street Journal",
@@ -316,6 +308,14 @@
         "date": "2026-12-30",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Even Testing Meta’s New AI Charm Was Embarrassing",
+        "url": "https://www.nytimes.com/wirecutter/reviews/meta-muse-charm-review/",
+        "publisher": "The New York Times",
+        "date": "2026-12-22",
+        "image": "https://www.bing.com/th?id=ONUT.TswPaiwyzBJu0magEDk8SA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "LITE": [
@@ -362,18 +362,18 @@
         "image_kind": ""
       },
       {
-        "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
-        "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
-        "publisher": "Bloomberg",
-        "date": "2026-10-12",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Applied Materials Sales, Profit Climb on Semiconductor Demand",
         "url": "https://www.wsj.com/business/earnings/applied-materials-sales-profit-climb-on-semiconductor-demand-1954e62c",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
+        "publisher": "Bloomberg",
+        "date": "2026-10-12",
         "image": "",
         "image_kind": ""
       },
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
+        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
+        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-10-13",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
-        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
-        "publisher": "Reuters",
-        "date": "2026-12-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,11 +558,11 @@
     ],
     "MU": [
       {
-        "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-        "url": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.Si7RxbW37gyP6MNJq4vFlQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
+        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
@@ -700,6 +700,14 @@
     ],
     "GFS": [
       {
+        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
+        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
+        "publisher": "Reuters",
+        "date": "2026-10-08",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Japan to invest up to $21 billion in two GlobalFoundries chip factories in New York",
         "url": "https://www.reuters.com/business/retail-consumer/japan-invest-up-21-billion-two-us-chip-factories-be-run-by-globalfoundries-2026-10-14/",
         "publisher": "Reuters",
@@ -714,26 +722,10 @@
         "date": "2026-10-14",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
-        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
-        "publisher": "Reuters",
-        "date": "2026-10-08",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "KLAC": [],
     "LRCX": [
-      {
-        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
-        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
-        "publisher": "Lam Research",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
@@ -741,6 +733,14 @@
         "date": "2026-11-19",
         "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
+      },
+      {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -1618,10 +1618,10 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-21",
+        "title": "Monolithic Power Systems Inc. (MPWR) Historical Prices - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/historical-prices",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-31",
         "image": "",
         "image_kind": ""
       },
@@ -1630,6 +1630,14 @@
         "url": "https://www.wsj.com/market-data/stock/mpwr/financials/ratios-margins",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-24",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
+        "publisher": "Financial Times",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
       },
