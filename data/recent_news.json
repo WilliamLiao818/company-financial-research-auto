@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:26:36+00:00",
+  "generated_at": "2026-12-31T01:55:41+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -20,23 +20,31 @@
         "image_kind": "article"
       },
       {
+        "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+        "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
         "publisher": "Bloomberg",
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "ORCL": [
+      {
+        "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
@@ -54,20 +62,12 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle Cloud Revenue Doubles While Delivery Concerns Persist",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
-        "publisher": "Bloomberg",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Oracle's contracted backlog falls despite $42 billion in new deals",
-        "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
-        "publisher": "Reuters",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "publisher": "CNBC",
+        "date": "2026-12-29",
+        "image": "https://www.bing.com/th?id=ONUT.A4Tb_f21jrKfUxESN6W4og&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "GOOG": [
@@ -134,7 +134,7 @@
         "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
         "publisher": "CNBC",
         "date": "2026-12-24",
-        "image": "https://image.cnbcfm.com/api/v1/image/108231273-1764019497413-gettyimages-498541178-88290510.jpeg?v=1782856769&w=1920&h=1080",
+        "image": "https://www.bing.com/th?id=ONUT.RaRci8mb3UlR-Urcyed6ag&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -252,22 +252,6 @@
     ],
     "AMZN": [
       {
-        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-25",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Amazon AI health assistant duped into helping list own bugs and errors",
-        "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-28",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries",
         "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
         "publisher": "The New York Times",
@@ -276,11 +260,27 @@
         "image_kind": "article"
       },
       {
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
         "publisher": "CNBC",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.POyNOXco0EBdZpol2SNnqg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in Wyoming",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.In8tOueKWC_M9U52hvCOaw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in Alabama",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.h9sB20ZbmeKs5OUqmhpopQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -404,18 +404,18 @@
         "image_kind": ""
       },
       {
-        "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-        "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-16",
-        "image": "https://www.bing.com/th?id=ONUT.XHqra33inAd0z_iPM4LHHA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
         "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-16",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "TSMC Approves Up to $1 Billion Investment Plan in Anthropic, OpenAI",
+        "url": "https://www.wsj.com/tech/ai/tsmc-approves-up-to-1-billion-investment-plan-in-anthropic-openai-3e4b4997",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-11",
         "image": "",
         "image_kind": ""
       }
@@ -727,20 +727,20 @@
     "KLAC": [],
     "LRCX": [
       {
-        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
-        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
-        "publisher": "Lam Research",
-        "date": "2026-12-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
         "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
         "publisher": "CNBC",
         "date": "2026-11-19",
         "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
         "image_kind": "article"
+      },
+      {
+        "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+        "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
+        "publisher": "Lam Research",
+        "date": "2026-12-14",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -795,14 +795,6 @@
         "date": "2026-12-08",
         "image": "https://www.bing.com/th?id=ONUT.Af_9deW4hAD3XvTOKawkDA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Synopsys shares jump on robust growth outlook, OpenAI and AWS deals",
-        "url": "https://www.reuters.com/business/synopsys-shares-jump-robust-growth-outlook-openai-aws-deals-2026-10-01/",
-        "publisher": "Reuters",
-        "date": "2026-10-01",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "AMKR": [],
@@ -892,8 +884,8 @@
         "url": "https://www.wsj.com/business/earnings/hpe-lifts-outlook-as-ai-demand-boosts-revenue-profit-1ae221df",
         "publisher": "The Wall Street Journal",
         "date": "2026-11-23",
-        "image": "https://www.bing.com/th?id=ONUT.yi-fz6WsM_E7ZB_0vMFhVw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Dell, HPE results to put AI demand to the test after tech rout",
@@ -1066,8 +1058,8 @@
         "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
         "publisher": "Bloomberg",
         "date": "2026-11-27",
-        "image": "https://www.bing.com/th?id=ONUT.pHRo3vjkjfoDQLXwsDbmQg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Palantir Profit Soars as U.S. Commercial Revenue Overtakes Government Business",
@@ -1322,10 +1314,10 @@
         "image_kind": ""
       },
       {
-        "title": "Former IBM employee drops trade-secret lawsuit against company",
-        "url": "https://www.reuters.com/legal/litigation/former-ibm-employee-drops-trade-secret-lawsuit-against-company-2026-12-01/",
+        "title": "IBM, AMD, Oak Ridge National Laboratory launch quantum error correction platform",
+        "url": "https://www.reuters.com/technology/ibm-amd-oak-ridge-national-laboratory-launch-quantum-error-correction-platform-2026-11-05/",
         "publisher": "Reuters",
-        "date": "2026-12-01",
+        "date": "2026-11-05",
         "image": "",
         "image_kind": ""
       }
@@ -1454,10 +1446,10 @@
         "image_kind": ""
       },
       {
-        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
-        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
+        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
+        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
         "publisher": "Snowflake",
-        "date": "2026-11-30",
+        "date": "2026-10-30",
         "image": "",
         "image_kind": ""
       },
@@ -1653,20 +1645,20 @@
     "SWKS": [],
     "STX": [
       {
-        "title": "UBS 30th Annual Global Technology and AI Conference 2026",
-        "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
-        "publisher": "Seagate",
-        "date": "2026-11-30",
-        "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
-        "image_kind": "article"
-      },
-      {
         "title": "Seagate Posts Soaring Profit on Continued Data-Storage Demand",
         "url": "https://www.wsj.com/business/earnings/seagate-posts-soaring-profit-on-continued-data-storage-demand-97d495f8",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-27",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "UBS 30th Annual Global Technology and AI Conference 2026",
+        "url": "https://investors.seagate.com/events/event-details/2026/UBS-30th-Annual-Global-Technology-and-AI-Conference-2026-2026-IFYNJkxmR6/default.aspx",
+        "publisher": "Seagate",
+        "date": "2026-11-30",
+        "image": "https://investors.seagate.com/q4api/v4/captcha?clientId=_ctrl0_ctl33_UCCaptcha",
+        "image_kind": "article"
       },
       {
         "title": "Seagate falls in extended trading on quarterly results",
