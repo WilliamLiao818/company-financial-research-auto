@@ -1,16 +1,8 @@
 {
-  "generated_at": "2026-12-31T01:55:41+00:00",
+  "generated_at": "2026-12-31T11:30:16+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
-      {
-        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -18,6 +10,14 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Vqkrv0Ao0pm-n_HHvE_Z8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Microsoft sued over technology used in AI processing chips",
+        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
@@ -38,20 +38,20 @@
     ],
     "ORCL": [
       {
-        "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
         "publisher": "Bloomberg",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.GPt57jvDYeEyKX3Z5ig2Mg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-15",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
@@ -62,12 +62,12 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-        "publisher": "CNBC",
-        "date": "2026-12-29",
-        "image": "https://www.bing.com/th?id=ONUT.A4Tb_f21jrKfUxESN6W4og&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Oracle jumps but US stocks close down as energy shares weigh",
+        "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/",
+        "publisher": "Reuters",
+        "date": "2026-12-15",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "GOOG": [
@@ -106,36 +106,36 @@
     ],
     "AVGO": [
       {
-        "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
-        "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+        "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
         "publisher": "Reuters",
-        "date": "2026-12-16",
+        "date": "2026-12-09",
+        "image": "https://www.bing.com/th?id=ONUT.6wKBTv4rmIcvX6t4rYSObA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+        "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-09",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Gil Luria discusses Broadcom's AI financing strategy",
-        "url": "https://www.cnbc.com/video/2026/12/30/gil-luria-discusses-broadcoms-ai-financing-strategy.html",
-        "publisher": "CNBC",
-        "date": "2026-12-30",
-        "image": "https://www.bing.com/th?id=ONUT.uPwWnOTfD8E6rl2dcQhoyg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Nvidia, Broadcom shielded as AI power crunch hits chip supply chain, says Morgan Stanley",
+        "url": "https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05/",
+        "publisher": "Reuters",
+        "date": "2026-10-05",
+        "image": "",
+        "image_kind": ""
       },
       {
-        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-        "publisher": "CNBC",
-        "date": "2026-12-29",
-        "image": "https://www.bing.com/th?id=ONUT.A4Tb_f21jrKfUxESN6W4og&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
-        "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-        "publisher": "CNBC",
-        "date": "2026-12-24",
-        "image": "https://www.bing.com/th?id=ONUT.RaRci8mb3UlR-Urcyed6ag&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
+        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-07",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "SNDK": [
@@ -268,19 +268,19 @@
         "image_kind": "article"
       },
       {
-        "title": "5 ways Amazon is investing in Wyoming",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business",
-        "publisher": "Amazon",
-        "date": "2026-12-30",
-        "image": "https://www.bing.com/th?id=ONUT.In8tOueKWC_M9U52hvCOaw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "5 ways Amazon is investing in Alabama",
         "url": "https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business",
         "publisher": "Amazon",
         "date": "2026-12-30",
         "image": "https://www.bing.com/th?id=ONUT.h9sB20ZbmeKs5OUqmhpopQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in North Dakota",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-north-dakota-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.V-BNk5zCyivdl9EjI0vyFg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -362,18 +362,18 @@
         "image_kind": ""
       },
       {
-        "title": "Applied Materials Sales, Profit Climb on Semiconductor Demand",
-        "url": "https://www.wsj.com/business/earnings/applied-materials-sales-profit-climb-on-semiconductor-demand-1954e62c",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-11-12",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
         "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
         "publisher": "Bloomberg",
         "date": "2026-10-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Applied Materials Sales, Profit Climb on Semiconductor Demand",
+        "url": "https://www.wsj.com/business/earnings/applied-materials-sales-profit-climb-on-semiconductor-demand-1954e62c",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-11-12",
         "image": "",
         "image_kind": ""
       },
@@ -442,8 +442,8 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
         "publisher": "Bloomberg",
         "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.X2tlyZmbgyT2eOVpm7bKkg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -566,14 +566,6 @@
         "image_kind": "article"
       },
       {
-        "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "https://www.bing.com/th?id=ONUT.Mf8fBDT-bWI_P6TffMVdWA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
         "publisher": "CNBC",
@@ -587,6 +579,14 @@
         "publisher": "CNBC",
         "date": "2026-12-17",
         "image": "https://www.bing.com/th?id=ONUT.k5rPvfHFTP173cAvJizE1A&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+        "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+        "publisher": "CNBC",
+        "date": "2026-12-29",
+        "image": "https://www.bing.com/th?id=ONUT.IRF9eP1tbsHQ8PtgjoXuhg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -700,14 +700,6 @@
     ],
     "GFS": [
       {
-        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
-        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
-        "publisher": "Reuters",
-        "date": "2026-10-08",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Japan to invest up to $21 billion in two GlobalFoundries chip factories in New York",
         "url": "https://www.reuters.com/business/retail-consumer/japan-invest-up-21-billion-two-us-chip-factories-be-run-by-globalfoundries-2026-10-14/",
         "publisher": "Reuters",
@@ -722,18 +714,18 @@
         "date": "2026-10-14",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "GlobalFoundries to make key AI chip component for TSMC in $2 billion deal",
+        "url": "https://www.reuters.com/world/asia-pacific/globalfoundries-make-key-ai-chip-component-tsmc-2026-10-08/",
+        "publisher": "Reuters",
+        "date": "2026-10-08",
+        "image": "",
+        "image_kind": ""
       }
     ],
     "KLAC": [],
     "LRCX": [
-      {
-        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
-        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-11-19",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
-        "image_kind": "article"
-      },
       {
         "title": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
         "url": "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/",
@@ -741,6 +733,14 @@
         "date": "2026-12-14",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Lam Research sees wafer-fab spending topping $200 billion in 2027 on AI demand",
+        "url": "https://www.cnbc.com/video/2026/11/20/lam-research-wafer-fab-spending-2027-ai-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-11-19",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556164-17951407811795140778-49743908969-1080pnbcnews.jpg?v=1795140780&w=1920&h=1080",
+        "image_kind": "article"
       },
       {
         "title": "Advanced Packaging Is Becoming the New Frontier of AI Scaling",
@@ -1314,10 +1314,10 @@
         "image_kind": ""
       },
       {
-        "title": "IBM, AMD, Oak Ridge National Laboratory launch quantum error correction platform",
-        "url": "https://www.reuters.com/technology/ibm-amd-oak-ridge-national-laboratory-launch-quantum-error-correction-platform-2026-11-05/",
+        "title": "Former IBM employee drops trade-secret lawsuit against company",
+        "url": "https://www.reuters.com/legal/litigation/former-ibm-employee-drops-trade-secret-lawsuit-against-company-2026-12-01/",
         "publisher": "Reuters",
-        "date": "2026-11-05",
+        "date": "2026-12-01",
         "image": "",
         "image_kind": ""
       }
@@ -1446,18 +1446,18 @@
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
-        "publisher": "Snowflake",
-        "date": "2026-10-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "AI/ML",
         "url": "https://www.snowflake.com/en/blog/ai-ml/",
         "publisher": "Snowflake",
         "date": "2026-12-16",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
+        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
+        "publisher": "Snowflake",
+        "date": "2026-10-30",
         "image": "",
         "image_kind": ""
       }
@@ -1618,18 +1618,18 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/ratios-margins",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-24",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Monolithic Power Systems, Inc.",
         "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
         "publisher": "Financial Times",
         "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Monolithic Power Systems Inc. (MPWR) Financials - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/financials/ratios-margins",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-24",
         "image": "",
         "image_kind": ""
       },
