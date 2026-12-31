@@ -84,10 +84,10 @@
       "net_income": 2428
     },
     "filing": {
-      "filed": "2026-11-20",
+      "filed": "2026-12-08",
       "form": "8-K",
-      "accession": "0000002488-26-000218",
-      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/0000002488-26-000218-index.htm"
+      "accession": "0000002488-26-000223",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm"
     }
   },
   "AMKR": {
@@ -300,10 +300,10 @@
       "note": "Quarterly amounts follow Yahoo Finance's normalized financial statements. The provider identifies the reporting month."
     },
     "filing": {
-      "filed": "2026-11-17",
-      "form": "10-Q",
-      "accession": "0000858877-26-000185",
-      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/0000858877-26-000185-index.htm"
+      "filed": "2026-12-17",
+      "form": "8-K",
+      "accession": "0000858877-26-000212",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/0000858877-26-000212-index.htm"
     }
   },
   "DELL": {
