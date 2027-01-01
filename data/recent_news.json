@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:06:51+00:00",
+  "generated_at": "2027-01-01T11:46:24+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -10,6 +10,14 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Vqkrv0Ao0pm-n_HHvE_Z8g&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "Microsoft sued over technology used in AI processing chips",
+        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
@@ -26,14 +34,6 @@
         "date": "2026-12-20",
         "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-        "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "ORCL": [
@@ -80,6 +80,14 @@
         "image_kind": "article"
       },
       {
+        "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+        "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.xRCtohpjedc2NvH7v2TS_Q&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
         "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
         "publisher": "Associated Press",
@@ -92,14 +100,6 @@
         "url": "https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/",
         "publisher": "Reuters",
         "date": "2026-12-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Google says hacker stole code of two Gemini AI models in data breach",
-        "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-        "publisher": "Reuters",
-        "date": "2026-12-29",
         "image": "",
         "image_kind": ""
       }
@@ -234,19 +234,19 @@
         "image_kind": ""
       },
       {
+        "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
+        "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
         "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
         "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "We're flat and we're happy to be flat, says Apple-Metro CEO Zane Tankel",
-        "url": "https://www.cnbc.com/video/2026/12/31/were-flat-and-were-happy-to-be-flat-says-apple-metro-ceo-zane-tankel.html",
-        "publisher": "CNBC",
-        "date": "2026-12-31",
-        "image": "https://www.bing.com/th?id=ONUT.BGvff02D2qBEfKO4Si98Lw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -268,19 +268,19 @@
         "image_kind": ""
       },
       {
-        "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
-        "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
         "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -328,6 +328,14 @@
         "image_kind": ""
       },
       {
+        "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+        "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+        "publisher": "Reuters",
+        "date": "2026-12-01",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Marvell doubles down on AI boom with costly $115 billion Lumentum deal",
         "url": "https://www.reuters.com/legal/transactional/marvell-buy-lumentum-115-billion-deal-ai-data-center-bet-2026-11-02/",
         "publisher": "Reuters",
@@ -340,14 +348,6 @@
         "url": "https://www.reuters.com/business/how-marvell-lumentum-stack-up-ais-optical-race-2026-11-02/",
         "publisher": "Reuters",
         "date": "2026-11-02",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
-        "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
-        "publisher": "Reuters",
-        "date": "2026-12-01",
         "image": "",
         "image_kind": ""
       }
@@ -430,6 +430,14 @@
         "image_kind": ""
       },
       {
+        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "AI demand to exceed supply for 2 more years, says ASML",
         "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
         "publisher": "Financial Times",
@@ -444,14 +452,6 @@
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "EXCLUSIVE: Vietnam's first chip plant unlikely to meet 2027 target, sources say no deal yet with ASML",
-        "url": "https://www.reuters.com/world/asia-pacific/vietnams-first-chip-plant-unlikely-meet-2027-target-sources-say-no-deal-yet-with-2026-10-26/",
-        "publisher": "Reuters",
-        "date": "2026-10-26",
-        "image": "",
-        "image_kind": ""
       }
     ],
     "AMD": [
@@ -558,55 +558,39 @@
     ],
     "MU": [
       {
+        "title": "Micron flags pressure on chip demand from export controls, China weakness",
+        "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+        "publisher": "Reuters",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+        "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
+        "publisher": "Reuters",
+        "date": "2026-12-18",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
+        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
+        "publisher": "CNBC",
+        "date": "2026-12-18",
+        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-        "publisher": "CNBC",
-        "date": "2026-12-17",
-        "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
-        "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-        "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-        "publisher": "CNBC",
-        "date": "2026-12-29",
-        "image": "https://www.bing.com/th?id=ONUT.IRF9eP1tbsHQ8PtgjoXuhg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Trade Tracker: Jim Lebenthal buys more Micron",
-        "url": "https://www.cnbc.com/video/2026/12/21/trade-tracker-jim-lebenthal-buys-more-micron.html",
-        "publisher": "CNBC",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.xyimFFFp0m1n6X30mq-ucg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "TXN": [
-      {
-        "title": "I'm buying Texas Instruments after the chip sell-off. Here's why I see growth and income",
-        "url": "https://www.cnbc.com/2026/11/23/im-buying-texas-instruments-after-the-chip-sell-off-heres-why-i-see-growth-and-income.html",
-        "publisher": "CNBC",
-        "date": "2026-11-23",
-        "image": "https://image.cnbcfm.com/api/v1/image/108555874-1795121591371-gettyimages-1238168136-20220201SOPAMASL012.jpeg?v=1795121618&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
-        "title": "Trade Tracker: Kevin Simpson buys Texas Instruments",
-        "url": "https://www.cnbc.com/video/2026/11/20/trade-tracker-kevin-simpson-buys-texas-instruments.html",
-        "publisher": "CNBC",
-        "date": "2026-11-20",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556650-17951965531795196551-49756855512-1080pnbcnews.jpg?v=1795196552&w=1920&h=1080",
-        "image_kind": "article"
-      },
       {
         "title": "Texas Instruments Posts Higher Profit, Revenue",
         "url": "https://www.wsj.com/business/earnings/texas-instruments-posts-higher-profit-revenue-23a867a6",
@@ -622,6 +606,22 @@
         "date": "2026-10-21",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "I'm buying Texas Instruments after the chip sell-off. Here's why I see growth and income",
+        "url": "https://www.cnbc.com/2026/11/23/im-buying-texas-instruments-after-the-chip-sell-off-heres-why-i-see-growth-and-income.html",
+        "publisher": "CNBC",
+        "date": "2026-11-23",
+        "image": "https://image.cnbcfm.com/api/v1/image/108555874-1795121591371-gettyimages-1238168136-20220201SOPAMASL012.jpeg?v=1795121618&w=1920&h=1080",
+        "image_kind": "article"
+      },
+      {
+        "title": "Trade Tracker: Kevin Simpson buys Texas Instruments",
+        "url": "https://www.cnbc.com/video/2026/11/20/trade-tracker-kevin-simpson-buys-texas-instruments.html",
+        "publisher": "CNBC",
+        "date": "2026-11-20",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556650-17951965531795196551-49756855512-1080pnbcnews.jpg?v=1795196552&w=1920&h=1080",
+        "image_kind": "article"
       }
     ],
     "ADI": [
@@ -836,10 +836,10 @@
         "image_kind": ""
       },
       {
-        "title": "Cisco’s President Says AI Can Liberate ‘Legacy’ Companies",
-        "url": "https://www.wsj.com/cio-journal/ciscos-president-says-ai-can-liberate-legacy-companies-918b10db",
+        "title": "Cisco Systems Raises Outlook On Soaring Revenue, Profit",
+        "url": "https://www.wsj.com/business/earnings/cisco-systems-raises-outlook-on-soaring-revenue-profit-7efeabd0",
         "publisher": "The Wall Street Journal",
-        "date": "2026-12-08",
+        "date": "2026-11-12",
         "image": "",
         "image_kind": ""
       }
@@ -900,8 +900,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -1618,17 +1618,17 @@
     "STM": [],
     "MPWR": [
       {
-        "title": "Monolithic Power Systems, Inc.",
-        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
-        "publisher": "Financial Times",
-        "date": "2026-12-21",
+        "title": "Monolithic Power Systems Inc. (MPWR) Historical Prices - The Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/mpwr/historical-prices",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-12-31",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Monolithic Power Systems Inc. (MPWR) Historical Prices - The Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/mpwr/historical-prices",
-        "publisher": "The Wall Street Journal",
+        "title": "Monolithic Power Systems, Inc. (MPWR.D) | Stock Price & Latest News",
+        "url": "https://www.reuters.com/markets/companies/MPWR.D/key-details/",
+        "publisher": "Reuters",
         "date": "2026-12-31",
         "image": "",
         "image_kind": ""
@@ -1642,9 +1642,9 @@
         "image_kind": ""
       },
       {
-        "title": "Monolithic Power Systems, Inc. (MPWR.SG) | Stock Price & Latest News",
-        "url": "https://www.reuters.com/markets/companies/MPWR.SG/analytics/",
-        "publisher": "Reuters",
+        "title": "Monolithic Power Systems, Inc.",
+        "url": "https://markets.ft.com/data/equities/tearsheet/summary?s=MPWR:NSQ",
+        "publisher": "Financial Times",
         "date": "2026-12-21",
         "image": "",
         "image_kind": ""
