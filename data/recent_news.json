@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:46:24+00:00",
+  "generated_at": "2027-01-01T21:00:27+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
@@ -12,18 +12,18 @@
         "image_kind": "article"
       },
       {
-        "title": "Microsoft sued over technology used in AI processing chips",
-        "url": "https://www.reuters.com/legal/legalindustry/microsoft-sued-over-technology-used-ai-processing-chips-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
         "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/",
         "publisher": "Reuters",
         "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+        "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
       },
@@ -38,18 +38,10 @@
     ],
     "ORCL": [
       {
-        "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports",
-        "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
-        "publisher": "Reuters",
-        "date": "2026-11-06",
-        "image": "https://www.bing.com/th?id=ONUT.QKEZGE5zkbMSjtNdhIjsQg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Oracle expands chip supply deal with Nvidia, adds Google and Cerebras offerings",
-        "url": "https://www.reuters.com/business/oracle-expands-chip-supply-deal-with-nvidia-adds-google-cerebras-offerings-2026-10-27/",
-        "publisher": "Reuters",
-        "date": "2026-10-27",
+        "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
         "image": "",
         "image_kind": ""
       },
@@ -62,10 +54,18 @@
         "image_kind": "article"
       },
       {
-        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
+        "title": "Positive Oracle earnings result does little to ease AI jitters",
+        "url": "https://www.reuters.com/video/watch/idRCV00H7FD/",
+        "publisher": "Reuters",
         "date": "2026-12-15",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+        "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
         "image": "",
         "image_kind": ""
       }
@@ -150,6 +150,14 @@
     ],
     "NVDA": [
       {
+        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+        "publisher": "Reuters",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
         "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
         "publisher": "The Wall Street Journal",
@@ -172,14 +180,6 @@
         "date": "2026-12-27",
         "image": "https://www.bing.com/th?id=ONUT.cYQ9ZbmswbAxnj-Of7VDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
-      },
-      {
-        "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
-        "publisher": "Bloomberg",
-        "date": "2026-12-27",
-        "image": "https://www.bing.com/th?id=ONUT.PwlEZBg6msp1Cmr00pOMww&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "MRVL": [
@@ -196,8 +196,8 @@
         "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4",
         "publisher": "The Wall Street Journal",
         "date": "2026-12-01",
-        "image": "https://www.bing.com/th?id=ONUT.pk6ZNipDmp0tSMjWMpCLUQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "Chip Maker Marvell Agrees to Buy Lumentum in $80 Billion Deal",
@@ -234,53 +234,53 @@
         "image_kind": ""
       },
       {
-        "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2",
-        "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
-        "publisher": "Reuters",
-        "date": "2026-12-18",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Apple can lean on others' AI spending, says Maxim Group's Tom Forte",
         "url": "https://www.cnbc.com/video/2026/12/23/apple-can-lean-on-others-ai-spending-says-maxim-groups-tom-forte.html",
         "publisher": "CNBC",
         "date": "2026-12-23",
         "image": "https://www.bing.com/th?id=ONUT.Z6FBoG6f6wNLoW7vK9QtmA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
+      },
+      {
+        "title": "We're flat and we're happy to be flat, says Apple-Metro CEO Zane Tankel",
+        "url": "https://www.cnbc.com/video/2026/12/31/were-flat-and-were-happy-to-be-flat-says-apple-metro-ceo-zane-tankel.html",
+        "publisher": "CNBC",
+        "date": "2026-12-31",
+        "image": "https://www.bing.com/th?id=ONUT.BGvff02D2qBEfKO4Si98Lw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "AMZN": [
       {
-        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-25",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Amazon AI health assistant duped into helping list own bugs and errors",
-        "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-28",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.RqzODJftWyHdu9ejdAW5zA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "5 ways Amazon is investing in Utah",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2027-01-01",
+        "image": "https://www.bing.com/th?id=ONUT.iy6PNL9ItKMwgJnK27JTbw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       },
       {
-        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-        "publisher": "CNBC",
-        "date": "2026-12-21",
-        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "5 ways Amazon is investing in New Mexico",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2027-01-01",
+        "image": "https://www.bing.com/th?id=ONUT.lCAADe92n-PZF1ekz4jMHg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in Hawaii",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-hawaii-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2027-01-01",
+        "image": "https://assets.aboutamazon.com/dims4/default/9dce3be/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fe9%2Fc9%2F8b946cda4945b6d416f96d90b14d%2Fabout-amazon-hero-adobestock-96495472.jpg",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in Delaware",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-delaware-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2027-01-01",
+        "image": "https://www.bing.com/th?id=ONUT.2fw_M6rgpKwzu2DMfhZZqw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -370,18 +370,18 @@
         "image_kind": ""
       },
       {
-        "title": "Dutch chip tool maker Besi soars after Applied Materials moves to double stake",
-        "url": "https://www.reuters.com/business/shares-be-semiconductor-jump-over-9-after-applied-materials-raises-stake-20-2026-10-27/",
-        "publisher": "Reuters",
-        "date": "2026-10-27",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
         "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
         "publisher": "Bloomberg",
         "date": "2026-10-12",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Dutch chip tool maker Besi soars after Applied Materials moves to double stake",
+        "url": "https://www.reuters.com/business/shares-be-semiconductor-jump-over-9-after-applied-materials-raises-stake-20-2026-10-27/",
+        "publisher": "Reuters",
+        "date": "2026-10-27",
         "image": "",
         "image_kind": ""
       }
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
-        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
-        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
-        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
-        "publisher": "Reuters",
-        "date": "2026-10-14",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "AI demand to exceed supply for 2 more years, says ASML",
-        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-10-13",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
+        "publisher": "Bloomberg",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+        "publisher": "CNBC",
+        "date": "2026-12-23",
+        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,8 +558,8 @@
     ],
     "MU": [
       {
-        "title": "Micron flags pressure on chip demand from export controls, China weakness",
-        "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+        "title": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+        "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
         "publisher": "Reuters",
         "date": "2026-12-17",
         "image": "",
@@ -578,15 +578,15 @@
         "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.QqIgYb2l1ktZ5N_kvoN8iQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108574595-17976036341797603631-50321450046-1080pnbcnews.jpg?v=1797603633&w=1920&h=1080",
         "image_kind": "article"
       },
       {
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
+        "url": "https://www.cnbc.com/video/2026/12/18/microns-100-billion-plan-to-turn-new-york-into-an-ai-chip-hub.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.VE2CQ1IpPOZWlY9k00QvOQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://image.cnbcfm.com/api/v1/image/108573970-1797553270167-Micron_ClayNY_JeffMaidment_2.jpg?v=1797553411&w=1920&h=1080",
         "image_kind": "article"
       }
     ],
@@ -1446,18 +1446,18 @@
         "image_kind": ""
       },
       {
-        "title": "AI Trends for 2027: What Is Changing for Data Teams",
-        "url": "https://www.snowflake.com/en/blog/ai-trends/",
-        "publisher": "Snowflake",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
         "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
         "publisher": "Snowflake",
         "date": "2026-10-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "AI Trends for 2027: What Is Changing for Data Teams",
+        "url": "https://www.snowflake.com/en/blog/ai-trends/",
+        "publisher": "Snowflake",
+        "date": "2026-12-21",
         "image": "",
         "image_kind": ""
       }
