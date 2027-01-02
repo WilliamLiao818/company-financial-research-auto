@@ -1,16 +1,8 @@
 {
-  "generated_at": "2027-01-02T02:12:22+00:00",
+  "generated_at": "2027-01-02T10:46:27+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
-      {
-        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-        "publisher": "Reuters",
-        "date": "2026-12-21",
-        "image": "",
-        "image_kind": ""
-      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -34,6 +26,14 @@
         "date": "2026-12-21",
         "image": "",
         "image_kind": ""
+      },
+      {
+        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+        "publisher": "Bloomberg",
+        "date": "2026-12-20",
+        "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       }
     ],
     "ORCL": [
@@ -54,18 +54,18 @@
         "image_kind": ""
       },
       {
-        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-        "publisher": "Financial Times",
-        "date": "2026-12-15",
+        "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+        "publisher": "Bloomberg",
+        "date": "2026-12-18",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
-        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-10-07",
+        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-15",
         "image": "",
         "image_kind": ""
       }
@@ -150,35 +150,35 @@
     ],
     "NVDA": [
       {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+        "title": "US restricts China's access to AI chips following Nvidia scandal",
+        "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
         "publisher": "Reuters",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-        "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
-        "publisher": "The Wall Street Journal",
-        "date": "2026-12-27",
-        "image": "https://www.bing.com/th?id=ONUT.Zq5k2SB4bCleP5xKT27mqQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-        "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
-        "publisher": "Reuters",
-        "date": "2026-12-29",
+        "date": "2027-01-01",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-        "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-        "publisher": "The New York Times",
-        "date": "2026-12-27",
-        "image": "https://www.bing.com/th?id=ONUT.cYQ9ZbmswbAxnj-Of7VDcw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+        "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-31",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+        "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-30",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Indonesia says it does not re-export Nvidia chips",
+        "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/",
+        "publisher": "Reuters",
+        "date": "2026-12-30",
+        "image": "https://www.bing.com/th?id=ONUT.5qu0Uh5KT1LMS6NchEdtog&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -252,6 +252,22 @@
     ],
     "AMZN": [
       {
+        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+        "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-25",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+        "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-12-28",
+        "image": "https://www.bing.com/th?id=ONUT.EKNXyzJumlQJbLfIIuXIdA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
         "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
         "publisher": "CNBC",
@@ -260,27 +276,11 @@
         "image_kind": "article"
       },
       {
-        "title": "5 ways Amazon is investing in Utah",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business",
+        "title": "5 ways Amazon is investing in Montana",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business",
         "publisher": "Amazon",
         "date": "2027-01-01",
-        "image": "https://www.bing.com/th?id=ONUT.iy6PNL9ItKMwgJnK27JTbw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "5 ways Amazon is investing in Delaware",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-delaware-jobs-infrastructure-small-business",
-        "publisher": "Amazon",
-        "date": "2027-01-01",
-        "image": "https://www.bing.com/th?id=ONUT.2fw_M6rgpKwzu2DMfhZZqw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "5 ways Amazon is investing in Minnesota",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-minnesota-jobs-infrastructure-small-business",
-        "publisher": "Amazon",
-        "date": "2027-01-01",
-        "image": "https://www.bing.com/th?id=ONUT.kpebGxUeGbNIbGMzqnfLAg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image": "https://www.bing.com/th?id=ONUT.wzAgj3YsDeQ05GnPoGxIBQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,20 +558,20 @@
     ],
     "MU": [
       {
+        "title": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
+        "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
+        "publisher": "Reuters",
+        "date": "2026-12-17",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
         "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
         "publisher": "Reuters",
         "date": "2026-12-18",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
-        "url": "https://www.cnbc.com/video/2026/12/18/microns-100-billion-plan-to-turn-new-york-into-an-ai-chip-hub.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://image.cnbcfm.com/api/v1/image/108573970-1797553270167-Micron_ClayNY_JeffMaidment_2.jpg?v=1797553411&w=1920&h=1080",
-        "image_kind": "article"
       },
       {
         "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
@@ -874,8 +874,8 @@
         "url": "https://www.wsj.com/video/how-dell-transformed-from-pc-king-to-ai-infrastructure-giant/272E6B65-4453-4A89-89B2-077CBB1A707A",
         "publisher": "The Wall Street Journal",
         "date": "2026-10-17",
-        "image": "https://www.bing.com/th?id=ONUT.sq9_GzCBJn9SfIuiWh3DAw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       }
     ],
     "HPE": [
@@ -900,8 +900,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "",
-        "image_kind": ""
+        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
