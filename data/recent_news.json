@@ -1,8 +1,16 @@
 {
-  "generated_at": "2027-01-01T21:00:27+00:00",
+  "generated_at": "2027-01-02T02:12:22+00:00",
   "window_days": 90,
   "companies": {
     "MSFT": [
+      {
+        "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+        "url": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
+        "publisher": "Reuters",
+        "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
       {
         "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
         "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
@@ -26,46 +34,38 @@
         "date": "2026-12-21",
         "image": "",
         "image_kind": ""
-      },
-      {
-        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-        "publisher": "Bloomberg",
-        "date": "2026-12-20",
-        "image": "https://www.bing.com/th?id=ONUT.Dv1EWfyZLhdv8vcVul7DiA&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
       }
     ],
     "ORCL": [
       {
-        "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
+        "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports",
+        "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
+        "publisher": "Reuters",
+        "date": "2026-11-06",
+        "image": "https://www.bing.com/th?id=ONUT.QKEZGE5zkbMSjtNdhIjsQg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Oracle expands chip supply deal with Nvidia, adds Google and Cerebras offerings",
+        "url": "https://www.reuters.com/business/oracle-expands-chip-supply-deal-with-nvidia-adds-google-cerebras-offerings-2026-10-27/",
+        "publisher": "Reuters",
+        "date": "2026-10-27",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-        "publisher": "Bloomberg",
-        "date": "2026-12-18",
-        "image": "https://www.bing.com/th?id=ONUT.GPt57jvDYeEyKX3Z5ig2Mg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "Positive Oracle earnings result does little to ease AI jitters",
-        "url": "https://www.reuters.com/video/watch/idRCV00H7FD/",
-        "publisher": "Reuters",
+        "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
         "date": "2026-12-15",
         "image": "",
         "image_kind": ""
       },
       {
-        "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-        "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
-        "publisher": "Reuters",
-        "date": "2026-12-30",
+        "title": "Exclusive | Oracle, Broadcom and SpaceX Seek Blockbuster Debt Deals to Pay for AI Chips",
+        "url": "https://www.wsj.com/tech/oracle-broadcom-and-spacex-seek-blockbuster-debt-deals-to-pay-for-ai-chips-848e8032",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-07",
         "image": "",
         "image_kind": ""
       }
@@ -252,6 +252,14 @@
     ],
     "AMZN": [
       {
+        "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+        "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.PB5qYPEAXaWQKOTHIOgbWQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
         "title": "5 ways Amazon is investing in Utah",
         "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business",
         "publisher": "Amazon",
@@ -260,27 +268,19 @@
         "image_kind": "article"
       },
       {
-        "title": "5 ways Amazon is investing in New Mexico",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business",
-        "publisher": "Amazon",
-        "date": "2027-01-01",
-        "image": "https://www.bing.com/th?id=ONUT.lCAADe92n-PZF1ekz4jMHg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "5 ways Amazon is investing in Hawaii",
-        "url": "https://www.aboutamazon.com/news/community/amazon-investment-hawaii-jobs-infrastructure-small-business",
-        "publisher": "Amazon",
-        "date": "2027-01-01",
-        "image": "https://assets.aboutamazon.com/dims4/default/9dce3be/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fe9%2Fc9%2F8b946cda4945b6d416f96d90b14d%2Fabout-amazon-hero-adobestock-96495472.jpg",
-        "image_kind": "article"
-      },
-      {
         "title": "5 ways Amazon is investing in Delaware",
         "url": "https://www.aboutamazon.com/news/community/amazon-investment-delaware-jobs-infrastructure-small-business",
         "publisher": "Amazon",
         "date": "2027-01-01",
         "image": "https://www.bing.com/th?id=ONUT.2fw_M6rgpKwzu2DMfhZZqw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "5 ways Amazon is investing in Minnesota",
+        "url": "https://www.aboutamazon.com/news/community/amazon-investment-minnesota-jobs-infrastructure-small-business",
+        "publisher": "Amazon",
+        "date": "2027-01-01",
+        "image": "https://www.bing.com/th?id=ONUT.kpebGxUeGbNIbGMzqnfLAg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -370,18 +370,18 @@
         "image_kind": ""
       },
       {
-        "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
-        "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
-        "publisher": "Bloomberg",
-        "date": "2026-10-12",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Dutch chip tool maker Besi soars after Applied Materials moves to double stake",
         "url": "https://www.reuters.com/business/shares-be-semiconductor-jump-over-9-after-applied-materials-raises-stake-20-2026-10-27/",
         "publisher": "Reuters",
         "date": "2026-10-27",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Applied Materials Will Double Sales, Not Headcount, Thanks to AI",
+        "url": "https://www.bloomberg.com/news/articles/2026-10-12/applied-materials-will-double-sales-not-headcount-thanks-to-ai",
+        "publisher": "Bloomberg",
+        "date": "2026-10-12",
         "image": "",
         "image_kind": ""
       }
@@ -422,35 +422,35 @@
     ],
     "ASML": [
       {
+        "title": "Chip-Machine Supplier ASML Boosts Guidance for Third Time on Surging AI Demand",
+        "url": "https://www.wsj.com/business/earnings/chip-machine-supplier-asml-boosts-guidance-for-third-time-on-surging-ai-demand-7ea173d9",
+        "publisher": "The Wall Street Journal",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "ASML's strong orders ease fears AI spending boom is running out of steam",
+        "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/",
+        "publisher": "Reuters",
+        "date": "2026-10-14",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "AI demand to exceed supply for 2 more years, says ASML",
+        "url": "https://www.ft.com/content/2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01?syn-25a6b1a6=1",
+        "publisher": "Financial Times",
+        "date": "2026-10-13",
+        "image": "",
+        "image_kind": ""
+      },
+      {
         "title": "ASML to continue expansion plans despite new US bill on China sales",
         "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/",
         "publisher": "Reuters",
         "date": "2026-12-22",
         "image": "https://www.bing.com/th?id=ONUT.agccGrxdpF3wFTolVcSURw&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
-      },
-      {
-        "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
-        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
-        "publisher": "Reuters",
-        "date": "2026-12-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-        "publisher": "Bloomberg",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-        "publisher": "CNBC",
-        "date": "2026-12-23",
-        "image": "https://www.bing.com/th?id=ONUT.tySfQzAHjDYPcJX-LQ6dMg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -558,14 +558,6 @@
     ],
     "MU": [
       {
-        "title": "Sembcorp signs power supply deal with Micron, announces $1.9 billion project",
-        "url": "https://www.reuters.com/business/energy/sembcorp-signs-power-supply-deal-with-micron-announces-19-billion-project-2026-12-17/",
-        "publisher": "Reuters",
-        "date": "2026-12-17",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
         "url": "https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/",
         "publisher": "Reuters",
@@ -574,19 +566,27 @@
         "image_kind": ""
       },
       {
-        "title": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
-        "url": "https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html",
-        "publisher": "CNBC",
-        "date": "2026-12-18",
-        "image": "https://image.cnbcfm.com/api/v1/image/108574595-17976036341797603631-50321450046-1080pnbcnews.jpg?v=1797603633&w=1920&h=1080",
-        "image_kind": "article"
-      },
-      {
         "title": "Micron’s $100 billion plan to turn New York into an AI chip hub",
         "url": "https://www.cnbc.com/video/2026/12/18/microns-100-billion-plan-to-turn-new-york-into-an-ai-chip-hub.html",
         "publisher": "CNBC",
         "date": "2026-12-18",
         "image": "https://image.cnbcfm.com/api/v1/image/108573970-1797553270167-Micron_ClayNY_JeffMaidment_2.jpg?v=1797553411&w=1920&h=1080",
+        "image_kind": "article"
+      },
+      {
+        "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+        "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+        "publisher": "CNBC",
+        "date": "2026-12-29",
+        "image": "https://www.bing.com/th?id=ONUT.IRF9eP1tbsHQ8PtgjoXuhg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
+        "image_kind": "article"
+      },
+      {
+        "title": "Trade Tracker: Jim Lebenthal buys more Micron",
+        "url": "https://www.cnbc.com/video/2026/12/21/trade-tracker-jim-lebenthal-buys-more-micron.html",
+        "publisher": "CNBC",
+        "date": "2026-12-21",
+        "image": "https://www.bing.com/th?id=ONUT.xyimFFFp0m1n6X30mq-ucg&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
         "image_kind": "article"
       }
     ],
@@ -900,8 +900,8 @@
         "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/",
         "publisher": "Reuters",
         "date": "2026-11-24",
-        "image": "https://www.bing.com/th?id=ONUT.duv4hV92ECOAFFsNDn6uYQ&pid=News&w=1200&h=675&c=14&rs=2&qlt=90",
-        "image_kind": "article"
+        "image": "",
+        "image_kind": ""
       },
       {
         "title": "HPE Adds Former JPMorgan Exec to Board, Amends Agreement With Elliott Investment",
@@ -1446,18 +1446,18 @@
         "image_kind": ""
       },
       {
-        "title": "Control What AI Agents Can Do in Your Snowflake Sessions",
-        "url": "https://www.snowflake.com/en/blog/engineering/control-what-ai-agents-can-do-in-your-snowflake-sessions/",
-        "publisher": "Snowflake",
-        "date": "2026-10-30",
-        "image": "",
-        "image_kind": ""
-      },
-      {
         "title": "AI Trends for 2027: What Is Changing for Data Teams",
         "url": "https://www.snowflake.com/en/blog/ai-trends/",
         "publisher": "Snowflake",
         "date": "2026-12-21",
+        "image": "",
+        "image_kind": ""
+      },
+      {
+        "title": "Snowflake and Microsoft Bring Trusted AI to Every User",
+        "url": "https://www.snowflake.com/en/blog/snowflake-microsoft-ignite-2026-recap/",
+        "publisher": "Snowflake",
+        "date": "2026-11-30",
         "image": "",
         "image_kind": ""
       }
